@@ -6,19 +6,13 @@ const LANGS = {
   fr: { name: "Français", short: "FR", hello: "Bienvenue à la rédaction", accents: ["é","è","ê","à","â","ç","ù","û","ô","î","ï","œ","«","»"] },
   es: { name: "Español", short: "ES", hello: "Bienvenidos a la redacción", accents: ["á","é","í","ó","ú","ñ","ü","¿","¡","«","»"] }
 };
-const INTERESTS = [
-  { id: "sports", label: "Sports" },
-  { id: "science", label: "Science & tech" },
-  { id: "environment", label: "Environment" },
-  { id: "music", label: "Music & culture" },
-  { id: "food", label: "Food" }
-];
+const TOPICS = window.TOPICS || [];
 const LEVELS = [
   { id: "low", name: "Beginner", fr: "Débutant", es: "Principiante", lx: "600–750L", note: "Short sentences, everyday words" },
   { id: "mid", name: "Intermediate", fr: "Intermédiaire", es: "Intermedio", lx: "750–950L", note: "Longer sentences, some new vocabulary" },
   { id: "high", name: "Advanced", fr: "Avancé", es: "Avanzado", lx: "950–1150L", note: "Complex sentences, topic vocabulary" }
 ];
-const STEPS = [["setup","Interests"],["stories","Stories"],["read","Corrections"],["results","Score"]];
+const STEPS = [["setup","Topics"],["stories","Stories"],["read","Corrections"],["results","Score"]];
 
 /* ---------- state ---------- */
 let st = { lang: null, interests: [], level: null, story: null, flags: {}, done: false };
@@ -73,9 +67,15 @@ function drawSetup() {
   const L = LANGS[st.lang];
   $("setup-kick").textContent = L.name;
   $("setup-title").textContent = L.hello;
-  $("chips").innerHTML = INTERESTS.map((i) => `<button type="button" class="chip" data-int="${i.id}" aria-pressed="${st.interests.includes(i.id)}">${i.label}</button>`).join("");
-  $("levels").innerHTML = LEVELS.map((l) => `<button type="button" class="lvl" data-lvl="${l.id}" aria-pressed="${st.level === l.id}"><span class="rad"></span><b>${l[st.lang]} <span class="muted-i">· ${l.name}</span></b><small>${l.note}</small><span class="lx">${l.lx}</span></button>`).join("");
+  $("topics").innerHTML = TOPICS.map((t) => `<button type="button" class="topic" data-int="${t.id}" aria-pressed="${st.interests.includes(t.id)}"><span class="tick" aria-hidden="true"></span><b>${esc(t.label)}</b><span class="tl" lang="${st.lang}">${esc(t[st.lang])}</span><span class="td">${esc(t.desc)}</span><span class="ts">From ${t.src[st.lang].map((x) => esc(x.n)).join(", ")}</span></button>`).join("");
+  countTopics();
+  $("levels").innerHTML = LEVELS.map((l) => `<button type="button" class="lvl" data-lvl="${l.id}" aria-pressed="${st.level === l.id}"><span class="rad"></span><b>${l[st.lang]}</b><small>${l.name} · ${l.note}</small><span class="lx">${l.lx}</span></button>`).join("");
   $("setup-hint").textContent = "";
+}
+
+function countTopics() {
+  const n = st.interests.length;
+  $("tcount").textContent = n ? `${n} topic${n > 1 ? "s" : ""} chosen` : "None chosen yet";
 }
 
 /* ---------- stories ---------- */
@@ -85,8 +85,8 @@ function drawStories() {
   const mine = STORIES.filter((s) => s.lang === st.lang && s.tags.some((t) => st.interests.includes(t)));
   const rest = STORIES.filter((s) => s.lang === st.lang && !mine.includes(s));
   mine.sort((a, b) => (b.level === st.level) - (a.level === st.level));
-  const names = st.interests.map((id) => INTERESTS.find((i) => i.id === id).label.toLowerCase());
-  $("stories-sub").textContent = mine.length ? `Picked for you from ${names.join(", ")}. Each one hides three false facts.` : `No stories match ${names.join(", ")} yet, so here is everything in ${L.name}.`;
+  const names = st.interests.map((id) => (TOPICS.find((i) => i.id === id) || { label: id }).label.toLowerCase());
+  $("stories-sub").textContent = mine.length ? `Picked for you from ${names.join(", ")}. Each one hides three false facts.` : `The prototype has no sample stories for ${names.join(", ")} yet, so here is everything in ${L.name}.`;
   const list = mine.length ? mine : rest;
   const fit = (s) => s.level === st.level ? `<span class="fit yes">At your level · ${s.lexile}L</span>` : `<span class="fit">${s.level === "high" || (s.level === "mid" && st.level === "low") ? "Stretch" : "Easier"} · ${s.lexile}L</span>`;
   const lead = list[0];
@@ -200,12 +200,14 @@ document.addEventListener("click", (e) => {
   else if (t.dataset.int) {
     const id = t.dataset.int;
     st.interests = st.interests.includes(id) ? st.interests.filter((x) => x !== id) : st.interests.concat(id);
-    t.setAttribute("aria-pressed", st.interests.includes(id)); save();
+    t.setAttribute("aria-pressed", st.interests.includes(id)); save(); countTopics(); $("setup-hint").textContent = "";
   } else if (t.dataset.lvl) {
     st.level = t.dataset.lvl; save();
     document.querySelectorAll(".lvl").forEach((b) => b.setAttribute("aria-pressed", b === t));
+  } else if (t.id === "t-all" || t.id === "t-none") {
+    st.interests = t.id === "t-all" ? TOPICS.map((x) => x.id) : []; save(); drawSetup();
   } else if (t.id === "to-stories") {
-    if (!st.interests.length || !st.level) { $("setup-hint").textContent = !st.interests.length ? "Pick at least one interest." : "Choose a reading level."; return; }
+    if (!st.interests.length || !st.level) { $("setup-hint").textContent = !st.interests.length ? "Pick at least one topic." : "Choose a reading level."; return; }
     go("stories");
   } else if (t.dataset.story) {
     if (st.story !== t.dataset.story) { st.story = t.dataset.story; st.flags = {}; }

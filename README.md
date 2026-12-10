@@ -20,5 +20,6 @@ It is a static site with no build step. Open `index.html` in a browser, or publi
 
 - `index.html`: page shell and the five views (home, setup, stories, read, results)
 - `css/site.css`: styles (black bands, light grey reading floor, red-orange accent, Noto Serif + Archivo)
+- `js/topics.js`: the topic list and the French and Spanish news sources each topic will pull from
 - `js/stories.js`: sample stories and their planted errors
 - `js/app.js`: routing, flagging, corrections and mock scoring
