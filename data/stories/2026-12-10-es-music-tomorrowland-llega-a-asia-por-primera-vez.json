@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-10-es-music-tomorrowland-llega-a-asia-por-primera-vez",
+ "date": "2026-12-10",
+ "lang": "es",
+ "topic": "music",
+ "url": "https://www.20minutos.es/musica/tomorrowland-mayor-festival-musica-electronica-debuta-asia-con-aforo-completo_7071703_0.html",
+ "source": "20minutos Música",
+ "published": "2026-12-10",
+ "title": "Tomorrowland llega a Asia por primera vez",
+ "kicker": "Festivales",
+ "blurb": "El gran festival de música electrónica se celebra en Tailandia, rodeado de arrozales y colinas.",
+ "levels": {
+  "low": {
+   "lexile": 670,
+   "s": [
+    {
+     "t": "Tomorrowland es un festival de música electrónica muy famoso.",
+     "p": false
+    },
+    {
+     "t": "Este año celebra su primera edición en Asia.",
+     "p": false
+    },
+    {
+     "t": "El festival está en Tailandia, al sur de Bangkok.",
+     "p": true
+    },
+    {
+     "t": "Dura tres días y espera a 150.000 personas.",
+     "err": "Dura tres días y espera a 15.000 personas.",
+     "accept": [
+      "150.000",
+      "150000",
+      "150 000",
+      "ciento cincuenta mil"
+     ],
+     "bad": [
+      "15.000",
+      "15000",
+      "15 000",
+      "quince mil"
+     ],
+     "why": "The festival expects 150,000 people.",
+     "p": false
+    },
+    {
+     "t": "Los fans vienen de 187 países.",
+     "p": false
+    },
+    {
+     "t": "Todas las entradas se vendieron en pocas horas.",
+     "p": true
+    },
+    {
+     "t": "El festival tiene siete escenarios.",
+     "err": "El festival tiene tres escenarios.",
+     "accept": [
+      "siete",
+      "7"
+     ],
+     "bad": [
+      "tres escenarios",
+      "3 escenarios"
+     ],
+     "why": "The site has seven stages.",
+     "p": false
+    },
+    {
+     "t": "El DJ Martin Garrix toca el primer día.",
+     "p": false
+    },
+    {
+     "t": "Tomorrowland va a volver a Tailandia cada año hasta 2030.",
+     "err": "Tomorrowland va a volver a Tailandia cada año hasta 2027.",
+     "accept": [
+      "2030"
+     ],
+     "bad": [
+      "2027"
+     ],
+     "why": "The festival will be held there every year until 2030.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 870,
+   "s": [
+    {
+     "t": "Tomorrowland, considerado el mayor festival de música electrónica del mundo, celebra por primera vez una edición en Asia.",
+     "p": false
+    },
+    {
+     "t": "Durante tres días, el festival espera reunir a 150.000 personas de 187 países en una zona rural al sur de Bangkok.",
+     "err": "Durante tres días, el festival espera reunir a 15.000 personas de 187 países en una zona rural al sur de Bangkok.",
+     "accept": [
+      "150.000",
+      "150000",
+      "150 000",
+      "ciento cincuenta mil"
+     ],
+     "bad": [
+      "15.000",
+      "15000",
+      "15 000",
+      "quince mil"
+     ],
+     "why": "The festival expects 150,000 people.",
+     "p": true
+    },
+    {
+     "t": "El recinto, llamado Wisdom Valley, está rodeado de arrozales y colinas en la provincia de Chonburi.",
+     "p": false
+    },
+    {
+     "t": "Gracias a un acuerdo con el Gobierno tailandés, el festival se celebrará allí cada año hasta 2030.",
+     "err": "Gracias a un acuerdo con el Gobierno tailandés, el festival se celebrará allí cada año hasta 2027.",
+     "accept": [
+      "2030"
+     ],
+     "bad": [
+      "2027"
+     ],
+     "why": "The agreement keeps the festival there every year until 2030.",
+     "p": false
+    },
+    {
+     "t": "Todas las entradas, que costaban entre 150 y 600 dólares, se agotaron en pocas horas.",
+     "p": true
+    },
+    {
+     "t": "En los siete escenarios tocarán estrellas internacionales y también artistas tailandeses.",
+     "err": "En los tres escenarios tocarán estrellas internacionales y también artistas tailandeses.",
+     "accept": [
+      "siete",
+      "7"
+     ],
+     "bad": [
+      "tres escenarios",
+      "3 escenarios"
+     ],
+     "why": "The site has seven stages.",
+     "p": false
+    },
+    {
+     "t": "El neerlandés Martin Garrix abre el festival el viernes, y el trío Swedish House Mafia lo cierra el domingo.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1070,
+   "s": [
+    {
+     "t": "Tomorrowland, el festival belga considerado el mayor del mundo en música electrónica, celebra desde este viernes su primera edición en Asia.",
+     "p": false
+    },
+    {
+     "t": "El evento, que dura tres días, prevé reunir a 150.000 asistentes procedentes de 187 países en un paraje rural situado al sur de Bangkok.",
+     "err": "El evento, que dura tres días, prevé reunir a 15.000 asistentes procedentes de 187 países en un paraje rural situado al sur de Bangkok.",
+     "accept": [
+      "150.000",
+      "150000",
+      "150 000",
+      "ciento cincuenta mil"
+     ],
+     "bad": [
+      "15.000",
+      "15000",
+      "15 000",
+      "quince mil"
+     ],
+     "why": "The festival expects 150,000 people.",
+     "p": false
+    },
+    {
+     "t": "Gracias a un acuerdo firmado en 2025 con el Gobierno tailandés, el recinto de Wisdom Valley acogerá el festival cada año hasta 2030, lo que convierte a Tailandia en su tercera sede completa, junto a Bélgica y Brasil.",
+     "err": "Gracias a un acuerdo firmado en 2025 con el Gobierno tailandés, el recinto de Wisdom Valley acogerá el festival cada año hasta 2027, lo que convierte a Tailandia en su tercera sede completa, junto a Bélgica y Brasil.",
+     "accept": [
+      "2030"
+     ],
+     "bad": [
+      "2027"
+     ],
+     "why": "The agreement keeps the festival there every year until 2030.",
+     "p": true
+    },
+    {
+     "t": "La expectación era enorme: todas las entradas, con precios de entre 150 y 600 dólares, se agotaron en cuestión de horas.",
+     "p": false
+    },
+    {
+     "t": "El recinto cuenta con siete escenarios, por los que pasarán figuras internacionales como Martin Garrix, que encabeza la jornada inaugural, y Swedish House Mafia, que cerrará el festival el domingo.",
+     "err": "El recinto cuenta con tres escenarios, por los que pasarán figuras internacionales como Martin Garrix, que encabeza la jornada inaugural, y Swedish House Mafia, que cerrará el festival el domingo.",
+     "accept": [
+      "siete",
+      "7"
+     ],
+     "bad": [
+      "tres escenarios",
+      "3 escenarios"
+     ],
+     "why": "The site has seven stages.",
+     "p": false
+    },
+    {
+     "t": "Además, la programación incluye a artistas tailandeses para impulsar la escena electrónica local.",
+     "p": true
+    },
+    {
+     "t": "Con este estreno, Tailandia quiere consolidarse como destino de grandes eventos internacionales y recuperar las cifras de turistas de antes de la pandemia.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

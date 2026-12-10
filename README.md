@@ -6,10 +6,22 @@ Students choose French or Spanish, pick their interests and a reading level (Lex
 
 ## What is real and what is mocked
 
-- The six stories in `js/stories.js` are samples written for the prototype, with the errors planted by hand. In the full site, stories will be pulled from real news by interest and rewritten at each Lexile level.
-- "Open the original article" shows the true text in a panel. In the full site it links to the real article.
-- Scoring in `js/app.js` (`grade`) is a simple keyword and similarity check. The full site would use an AI grader.
+- The six stories in `js/stories.js` are samples written for the prototype. They are shown only until the daily job has made real stories for that language, with the errors planted by hand. In the full site, stories will be pulled from real news by interest and rewritten at each Lexile level.
+- For real stories, "Open the original article" links to the news site. For the samples it shows the true text in a panel.
+- Scoring in `js/app.js` (`grade`) runs in the browser: truthfulness checks the answer key for the corrected fact, and language compares the rewrite with the true sentence (accents, capitals, punctuation, wording).
 - Progress is saved in the browser's localStorage only.
+
+## Weekly stories (real news)
+
+A scheduled Claude task runs twice a week and follows [`pipeline/WEEKLY_TASK.md`](pipeline/WEEKLY_TASK.md). Each run takes the next 15 topic and language pairs in turn. For each one it lists recent articles from that topic's RSS feeds (`pipeline/feeds.json`), picks one that suits a high-school classroom, reads it, and writes it in French or Spanish at three reading levels, each with three planted factual errors and an answer key. Stories are saved in `data/stories/` and committed, and the site shows them in place of the samples. Stories older than 28 days are deleted.
+
+Helper scripts (run from the repo root after `npm ci --prefix pipeline`):
+- `node pipeline/next.mjs 15`: the topic and language pairs for this run
+- `node pipeline/candidates.mjs <topic> <fr|es>`: recent articles for a pair
+- `node pipeline/article.mjs <url>`: the text of one article
+- `node pipeline/save.mjs <draft.json>`: checks a drafted story and adds it to the site
+
+No API key or paid service is needed.
 
 ## Run it
 

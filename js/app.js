@@ -21,7 +21,19 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catc
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-const story = () => STORIES.find((x) => x.id === st.story);
+/* ---------- real stories made by the daily pipeline (data/stories) ---------- */
+let LIB = [];            // index entries
+const CACHE = {};        // id -> full story record
+const PIC = { sports: "ball", environment: "bees", animals: "bees", science: "robot", tech: "robot", gaming: "robot", music: "music", film: "music", food: "market", travel: "market" };
+const LX = { low: 680, mid: 850, high: 1050 };
+const isReal = (id) => LIB.some((x) => x.id === id);
+const card = (e) => ({ id: e.id, lang: e.lang, tags: [e.topic], kicker: e.kicker, title: e.title, blurb: e.blurb, pic: PIC[e.topic] || "paper", level: st.level, lexile: LX[st.level], real: true });
+function shapeReal(r) {
+  const L = r.levels[st.level] || r.levels.mid;
+  return { id: r.id, lang: r.lang, tags: [r.topic], kicker: r.kicker, title: r.title, blurb: r.blurb, source: r.source, url: r.url, pic: PIC[r.topic] || "paper", level: st.level, lexile: L.lexile,
+    s: L.s.map((x) => x.err ? { t: x.t, err: x.err, keys: [x.accept], bad: x.bad, why: x.why, p: x.p } : { t: x.t, p: x.p }) };
+}
+const story = () => CACHE[st.story] ? shapeReal(CACHE[st.story]) : STORIES.find((x) => x.id === st.story);
 const shown = (s) => s.err || s.t;
 
 /* ---------- pictures: grayscale editorial illustrations ---------- */
@@ -32,6 +44,7 @@ function pic(kind) {
     bees: '<g fill="#efefef" stroke="#555" stroke-width="3">' + [[60,60],[100,60],[140,60],[80,95],[120,95],[160,95],[60,130],[100,130],[140,130]].map(([x,y]) => `<path d="M${x} ${y-20}l17 10v20l-17 10l-17-10v-20z"/>`).join("") + '</g><g transform="translate(128 126) rotate(-20)"><ellipse rx="22" ry="14" fill="#2b2b2b"/><path d="M-8-13v26M4-14v28" stroke="#d9462c" stroke-width="5"/><ellipse cx="-4" cy="-18" rx="12" ry="8" fill="#fff" opacity=".85"/></g>',
     music: '<rect y="140" width="200" height="60" fill="#3d3d3d"/><path d="M20 140l30-60h100l30 60z" fill="#575757"/><circle cx="70" cy="70" r="40" fill="#fff" opacity=".35"/><circle cx="135" cy="62" r="30" fill="#fff" opacity=".25"/><g fill="#1e1e1e">' + [30,52,74,96,118,140,162].map((x,i) => `<circle cx="${x+4}" cy="${158+(i%2)*8}" r="9"/><rect x="${x-4}" y="${166+(i%2)*8}" width="16" height="30"/>`).join("") + '</g><path d="M92 40v36a9 9 0 1 1-6-8V44l34-8v30a9 9 0 1 1-6-8V44z" fill="#d9462c"/>',
     robot: '<rect y="150" width="200" height="50" fill="#bdbdbd"/><path d="M0 150q50-14 100 0t100 0v8H0z" fill="#8f8f8f"/><rect x="62" y="84" width="76" height="56" rx="10" fill="#2f2f2f"/><rect x="74" y="60" width="52" height="30" rx="6" fill="#4a4a4a"/><circle cx="90" cy="75" r="6" fill="#fff"/><circle cx="110" cy="75" r="6" fill="#fff"/><rect x="78" y="44" width="44" height="12" fill="#d9462c"/><circle cx="76" cy="146" r="12" fill="#1a1a1a"/><circle cx="124" cy="146" r="12" fill="#1a1a1a"/><path d="M138 110l26 22" stroke="#2f2f2f" stroke-width="7"/><rect x="156" y="132" width="18" height="10" fill="#efefef"/>',
+    paper: '<rect x="40" y="36" width="120" height="140" fill="#f4f4f4" transform="rotate(-4 100 106)"/><g transform="rotate(-4 100 106)" fill="#9a9a9a"><rect x="54" y="52" width="92" height="12" fill="#2a2a2a"/>' + [76,88,100,112,124,136,148,160].map((y) => `<rect x="54" y="${y}" width="${y % 24 ? 92 : 60}" height="5"/>`).join("") + '</g><path d="M60 118h70" stroke="#d9462c" stroke-width="4"/>',
     market: '<rect y="150" width="200" height="50" fill="#5d5d5d"/><path d="M20 70h160l-10 26H30z" fill="#efefef"/>' + [20,52,84,116,148].map((x,i) => `<path d="M${x} 70h32l-4 26h-24z" fill="${i%2?"#d9462c":"#3a3a3a"}"/>`).join("") + '<rect x="32" y="96" width="8" height="56" fill="#2a2a2a"/><rect x="160" y="96" width="8" height="56" fill="#2a2a2a"/><rect x="30" y="118" width="140" height="10" fill="#2a2a2a"/>' + [52,78,104,130].map((x) => `<circle cx="${x}" cy="112" r="9" fill="#f3f3f3"/>`).join("")
   };
   return `<svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}${art[kind] || ""}</svg>`;
@@ -40,6 +53,12 @@ function pic(kind) {
 /* ---------- routing ---------- */
 const VIEWS = ["home","setup","stories","read","results"];
 function route() {
+  if (st.story && isReal(st.story) && !CACHE[st.story]) {
+    fetch(`data/stories/${encodeURIComponent(st.story)}.json`).then((r) => r.ok ? r.json() : Promise.reject(r.status))
+      .then((d) => { CACHE[st.story] = d; route(); })
+      .catch(() => { st.story = null; save(); route(); });
+    return;
+  }
   let v = (location.hash || "#home").slice(1);
   if (!VIEWS.includes(v)) v = "home";
   if (v !== "home" && !st.lang) v = "home";
@@ -82,13 +101,15 @@ function countTopics() {
 function drawStories() {
   const L = LANGS[st.lang], lv = LEVELS.find((l) => l.id === st.level);
   $("stories-kick").textContent = `${L.name} · ${lv[st.lang]} (${lv.lx})`;
-  const mine = STORIES.filter((s) => s.lang === st.lang && s.tags.some((t) => st.interests.includes(t)));
-  const rest = STORIES.filter((s) => s.lang === st.lang && !mine.includes(s));
+  const real = LIB.filter((e) => e.lang === st.lang).map(card);
+  const pool = real.length ? real : STORIES.filter((s) => s.lang === st.lang);
+  const mine = pool.filter((s) => s.tags.some((t) => st.interests.includes(t)));
+  const rest = pool.filter((s) => !mine.includes(s));
   mine.sort((a, b) => (b.level === st.level) - (a.level === st.level));
   const names = st.interests.map((id) => (TOPICS.find((i) => i.id === id) || { label: id }).label.toLowerCase());
   $("stories-sub").textContent = mine.length ? `Picked for you from ${names.join(", ")}. Each one hides three false facts.` : `The prototype has no sample stories for ${names.join(", ")} yet, so here is everything in ${L.name}.`;
   const list = mine.length ? mine : rest;
-  const fit = (s) => s.level === st.level ? `<span class="fit yes">At your level · ${s.lexile}L</span>` : `<span class="fit">${s.level === "high" || (s.level === "mid" && st.level === "low") ? "Stretch" : "Easier"} · ${s.lexile}L</span>`;
+  const fit = (s) => s.real || s.level === st.level ? `<span class="fit yes">At your level · ${s.lexile}L</span>` : `<span class="fit">${s.level === "high" || (s.level === "mid" && st.level === "low") ? "Stretch" : "Easier"} · ${s.lexile}L</span>`;
   const lead = list[0];
   const item = (s) => `<button type="button" class="item" data-story="${s.id}"><span class="pic">${pic(s.pic)}</span><span><span class="meta">${esc(s.kicker)}</span><h3>${esc(s.title)}</h3><p>${esc(s.blurb)}</p>${fit(s)}</span></button>`;
   $("feed").innerHTML =
@@ -104,7 +125,7 @@ function drawRead() {
   s.s.forEach((x, i) => { paras[paras.length - 1].push(`<span class="s${st.flags[i] !== undefined ? " flag" : ""}" data-i="${i}" role="button" tabindex="0">${esc(shown(x))}</span>`); if (x.p) paras.push([]); });
   $("article").innerHTML =
     `<span class="meta">${esc(s.kicker)} · ${s.lexile}L</span><h1>${esc(s.title)}</h1>
-     <div class="byline"><span>${esc(s.source)}</span><button type="button" class="srcbtn" id="open-src">Open the original article</button></div>
+     <div class="byline"><span>${esc(s.source)}</span>${s.url ? `<a class="srcbtn" href="${esc(s.url)}" target="_blank" rel="noopener">Open the original article ↗</a>` : '<button type="button" class="srcbtn" id="open-src">Open the original article</button>'}</div>
      <p class="tip">Click any sentence you think is false. Then rewrite it in ${s.lang === "fr" ? "French" : "Spanish"} in the Corrections panel.</p>
      <div class="body">${paras.filter((p) => p.length).map((p) => `<p>${p.join(" ")}</p>`).join("")}</div>`;
   drawDesk();
@@ -183,8 +204,8 @@ function drawResults() {
      <div class="acts"><button type="button" class="btn red" id="retry">Revise my corrections</button><button type="button" class="btn ghost" id="another">Read another story</button></div></div>`;
   const bar = (label, v, notes) => `<div class="bar"><div class="lbl"><span>${label}</span><span>${v}%</span></div><div class="trk"><div class="val" data-w="${v}"></div></div><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`;
   $("res-list").innerHTML = `<div class="rgrid">` + graded.map((r, k) => r.found
-    ? `<div class="r"><h3 class="${r.g.truth === 100 ? "ok" : ""}">Error ${k + 1} · found</h3><dl><div><dt>In the story</dt><dd class="was">${esc(r.x.err)}</dd></div><div><dt>Your correction</dt><dd>${esc(st.flags[r.i])}</dd></div><div><dt>Model sentence</dt><dd>${esc(r.x.t)}</dd></div></dl><div class="bars">${bar("Truthfulness", r.g.truth, r.g.tNotes)}${bar("Language", r.g.lang, r.g.lNotes)}</div></div>`
-    : `<div class="r"><h3>Error ${k + 1} · missed</h3><dl><div><dt>In the story</dt><dd class="was">${esc(r.x.err)}</dd></div><div><dt>The original says</dt><dd>${esc(r.x.t)}</dd></div></dl><div class="bars">${bar("Truthfulness", 0, ["Not flagged."])}</div></div>`
+    ? `<div class="r"><h3 class="${r.g.truth === 100 ? "ok" : ""}">Error ${k + 1} · found</h3><dl><div><dt>In the story</dt><dd class="was">${esc(r.x.err)}</dd></div><div><dt>Your correction</dt><dd>${esc(st.flags[r.i])}</dd></div><div><dt>Model sentence</dt><dd>${esc(r.x.t)}</dd></div>${r.x.why && r.g.truth < 100 ? `<div><dt>Why</dt><dd>${esc(r.x.why)}</dd></div>` : ""}</dl><div class="bars">${bar("Truthfulness", r.g.truth, r.g.tNotes)}${bar("Language", r.g.lang, r.g.lNotes)}</div></div>`
+    : `<div class="r"><h3>Error ${k + 1} · missed</h3><dl><div><dt>In the story</dt><dd class="was">${esc(r.x.err)}</dd></div><div><dt>The original says</dt><dd>${esc(r.x.t)}</dd></div>${r.x.why ? `<div><dt>Why</dt><dd>${esc(r.x.why)}</dd></div>` : ""}</dl><div class="bars">${bar("Truthfulness", 0, ["Not flagged."])}</div></div>`
   ).join("") + (extra.length ? `<div class="miss"><h3>These sentences were already true (−5 each)</h3>${extra.map((i) => `<p>${esc(s.s[i].t)}</p>`).join("")}</div>` : "") + `</div>`;
   requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll(".val").forEach((el) => { el.style.width = el.dataset.w + "%"; })));
 }
@@ -241,5 +262,5 @@ document.addEventListener("keydown", (e) => {
   if ((e.key === "Enter" || e.key === " ") && e.target.matches(".s")) { e.preventDefault(); toggleFlag(+e.target.dataset.i); }
 });
 window.addEventListener("hashchange", route);
-route();
+fetch("data/stories/index.json").then((r) => r.ok ? r.json() : []).catch(() => []).then((d) => { LIB = Array.isArray(d) ? d : []; route(); });
 }
