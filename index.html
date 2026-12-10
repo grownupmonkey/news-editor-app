@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Correction Desk</title>
+<meta name="claude:search" content="A clickable prototype of a news-reading site for French and Spanish students. Students pick a language, their interests and a reading level, read a short news story with planted factual errors, compare it with the original, rewrite the wrong sentences and get a score for truthfulness and language. Styled like a bold black, white and red-orange newspaper site with serif headlines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=Caveat:wght@600&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">The<br>Correction<br>Desk</a>
+  <nav class="crumbs" id="crumbs" aria-label="Progress"></nav>
+  <button class="langpill" id="langpill" type="button" hidden></button>
+</header>
+
+<main id="app">
+
+<!-- HOME -->
+<section class="view" id="v-home">
+  <div class="hero band">
+    <div class="hero-in">
+      <div class="hero-top">
+        <div>
+          <h1>News you<br>can <span class="dim">fix</span><span class="dot">.</span></h1>
+          <p class="lede">Real stories, a few wrong facts. Find them, check the original, and rewrite them in French or Spanish.</p>
+        </div>
+        <div class="clips" aria-hidden="true">
+          <div class="clip c1">
+            <span class="meta">Musique et culture</span>
+            <p>Le festival <del>coûte 30 euros par personne</del> <ins>est gratuit pour tout le monde</ins>.</p>
+            <span class="stamp">Vrai ✓</span>
+          </div>
+          <div class="clip c2">
+            <span class="meta">Comida y cultura</span>
+            <p>El mercado tiene <del>diez</del> <ins>cuarenta</ins> puestos.</p>
+            <span class="stamp">Verdad ✓</span>
+          </div>
+        </div>
+      </div>
+      <h2 class="pick-h">Choose your language</h2>
+      <div class="langs">
+        <button class="lang" type="button" data-lang="fr">
+          <span class="lang-big" aria-hidden="true">Fr</span>
+          <span class="lang-name">Français</span>
+          <span class="lang-sub">Je lis en français</span>
+          <span class="go">Commencer</span>
+        </button>
+        <button class="lang" type="button" data-lang="es">
+          <span class="lang-big" aria-hidden="true">Es</span>
+          <span class="lang-name">Español</span>
+          <span class="lang-sub">Leo en español</span>
+          <span class="go">Empezar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="how band">
+    <div class="how-in">
+      <div class="redbox">
+        <h3><u>How it works</u></h3>
+        <ol class="pills">
+          <li>Read a story</li>
+          <li>Flag the false sentences</li>
+          <li>Rewrite them</li>
+          <li>Get your score</li>
+        </ol>
+      </div>
+      <div class="how-text">
+        <p class="strong">Every story has a few deliberate untruths hidden inside it.</p>
+        <p>Stories are matched to what you like and written at your reading level. Open the original article to check the facts, click any sentence you think is wrong, and rewrite it correctly in the target language.</p>
+        <p>Each correction is scored twice: once for truthfulness (did you fix the fact?) and once for language (is your sentence well written, with the right spelling and accents?).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SETUP -->
+<section class="view" id="v-setup" hidden>
+  <div class="band dark slim">
+    <div class="wrap">
+      <p class="kick" id="setup-kick"></p>
+      <h1 class="h1s" id="setup-title"></h1>
+    </div>
+  </div>
+  <div class="band grey">
+    <div class="wrap setup">
+      <div class="card">
+        <h2 class="h2">What are you into?</h2>
+        <p class="muted">Pick one or more. Your stories come from these topics.</p>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="card">
+        <h2 class="h2">Your reading level</h2>
+        <p class="muted">Your teacher can set this for you. Lexile ranges are approximate.</p>
+        <div class="levels" id="levels"></div>
+      </div>
+      <div class="setup-go">
+        <button class="btn red" id="to-stories" type="button">See my stories</button>
+        <p class="hint" id="setup-hint" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="view" id="v-stories" hidden>
+  <div class="band dark slim">
+    <div class="wrap">
+      <p class="kick" id="stories-kick"></p>
+      <h1 class="h1s">Today's stories</h1>
+      <p class="lede small" id="stories-sub"></p>
+    </div>
+  </div>
+  <div class="band grey">
+    <div class="wrap feed" id="feed"></div>
+    <p class="fine wrap">Sample stories written for this prototype.</p>
+  </div>
+</section>
+
+<!-- READ -->
+<section class="view" id="v-read" hidden>
+  <div class="band grey readband">
+    <div class="wrap read">
+      <article class="card article" id="article"></article>
+      <aside class="desk" id="desk"></aside>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="view" id="v-results" hidden>
+  <div class="band dark slim">
+    <div class="wrap res-head" id="res-head"></div>
+  </div>
+  <div class="band grey">
+    <div class="wrap" id="res-list"></div>
+    <p class="fine wrap">Prototype scoring: a simple keyword and similarity check. The full site will score with an AI grader.</p>
+  </div>
+</section>
+
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <button class="x" id="sheet-x" type="button" aria-label="Close">×</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+
+<footer class="foot band dark">
+  <p>The Correction Desk · a reading-comprehension prototype for French and Spanish classes</p>
+</footer>
+
+<script src="js/stories.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
