@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-10-fr-sports-euro-de-handball-les-bleues-battent-largement-l-uk",
+ "date": "2026-12-10",
+ "lang": "fr",
+ "topic": "sports",
+ "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/les-francaises-deroulent-face-a-l-ukraine-et-signent-une-troisieme-victoire-de-rang-a-l-euro-de-handball_8322318.html",
+ "source": "franceinfo Sports",
+ "published": "2026-12-09",
+ "title": "Euro de handball : les Bleues battent largement l'Ukraine",
+ "kicker": "Handball",
+ "blurb": "Troisième victoire de suite pour l'équipe de France féminine à l'Euro en Pologne.",
+ "levels": {
+  "low": {
+   "lexile": 660,
+   "s": [
+    {
+     "t": "L'équipe de France féminine de handball joue l'Euro en Pologne.",
+     "p": false
+    },
+    {
+     "t": "Mercredi soir, elle a joué contre l'Ukraine à Katowice.",
+     "p": false
+    },
+    {
+     "t": "Les Françaises ont gagné 40 à 26.",
+     "err": "Les Françaises ont gagné 30 à 26.",
+     "accept": [
+      "40",
+      "quarante"
+     ],
+     "bad": [
+      "30",
+      "trente"
+     ],
+     "why": "France won 40-26.",
+     "p": true
+    },
+    {
+     "t": "C'est leur troisième victoire de suite.",
+     "p": false
+    },
+    {
+     "t": "À la mi-temps, le score était déjà de 21 à 8.",
+     "p": false
+    },
+    {
+     "t": "Alicia Toublanc-Nicolas a marqué onze buts.",
+     "err": "Alicia Toublanc-Nicolas a marqué quatre buts.",
+     "accept": [
+      "onze",
+      "11"
+     ],
+     "bad": [
+      "quatre",
+      "4"
+     ],
+     "why": "Alicia Toublanc-Nicolas scored 11 goals.",
+     "p": false
+    },
+    {
+     "t": "La gardienne Laura Glauser a fait de bons arrêts.",
+     "p": true
+    },
+    {
+     "t": "La France est première de son groupe.",
+     "p": false
+    },
+    {
+     "t": "Vendredi, elle joue contre les Pays-Bas.",
+     "err": "Vendredi, elle joue contre l'Espagne.",
+     "accept": [
+      "pays-bas",
+      "pays bas",
+      "neerland",
+      "hollande"
+     ],
+     "bad": [
+      "espagne"
+     ],
+     "why": "France's next match, on Friday, is against the Netherlands.",
+     "p": false
+    },
+    {
+     "t": "Dimanche, elle affronte l'Allemagne.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "À l'Euro de handball en Pologne, l'équipe de France féminine continue sa série de victoires.",
+     "p": false
+    },
+    {
+     "t": "Mercredi soir à Katowice, les Bleues ont battu l'Ukraine sur le score de 40 à 26.",
+     "err": "Mercredi soir à Katowice, les Bleues ont battu l'Ukraine sur le score de 30 à 26.",
+     "accept": [
+      "40",
+      "quarante"
+     ],
+     "bad": [
+      "30",
+      "trente"
+     ],
+     "why": "France won 40-26.",
+     "p": false
+    },
+    {
+     "t": "Deux jours plus tôt, elles avaient déjà gagné facilement contre les îles Féroé.",
+     "p": true
+    },
+    {
+     "t": "Grâce à une défense solide et à des contre-attaques rapides, elles menaient 21 à 8 à la mi-temps.",
+     "p": false
+    },
+    {
+     "t": "L'ailière Alicia Toublanc-Nicolas a été la meilleure joueuse du match avec onze buts.",
+     "err": "L'ailière Alicia Toublanc-Nicolas a été la meilleure joueuse du match avec quatre buts.",
+     "accept": [
+      "onze",
+      "11"
+     ],
+     "bad": [
+      "quatre",
+      "4"
+     ],
+     "why": "Alicia Toublanc-Nicolas scored 11 goals.",
+     "p": false
+    },
+    {
+     "t": "Nina Dury a ajouté six buts, et la gardienne Laura Glauser a réussi cinq arrêts.",
+     "p": true
+    },
+    {
+     "t": "Déjà sûres de finir premières de leur groupe, les Françaises passent au tour principal avec beaucoup de confiance.",
+     "p": false
+    },
+    {
+     "t": "Elles joueront d'abord contre les Pays-Bas vendredi, puis contre l'Allemagne dimanche.",
+     "err": "Elles joueront d'abord contre l'Espagne vendredi, puis contre l'Allemagne dimanche.",
+     "accept": [
+      "pays-bas",
+      "pays bas",
+      "neerland",
+      "hollande"
+     ],
+     "bad": [
+      "espagne"
+     ],
+     "why": "France plays the Netherlands on Friday.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "L'équipe de France féminine de handball, vice-championne olympique, poursuit son parcours sans faute à l'Euro, qui se déroule en Pologne.",
+     "p": false
+    },
+    {
+     "t": "Mercredi soir à Katowice, lors de la troisième journée du tour préliminaire, les Bleues ont dominé l'Ukraine sur le score sans appel de 40 à 26.",
+     "err": "Mercredi soir à Katowice, lors de la troisième journée du tour préliminaire, les Bleues ont dominé l'Ukraine sur le score sans appel de 30 à 26.",
+     "accept": [
+      "40",
+      "quarante"
+     ],
+     "bad": [
+      "30",
+      "trente"
+     ],
+     "why": "France won 40-26.",
+     "p": false
+    },
+    {
+     "t": "Leur adversaire, dépassé du début à la fin, n'a jamais été en mesure de rivaliser.",
+     "p": true
+    },
+    {
+     "t": "S'appuyant sur une défense solide et des contre-attaques très efficaces, les Françaises menaient déjà 21 à 8 à la pause, avant de gérer tranquillement leur avance.",
+     "p": false
+    },
+    {
+     "t": "Alicia Toublanc-Nicolas, auteure de onze buts, a porté son équipe, tandis que Nina Dury en a marqué six et que la gardienne Laura Glauser a réalisé cinq arrêts.",
+     "err": "Alicia Toublanc-Nicolas, auteure de quatre buts, a porté son équipe, tandis que Nina Dury en a marqué six et que la gardienne Laura Glauser a réalisé cinq arrêts.",
+     "accept": [
+      "onze",
+      "11"
+     ],
+     "bad": [
+      "quatre",
+      "4"
+     ],
+     "why": "Alicia Toublanc-Nicolas scored 11 goals.",
+     "p": true
+    },
+    {
+     "t": "Assurées de terminer premières de leur groupe, les Bleues abordent le tour principal avec trois victoires et beaucoup de confiance.",
+     "p": false
+    },
+    {
+     "t": "Celui-ci commencera vendredi face aux Pays-Bas, avant un choc très attendu contre l'Allemagne, vice-championne du monde, dimanche.",
+     "err": "Celui-ci commencera vendredi face à l'Espagne, avant un choc très attendu contre l'Allemagne, vice-championne du monde, dimanche.",
+     "accept": [
+      "pays-bas",
+      "pays bas",
+      "neerland",
+      "hollande"
+     ],
+     "bad": [
+      "espagne"
+     ],
+     "why": "The main round starts on Friday against the Netherlands.",
+     "p": false
+    },
+    {
+     "t": "Enfin, elles affronteront la Suède et la Croatie les 15 et 16 décembre pour tenter d'atteindre le dernier carré.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

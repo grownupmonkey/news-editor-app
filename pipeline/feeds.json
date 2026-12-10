@@ -1,0 +1,63 @@
+{
+  "_note": "RSS feeds the weekly task reads, by topic and language. Names must match the outlets listed in js/topics.js. All feeds were checked on 2026-12-10.",
+  "world": {
+    "fr": [["RFI", "https://www.rfi.fr/fr/rss"], ["France 24", "https://www.france24.com/fr/rss"], ["franceinfo", "https://www.francetvinfo.fr/monde.rss"]],
+    "es": [["BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"], ["DW Español", "https://rss.dw.com/rdf/rss-sp-all"], ["France 24 Español", "https://www.france24.com/es/rss"]]
+  },
+  "national": {
+    "fr": [["franceinfo", "https://www.francetvinfo.fr/france.rss"], ["Radio-Canada ICI", "https://ici.radio-canada.ca/rss/4159"], ["TV5MONDE", "https://information.tv5monde.com/rss.xml"]],
+    "es": [["RTVE Noticias", "https://www.rtve.es/rss/temas_noticias.xml"], ["El País", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"], ["El País América", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"]]
+  },
+  "teen": {
+    "fr": [["Phosphore", "https://www.phosphore.com/feed/"], ["L'Étudiant", "https://www.letudiant.fr/rss.xml"], ["franceinfo Éducation", "https://www.francetvinfo.fr/societe/education.rss"]],
+    "es": [["El País Educación", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/educacion/portada"], ["20minutos", "https://www.20minutos.es/rss/"], ["BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"]]
+  },
+  "sports": {
+    "fr": [["franceinfo Sports", "https://www.francetvinfo.fr/sports.rss"], ["20 Minutes Sport", "https://www.20minutes.fr/feeds/rss-sport.xml"]],
+    "es": [["Marca", "https://www.marca.com/rss/portada.xml"], ["El País Deportes", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/deportes/portada"], ["20minutos Deportes", "https://www.20minutos.es/rss/deportes/"]]
+  },
+  "environment": {
+    "fr": [["Reporterre", "https://reporterre.net/spip.php?page=backend"], ["20 Minutes Planète", "https://www.20minutes.fr/feeds/rss-planete.xml"]],
+    "es": [["EFEverde", "https://efeverde.com/feed/"], ["El País Clima", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/clima-y-medio-ambiente/portada"], ["20minutos Medio ambiente", "https://www.20minutos.es/rss/medio-ambiente/"]]
+  },
+  "science": {
+    "fr": [["Futura Sciences", "https://www.futura-sciences.com/rss/actualites.xml"], ["Sciences et Avenir", "https://www.sciencesetavenir.fr/rss.xml"], ["franceinfo Sciences", "https://www.francetvinfo.fr/sciences.rss"]],
+    "es": [["Muy Interesante", "https://www.muyinteresante.com/feed"], ["El País Ciencia", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"], ["20minutos Ciencia", "https://www.20minutos.es/rss/ciencia/"]]
+  },
+  "tech": {
+    "fr": [["Numerama", "https://www.numerama.com/feed/"], ["franceinfo Internet", "https://www.francetvinfo.fr/internet.rss"], ["20 Minutes High-tech", "https://www.20minutes.fr/feeds/rss-high-tech.xml"]],
+    "es": [["Xataka", "https://www.xataka.com/feedburner.xml"], ["Hipertextual", "https://www.hipertextual.com/feed"], ["El País Tecnología", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"]]
+  },
+  "gaming": {
+    "fr": [["Jeuxvideo.com", "https://www.jeuxvideo.com/rss/rss-news.xml"], ["Numerama", "https://www.numerama.com/feed/"]],
+    "es": [["3DJuegos", "https://www.3djuegos.com/feedburner.xml"], ["20minutos Videojuegos", "https://www.20minutos.es/rss/videojuegos/"]]
+  },
+  "music": {
+    "fr": [["franceinfo Musique", "https://www.francetvinfo.fr/culture/musique.rss"], ["20 Minutes Culture", "https://www.20minutes.fr/feeds/rss-culture.xml"]],
+    "es": [["20minutos Música", "https://www.20minutos.es/rss/musica/"], ["El País Cultura", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"]]
+  },
+  "film": {
+    "fr": [["AlloCiné", "https://www.allocine.fr/rss/news.xml"], ["franceinfo Cinéma", "https://www.francetvinfo.fr/culture/cinema.rss"]],
+    "es": [["SensaCine", "https://www.sensacine.com/rss/noticias.xml"], ["Fotogramas", "https://www.fotogramas.es/rss/all.xml/"], ["20minutos Cine", "https://www.20minutos.es/rss/cine/"]]
+  },
+  "fashion": {
+    "fr": [["Vogue France", "https://www.vogue.fr/feed/rss"], ["franceinfo Mode", "https://www.francetvinfo.fr/culture/mode.rss"]],
+    "es": [["Vogue España", "https://www.vogue.es/feed/rss"]]
+  },
+  "food": {
+    "fr": [["franceinfo Culture", "https://www.francetvinfo.fr/culture.rss"], ["20 Minutes", "https://www.20minutes.fr/feeds/rss-insolite.xml"]],
+    "es": [["Directo al Paladar", "https://www.directoalpaladar.com/feedburner.xml"], ["El País Gastronomía", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/gastronomia/portada"], ["20minutos Gastronomía", "https://www.20minutos.es/rss/gastronomia/"]]
+  },
+  "animals": {
+    "fr": [["Futura Sciences", "https://www.futura-sciences.com/rss/actualites.xml"], ["Sciences et Avenir", "https://www.sciencesetavenir.fr/rss.xml"], ["20 Minutes Planète", "https://www.20minutes.fr/feeds/rss-planete.xml"]],
+    "es": [["Muy Interesante", "https://www.muyinteresante.com/feed"], ["EFEverde", "https://efeverde.com/feed/"], ["20minutos Ciencia", "https://www.20minutos.es/rss/ciencia/"]]
+  },
+  "travel": {
+    "fr": [["TV5MONDE", "https://information.tv5monde.com/rss.xml"], ["RFI", "https://www.rfi.fr/fr/rss"]],
+    "es": [["20minutos Viajes", "https://www.20minutos.es/rss/viajes/"], ["BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"]]
+  },
+  "weird": {
+    "fr": [["20 Minutes Insolite", "https://www.20minutes.fr/feeds/rss-insolite.xml"], ["franceinfo", "https://www.francetvinfo.fr/titres.rss"]],
+    "es": [["20minutos", "https://www.20minutos.es/rss/"], ["BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"], ["Muy Interesante", "https://www.muyinteresante.com/feed"]]
+  }
+}

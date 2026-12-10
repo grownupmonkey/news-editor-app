@@ -89,9 +89,19 @@
   <div class="band grey">
     <div class="wrap setup">
       <div class="card">
-        <h2 class="h2">What are you into?</h2>
-        <p class="muted">Pick one or more. Your stories come from these topics.</p>
-        <div class="chips" id="chips"></div>
+        <div class="topic-head">
+          <div>
+            <h2 class="h2">What are you into?</h2>
+            <p class="muted">Pick as many topics as you like. They decide which news sites your stories come from.</p>
+          </div>
+          <div class="topic-tools">
+            <span class="tcount" id="tcount" aria-live="polite"></span>
+            <button class="mini" type="button" id="t-all">Select all</button>
+            <button class="mini" type="button" id="t-none">Clear</button>
+          </div>
+        </div>
+        <div class="topics" id="topics"></div>
+        <p class="fine left">Every source is chosen for high-school readers, and stories about violent crime, graphic content or adult themes are left out.</p>
       </div>
       <div class="card">
         <h2 class="h2">Your reading level</h2>
@@ -138,7 +148,7 @@
   </div>
   <div class="band grey">
     <div class="wrap" id="res-list"></div>
-    <p class="fine wrap">Prototype scoring: a simple keyword and similarity check. The full site will score with an AI grader.</p>
+    <p class="fine wrap">Scoring checks your corrected fact against the original article, then looks at accents, capitals, punctuation and wording.</p>
   </div>
 </section>
 
@@ -155,6 +165,7 @@
   <p>The Correction Desk · a reading-comprehension prototype for French and Spanish classes</p>
 </footer>
 
+<script src="js/topics.js"></script>
 <script src="js/stories.js"></script>
 <script src="js/app.js"></script>
 </body>

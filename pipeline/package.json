@@ -1,0 +1,13 @@
+{
+  "name": "correction-desk-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Helper scripts the weekly Claude task uses to find articles, read them, and save stories.",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "jsdom": "^31.1.0"
+  }
+}
