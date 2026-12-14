@@ -59,16 +59,14 @@ Each line is `<topic> <lang>`, for example `sports fr`.
 
 `p: true` starts a new paragraph after that sentence. `topic` is the topic id from the pair, and `source` is the feed name that `candidates.mjs` printed.
 
-## Finish: open a pull request (never push to main)
+## Finish: publish directly to main
+
+Josh approved automatic publishing, so there is no pull request. Change nothing outside `data/stories`.
 
 ```bash
-D=$(date -u +%F)
-git checkout -b stories/$D
 git add data/stories
-git commit -m "Add stories for $D"
-git push -u origin stories/$D
+git commit -m "Add stories for $(date -u +%F)"
+git push origin main
 ```
 
-Then open a PR into `main` with `gh api repos/grownupmonkey/news-editor-app/pulls -f title="Stories for $D" -f head=stories/$D -f base=main -F body=@/tmp/pr.md`, and assign `grownupmonkey` to it (`gh api -X POST repos/grownupmonkey/news-editor-app/issues/<number>/assignees -f 'assignees[]=grownupmonkey'`). The PR body lists each story as `topic, language, title, source` and any pairs skipped with the reason. Josh merges it, and the stories go live.
-
-If `pipeline/` is not on `main` yet, stop and say so: the setup PR has not been merged.
+If the push is rejected, run `git pull --rebase origin main` and push again. End with a short summary: stories saved (topic, language, title), pairs skipped with the reason, and a rough note of how much work the run took.
