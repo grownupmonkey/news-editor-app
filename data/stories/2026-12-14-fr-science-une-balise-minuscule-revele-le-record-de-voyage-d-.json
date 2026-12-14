@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-14-fr-science-une-balise-minuscule-revele-le-record-de-voyage-d-",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "science",
+ "url": "https://www.futura-sciences.com/planete/actualites/oiseaux-chercheurs-fixent-balise-006-gramme-colibri-38-jours-plus-tard-ils-decouvrent-quil-parcouru-6-526-kilometres-140091/",
+ "source": "Futura Sciences",
+ "published": "2026-12-12",
+ "title": "Une balise minuscule révèle le record de voyage d'un colibri",
+ "kicker": "Oiseaux",
+ "blurb": "Grâce à un émetteur solaire très léger, des chercheurs ont suivi la migration de onze colibris.",
+ "levels": {
+  "low": {
+   "lexile": 670,
+   "s": [
+    {
+     "t": "Les colibris sont de très petits oiseaux.",
+     "p": false
+    },
+    {
+     "t": "Ils pèsent moins de cinq grammes, donc ils sont difficiles à suivre.",
+     "p": false
+    },
+    {
+     "t": "Une équipe de l'Université de Memphis a créé une balise spéciale.",
+     "err": "Une équipe de l'Université de Miami a créé une balise spéciale.",
+     "accept": [
+      "memphis"
+     ],
+     "bad": [
+      "miami"
+     ],
+     "why": "The team was led by Emma M. Rhodes of the University of Memphis.",
+     "p": false
+    },
+    {
+     "t": "Elle fonctionne avec le soleil et pèse seulement 0,06 gramme.",
+     "p": true
+    },
+    {
+     "t": "En 2025, les chercheurs ont mis cette balise sur onze colibris.",
+     "p": false
+    },
+    {
+     "t": "Toutes les trois secondes, la balise envoie un signal.",
+     "err": "Toutes les trente secondes, la balise envoie un signal.",
+     "accept": [
+      "trois secondes",
+      "3 secondes"
+     ],
+     "bad": [
+      "trente secondes",
+      "30 secondes"
+     ],
+     "why": "The tags send a signal every three seconds.",
+     "p": false
+    },
+    {
+     "t": "Des appareils proches reçoivent ce signal et donnent la position de l'oiseau.",
+     "p": true
+    },
+    {
+     "t": "Un colibri mâle a volé de l'Alabama jusqu'en Alaska.",
+     "p": false
+    },
+    {
+     "t": "Il a parcouru 6 526 kilomètres en 38 jours.",
+     "err": "Il a parcouru 6 526 kilomètres en 58 jours.",
+     "accept": [
+      "38 jours",
+      "trente-huit",
+      "trente huit"
+     ],
+     "bad": [
+      "58 jours",
+      "cinquante-huit",
+      "cinquante huit"
+     ],
+     "why": "The male rufous hummingbird flew 6,526 km in only 38 days.",
+     "p": false
+    },
+    {
+     "t": "C'est un record pour ces oiseaux.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Comme les colibris pèsent moins de cinq grammes, il est très difficile de les suivre avec des appareils de géolocalisation classiques.",
+     "p": false
+    },
+    {
+     "t": "Pour résoudre ce problème, une équipe de l'Université de Memphis a inventé une balise solaire qui ne pèse que 0,06 gramme.",
+     "err": "Pour résoudre ce problème, une équipe de l'Université de Miami a inventé une balise solaire qui ne pèse que 0,06 gramme.",
+     "accept": [
+      "memphis"
+     ],
+     "bad": [
+      "miami"
+     ],
+     "why": "The team was led by Emma M. Rhodes of the University of Memphis.",
+     "p": false
+    },
+    {
+     "t": "Au printemps 2025, les chercheurs l'ont fixée sur onze colibris, en Alabama et en Floride.",
+     "p": true
+    },
+    {
+     "t": "La balise envoie un signal toutes les trois secondes, qui peut être capté par des appareils compatibles situés à environ 200 mètres.",
+     "err": "La balise envoie un signal toutes les trente secondes, qui peut être capté par des appareils compatibles situés à environ 200 mètres.",
+     "accept": [
+      "trois secondes",
+      "3 secondes"
+     ],
+     "bad": [
+      "trente secondes",
+      "30 secondes"
+     ],
+     "why": "The tags send a signal every three seconds.",
+     "p": false
+    },
+    {
+     "t": "Les scientifiques ont ainsi obtenu plus de 23 000 positions, aux États-Unis, au Mexique et au Canada.",
+     "p": false
+    },
+    {
+     "t": "Un colibri roux mâle a parcouru 6 526 kilomètres entre l'Alabama et l'Alaska en seulement 38 jours, ce qui est un record.",
+     "err": "Un colibri roux mâle a parcouru 6 526 kilomètres entre l'Alabama et l'Alaska en seulement 58 jours, ce qui est un record.",
+     "accept": [
+      "38 jours",
+      "trente-huit",
+      "trente huit"
+     ],
+     "bad": [
+      "58 jours",
+      "cinquante-huit",
+      "cinquante huit"
+     ],
+     "why": "The male rufous hummingbird flew 6,526 km in only 38 days.",
+     "p": true
+    },
+    {
+     "t": "Un autre oiseau a même fait une boucle de 345 kilomètres avant de continuer sa route.",
+     "p": false
+    },
+    {
+     "t": "Les chercheurs doivent maintenant vérifier si la balise a des effets sur la santé des colibris.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Pesant moins de cinq grammes, les colibris sont si petits que les dispositifs de géolocalisation habituels ne permettent pas de suivre leurs déplacements.",
+     "p": false
+    },
+    {
+     "t": "Pour contourner cet obstacle, une équipe dirigée par Emma M. Rhodes, de l'Université de Memphis, a mis au point un émetteur solaire fonctionnant en Bluetooth et ne pesant que 0,06 gramme.",
+     "err": "Pour contourner cet obstacle, une équipe dirigée par Emma M. Rhodes, de l'Université de Miami, a mis au point un émetteur solaire fonctionnant en Bluetooth et ne pesant que 0,06 gramme.",
+     "accept": [
+      "memphis"
+     ],
+     "bad": [
+      "miami"
+     ],
+     "why": "The team was led by Emma M. Rhodes of the University of Memphis.",
+     "p": false
+    },
+    {
+     "t": "Au printemps 2025, les chercheurs en ont équipé onze colibris de deux espèces différentes sur les côtes de l'Alabama et de la Floride.",
+     "p": true
+    },
+    {
+     "t": "Toutes les trois secondes, ces balises émettent un signal qu'un appareil compatible situé dans un rayon d'environ 200 mètres peut capter, avant de transmettre automatiquement la position de l'oiseau.",
+     "err": "Toutes les trente secondes, ces balises émettent un signal qu'un appareil compatible situé dans un rayon d'environ 200 mètres peut capter, avant de transmettre automatiquement la position de l'oiseau.",
+     "accept": [
+      "trois secondes",
+      "3 secondes"
+     ],
+     "bad": [
+      "trente secondes",
+      "30 secondes"
+     ],
+     "why": "The tags send a signal every three seconds.",
+     "p": false
+    },
+    {
+     "t": "L'étude, publiée dans la revue Ecology and Evolution, rassemble ainsi 23 784 points de localisation répartis dans 23 États américains, au Mexique et au Canada.",
+     "p": false
+    },
+    {
+     "t": "Parmi ces oiseaux, un colibri roux mâle a établi un record en parcourant 6 526 kilomètres entre l'Alabama et l'Alaska en seulement 38 jours.",
+     "err": "Parmi ces oiseaux, un colibri roux mâle a établi un record en parcourant 6 526 kilomètres entre l'Alabama et l'Alaska en seulement 58 jours.",
+     "accept": [
+      "38 jours",
+      "trente-huit",
+      "trente huit"
+     ],
+     "bad": [
+      "58 jours",
+      "cinquante-huit",
+      "cinquante huit"
+     ],
+     "why": "The male rufous hummingbird flew 6,526 km in only 38 days.",
+     "p": true
+    },
+    {
+     "t": "Si cette technologie ouvre de nouvelles perspectives, les scientifiques doivent encore déterminer ses éventuels effets à long terme sur le comportement et la survie de ces oiseaux.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

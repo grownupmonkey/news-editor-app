@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-14-fr-national-les-premiers-playmobil-alsaciens-font-un-carton",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "national",
+ "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/en-meme-pas-dix-minutes-tout-a-ete-vendu-les-playmobil-alsaciens-s-arrachent-a-prix-d-or_8327745.html",
+ "source": "franceinfo",
+ "published": "2026-12-13",
+ "title": "Les premiers Playmobil alsaciens font un carton",
+ "kicker": "Jouets",
+ "blurb": "Haërtzele et Seppi, deux figurines aux couleurs de l'Alsace, ont disparu des magasins en quelques jours.",
+ "levels": {
+  "low": {
+   "lexile": 650,
+   "s": [
+    {
+     "t": "Playmobil a créé deux nouvelles figurines pour l'Alsace.",
+     "p": false
+    },
+    {
+     "t": "Elles s'appellent Haërtzele et Seppi.",
+     "p": false
+    },
+    {
+     "t": "Ils portent des habits traditionnels et ont une cigogne avec eux.",
+     "p": false
+    },
+    {
+     "t": "Les figurines sont sorties le 2 décembre.",
+     "err": "Les figurines sont sorties le 9 décembre.",
+     "accept": [
+      "2 décembre",
+      "deux décembre"
+     ],
+     "bad": [
+      "9 décembre",
+      "neuf décembre"
+     ],
+     "why": "The figures went on sale on 2 December.",
+     "p": true
+    },
+    {
+     "t": "C'est la première fois que Playmobil fait des figurines pour une région française.",
+     "p": false
+    },
+    {
+     "t": "En quelques jours, 21 000 boîtes ont été vendues.",
+     "err": "En quelques jours, 12 000 boîtes ont été vendues.",
+     "accept": [
+      "21 000",
+      "21000",
+      "21.000",
+      "vingt-et-un mille",
+      "vingt et un mille"
+     ],
+     "bad": [
+      "12 000",
+      "12000",
+      "12.000",
+      "douze mille"
+     ],
+     "why": "21,000 sets were sold in a few days.",
+     "p": false
+    },
+    {
+     "t": "Beaucoup de magasins n'en ont plus.",
+     "p": true
+    },
+    {
+     "t": "Sur Internet, des gens vendent la boîte jusqu'à 90 euros.",
+     "err": "Sur Internet, des gens vendent la boîte jusqu'à 60 euros.",
+     "accept": [
+      "90 euros",
+      "quatre-vingt-dix"
+     ],
+     "bad": [
+      "60 euros",
+      "soixante"
+     ],
+     "why": "Online ads ask up to 90 euros per set, six times the original price.",
+     "p": false
+    },
+    {
+     "t": "C'est six fois plus cher que le prix normal.",
+     "p": false
+    },
+    {
+     "t": "Playmobil pense faire une nouvelle édition au début de 2027.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 840,
+   "s": [
+    {
+     "t": "En Alsace, deux petites figurines Playmobil sont devenues presque impossibles à trouver dans les magasins.",
+     "p": false
+    },
+    {
+     "t": "Haërtzele et Seppi, un couple en costume traditionnel accompagné d'une cigogne, sont sortis le 2 décembre.",
+     "err": "Haërtzele et Seppi, un couple en costume traditionnel accompagné d'une cigogne, sont sortis le 9 décembre.",
+     "accept": [
+      "2 décembre",
+      "deux décembre"
+     ],
+     "bad": [
+      "9 décembre",
+      "neuf décembre"
+     ],
+     "why": "The figures went on sale on 2 December.",
+     "p": false
+    },
+    {
+     "t": "C'est la première fois que la marque crée des figurines consacrées à une région française.",
+     "p": true
+    },
+    {
+     "t": "Ce sont des entreprises alsaciennes, comme une confiserie, qui ont convaincu Playmobil de se lancer dans ce projet.",
+     "p": false
+    },
+    {
+     "t": "Le succès a été immédiat, puisque 21 000 coffrets ont été vendus en quelques jours.",
+     "err": "Le succès a été immédiat, puisque 12 000 coffrets ont été vendus en quelques jours.",
+     "accept": [
+      "21 000",
+      "21000",
+      "21.000",
+      "vingt-et-un mille",
+      "vingt et un mille"
+     ],
+     "bad": [
+      "12 000",
+      "12000",
+      "12.000",
+      "douze mille"
+     ],
+     "why": "21,000 sets were sold in a few days.",
+     "p": false
+    },
+    {
+     "t": "Dans un magasin, tout le stock est parti en moins de dix minutes, et des clients appellent encore pour en trouver.",
+     "p": true
+    },
+    {
+     "t": "Sur Internet, certaines annonces proposent le coffret jusqu'à 90 euros, soit six fois son prix d'origine.",
+     "err": "Sur Internet, certaines annonces proposent le coffret jusqu'à 60 euros, soit six fois son prix d'origine.",
+     "accept": [
+      "90 euros",
+      "quatre-vingt-dix"
+     ],
+     "bad": [
+      "60 euros",
+      "soixante"
+     ],
+     "why": "Online ads ask up to 90 euros per set, six times the original price.",
+     "p": false
+    },
+    {
+     "t": "Les fans patients peuvent toutefois attendre, car Playmobil envisage une nouvelle édition au début de l'année 2027.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1050,
+   "s": [
+    {
+     "t": "Une chope de bière à la main, une coiffe traditionnelle sur la tête et une cigogne à leurs côtés, Haërtzele et Seppi sont devenus les jouets les plus recherchés d'Alsace.",
+     "p": false
+    },
+    {
+     "t": "Depuis leur sortie le 2 décembre, ces figurines, les toutes premières que Playmobil consacre à une région française, battent tous les records.",
+     "err": "Depuis leur sortie le 9 décembre, ces figurines, les toutes premières que Playmobil consacre à une région française, battent tous les records.",
+     "accept": [
+      "2 décembre",
+      "deux décembre"
+     ],
+     "bad": [
+      "9 décembre",
+      "neuf décembre"
+     ],
+     "why": "The figures went on sale on 2 December.",
+     "p": false
+    },
+    {
+     "t": "À l'origine du projet, ce sont des entreprises alsaciennes, notamment une confiserie de Gertwiller, qui ont réussi à convaincre la célèbre marque.",
+     "p": true
+    },
+    {
+     "t": "En quelques jours seulement, 21 000 coffrets se sont écoulés, si bien qu'une seule boutique de toute la région en aurait encore en stock.",
+     "err": "En quelques jours seulement, 12 000 coffrets se sont écoulés, si bien qu'une seule boutique de toute la région en aurait encore en stock.",
+     "accept": [
+      "21 000",
+      "21000",
+      "21.000",
+      "vingt-et-un mille",
+      "vingt et un mille"
+     ],
+     "bad": [
+      "12 000",
+      "12000",
+      "12.000",
+      "douze mille"
+     ],
+     "why": "21,000 sets were sold in a few days.",
+     "p": false
+    },
+    {
+     "t": "Une vendeuse raconte que tout a été vendu en moins de dix minutes, et que des clients continuent d'appeler dans l'espoir d'en trouver un.",
+     "p": false
+    },
+    {
+     "t": "Le cadeau, présenté comme cent pour cent alsacien, séduit aussi bien les habitants que les touristes de passage.",
+     "p": true
+    },
+    {
+     "t": "Déjà considérées comme des objets de collection, les figurines sont revendues en ligne jusqu'à 90 euros, c'est-à-dire six fois leur prix d'origine.",
+     "err": "Déjà considérées comme des objets de collection, les figurines sont revendues en ligne jusqu'à 60 euros, c'est-à-dire six fois leur prix d'origine.",
+     "accept": [
+      "90 euros",
+      "quatre-vingt-dix"
+     ],
+     "bad": [
+      "60 euros",
+      "soixante"
+     ],
+     "why": "Online ads ask up to 90 euros per set, six times the original price.",
+     "p": false
+    },
+    {
+     "t": "Il vaut pourtant mieux patienter avant de payer si cher, puisque Playmobil envisage de lancer une nouvelle édition dès le début de l'année 2027.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

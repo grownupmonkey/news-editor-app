@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-14-fr-world-mondial-u17-le-senegal-decroche-le-bronze-contre-l",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "world",
+ "url": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
+ "source": "RFI",
+ "published": "2026-12-13",
+ "title": "Mondial U17 : le Sénégal décroche le bronze contre la France",
+ "kicker": "Football",
+ "blurb": "Les jeunes Lionceaux de la Teranga signent le meilleur résultat de leur histoire à Doha.",
+ "levels": {
+  "low": {
+   "lexile": 670,
+   "s": [
+    {
+     "t": "Le Mondial U17 est une Coupe du monde de football pour les jeunes de moins de 17 ans.",
+     "p": false
+    },
+    {
+     "t": "Dimanche 13 décembre, à Doha, le Sénégal a joué contre la France pour la troisième place.",
+     "p": false
+    },
+    {
+     "t": "Le Sénégal a gagné 1 à 0 et a gagné la médaille de bronze.",
+     "p": true
+    },
+    {
+     "t": "En demi-finale, la France a perdu 3 à 0 contre l'Italie.",
+     "err": "En demi-finale, la France a perdu 3 à 0 contre l'Allemagne.",
+     "accept": [
+      "italie",
+      "italiens"
+     ],
+     "bad": [
+      "allemagne",
+      "allemands"
+     ],
+     "why": "France lost its semi-final 3-0 to Italy.",
+     "p": false
+    },
+    {
+     "t": "Le Sénégal a perdu sa demi-finale contre l'Espagne, aux tirs au but.",
+     "p": false
+    },
+    {
+     "t": "Contre la France, Sega Mbodji a marqué le seul but à la 50e minute.",
+     "p": false
+    },
+    {
+     "t": "C'est le meilleur buteur du tournoi, avec huit buts.",
+     "err": "C'est le meilleur buteur du tournoi, avec cinq buts.",
+     "accept": [
+      "huit",
+      "8 buts",
+      "8 réalisations"
+     ],
+     "bad": [
+      "cinq",
+      "5 buts",
+      "5 réalisations"
+     ],
+     "why": "Sega Mbodji is the top scorer of the tournament with eight goals.",
+     "p": true
+    },
+    {
+     "t": "À la fin du match, un joueur sénégalais a raté un penalty.",
+     "p": false
+    },
+    {
+     "t": "Le Sénégal est le sixième pays africain sur le podium dans l'histoire de ce Mondial.",
+     "err": "Le Sénégal est le troisième pays africain sur le podium dans l'histoire de ce Mondial.",
+     "accept": [
+      "sixième",
+      "6e"
+     ],
+     "bad": [
+      "troisième",
+      "3e"
+     ],
+     "why": "Senegal is the sixth African country to finish on the podium.",
+     "p": false
+    },
+    {
+     "t": "C'est le meilleur résultat de son histoire.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Au Mondial des moins de 17 ans, organisé au Qatar, le Sénégal a terminé la compétition sur une très bonne note.",
+     "p": false
+    },
+    {
+     "t": "Dimanche 13 décembre à Doha, les Lionceaux de la Teranga ont battu l'équipe de France 1 à 0 dans le match pour la troisième place.",
+     "p": false
+    },
+    {
+     "t": "Les jeunes Bleus, qui avaient déjà perdu 3 à 0 contre l'Italie en demi-finale, quittent donc le tournoi avec deux défaites.",
+     "err": "Les jeunes Bleus, qui avaient déjà perdu 3 à 0 contre l'Allemagne en demi-finale, quittent donc le tournoi avec deux défaites.",
+     "accept": [
+      "italie",
+      "italiens"
+     ],
+     "bad": [
+      "allemagne",
+      "allemands"
+     ],
+     "why": "France lost its semi-final 3-0 to Italy.",
+     "p": true
+    },
+    {
+     "t": "Les Sénégalais, champions d'Afrique en titre, n'avaient été éliminés que par l'Espagne, aux tirs au but.",
+     "p": false
+    },
+    {
+     "t": "Le seul but du match a été marqué par Sega Mbodji à la 50e minute, grâce à une frappe enroulée dans la lucarne.",
+     "p": false
+    },
+    {
+     "t": "Avec huit buts, l'attaquant est devenu le meilleur buteur de la compétition.",
+     "err": "Avec cinq buts, l'attaquant est devenu le meilleur buteur de la compétition.",
+     "accept": [
+      "huit",
+      "8 buts",
+      "8 réalisations"
+     ],
+     "bad": [
+      "cinq",
+      "5 buts",
+      "5 réalisations"
+     ],
+     "why": "Sega Mbodji is the top scorer of the tournament with eight goals.",
+     "p": false
+    },
+    {
+     "t": "Les Français ont touché la barre transversale à la 80e minute, mais ils n'ont pas réussi à égaliser.",
+     "p": true
+    },
+    {
+     "t": "En fin de match, le Sénégal a même raté un penalty qui aurait pu doubler le score.",
+     "p": false
+    },
+    {
+     "t": "Grâce à cette médaille de bronze, le Sénégal devient le sixième pays africain à monter sur le podium du Mondial U17.",
+     "err": "Grâce à cette médaille de bronze, le Sénégal devient le troisième pays africain à monter sur le podium du Mondial U17.",
+     "accept": [
+      "sixième",
+      "6e"
+     ],
+     "bad": [
+      "troisième",
+      "3e"
+     ],
+     "why": "Senegal is the sixth African country to finish on the podium.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Champion d'Afrique en titre, le Sénégal a conclu le Mondial des moins de 17 ans par une victoire historique, puisque ses jeunes joueurs n'avaient jamais fait aussi bien dans cette compétition.",
+     "p": false
+    },
+    {
+     "t": "Dimanche 13 décembre à Doha, les Lionceaux de la Teranga ont dominé l'équipe de France 1 à 0 lors de la petite finale, qui désignait le troisième du tournoi.",
+     "p": false
+    },
+    {
+     "t": "Pour les Bleus, il s'agit d'une deuxième défaite consécutive, puisqu'ils avaient été largement battus 3 à 0 par l'Italie en demi-finale.",
+     "err": "Pour les Bleus, il s'agit d'une deuxième défaite consécutive, puisqu'ils avaient été largement battus 3 à 0 par l'Allemagne en demi-finale.",
+     "accept": [
+      "italie",
+      "italiens"
+     ],
+     "bad": [
+      "allemagne",
+      "allemands"
+     ],
+     "why": "France lost its semi-final 3-0 to Italy.",
+     "p": true
+    },
+    {
+     "t": "Le Sénégal, quant à lui, n'avait perdu aucun match dans le temps réglementaire, n'étant éliminé par l'Espagne qu'au terme d'une séance de tirs au but.",
+     "p": false
+    },
+    {
+     "t": "Juste après la mi-temps, à la 50e minute, Sega Mbodji a reçu le ballon dans la surface avant d'enrouler une frappe qui s'est logée dans la lucarne du gardien français.",
+     "p": false
+    },
+    {
+     "t": "Grâce à ce but, l'attaquant, qui porte le numéro sept, termine meilleur buteur de la compétition avec un total de huit réalisations.",
+     "err": "Grâce à ce but, l'attaquant, qui porte le numéro sept, termine meilleur buteur de la compétition avec un total de cinq réalisations.",
+     "accept": [
+      "huit",
+      "8 buts",
+      "8 réalisations"
+     ],
+     "bad": [
+      "cinq",
+      "5 buts",
+      "5 réalisations"
+     ],
+     "why": "Sega Mbodji is the top scorer of the tournament with eight goals.",
+     "p": false
+    },
+    {
+     "t": "Bien que leur sélectionneur ait largement modifié l'équipe, les Français ont tenté de réagir, et leur plus grosse occasion s'est terminée sur la barre transversale à la 80e minute.",
+     "p": true
+    },
+    {
+     "t": "Les Sénégalais auraient même pu creuser l'écart dans le temps additionnel, mais leur tireur a envoyé son penalty dans les tribunes.",
+     "p": false
+    },
+    {
+     "t": "Avec cette médaille de bronze, le Sénégal devient le sixième pays africain à monter sur le podium de cette compétition, rejoignant notamment le Nigeria et le Ghana.",
+     "err": "Avec cette médaille de bronze, le Sénégal devient le troisième pays africain à monter sur le podium de cette compétition, rejoignant notamment le Nigeria et le Ghana.",
+     "accept": [
+      "sixième",
+      "6e"
+     ],
+     "bad": [
+      "troisième",
+      "3e"
+     ],
+     "why": "Senegal is the sixth African country to finish on the podium.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "2026-12-14-es-teen-tres-pueblos-de-badajoz-piden-ayuda-a-italia-para-",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "teen",
+ "url": "https://www.20minutos.es/extremadura/badajoz/pueblos-badajoz-escriben-meloni-pedirle-italia-arregle-antigua-calzada-romana-construyeron-ellos_7072743_0.html",
+ "source": "20minutos",
+ "published": "2026-12-13",
+ "title": "Tres pueblos de Badajoz piden ayuda a Italia para arreglar una calzada romana",
+ "kicker": "Curioso",
+ "blurb": "Cansados de los baches, unos vecinos extremeños han escrito una carta a Giorgia Meloni.",
+ "levels": {
+  "low": {
+   "lexile": 640,
+   "s": [
+    {
+     "t": "Tres pueblos de Badajoz, en España, tienen un problema.",
+     "p": false
+    },
+    {
+     "t": "Una antigua calzada romana pasa por sus calles.",
+     "p": false
+    },
+    {
+     "t": "Ahora la carretera tiene muchos baches y es peligrosa.",
+     "p": false
+    },
+    {
+     "t": "Nadie en España quiere arreglarla.",
+     "p": true
+    },
+    {
+     "t": "Por eso, un vecino llamado Gerardo Tamayo tuvo una idea divertida.",
+     "p": false
+    },
+    {
+     "t": "Los vecinos escribieron una carta a Giorgia Meloni, la primera ministra de Italia.",
+     "p": false
+    },
+    {
+     "t": "Dicen que los romanos construyeron la calzada, así que Italia debe arreglarla.",
+     "p": false
+    },
+    {
+     "t": "Piden un camión de asfalto y una legión de pintores.",
+     "err": "Piden un camión de asfalto y una legión de albañiles.",
+     "accept": [
+      "pintores"
+     ],
+     "bad": [
+      "albañiles",
+      "obreros"
+     ],
+     "why": "The letter asks Meloni for a truck of asphalt and 'a legion of painters' to repaint the lines.",
+     "p": true
+    },
+    {
+     "t": "Hace unos días, 400 personas protestaron por el estado de la carretera.",
+     "err": "Hace unos días, 200 personas protestaron por el estado de la carretera.",
+     "accept": [
+      "400",
+      "cuatrocientas",
+      "cuatrocientos"
+     ],
+     "bad": [
+      "200",
+      "doscientas",
+      "doscientos"
+     ],
+     "why": "About 400 people gathered to protest about the road.",
+     "p": false
+    },
+    {
+     "t": "En invierno, la calzada está todavía peor.",
+     "err": "En verano, la calzada está todavía peor.",
+     "accept": [
+      "invierno"
+     ],
+     "bad": [
+      "verano"
+     ],
+     "why": "The article says the road gets worse in winter.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 840,
+   "s": [
+    {
+     "t": "Los vecinos de tres pueblos de Badajoz han encontrado una manera muy original de protestar por el mal estado de una antigua calzada romana.",
+     "p": false
+    },
+    {
+     "t": "La vía, que pasa por Valdelacalzada, Puebla de la Calzada y Torremayor, está llena de baches, no tiene señales y es muy peligrosa.",
+     "p": true
+    },
+    {
+     "t": "Como ninguna administración española se hace cargo de ella, han decidido pedir ayuda a los herederos de quienes la construyeron.",
+     "p": false
+    },
+    {
+     "t": "Por eso, han escrito una carta a Giorgia Meloni, la primera ministra de Italia, para que su país arregle la calzada.",
+     "p": false
+    },
+    {
+     "t": "En la carta, le piden que les mande un camión de asfalto y una legión de pintores para repintar las líneas.",
+     "err": "En la carta, le piden que les mande un camión de asfalto y una legión de albañiles para repintar las líneas.",
+     "accept": [
+      "pintores"
+     ],
+     "bad": [
+      "albañiles",
+      "obreros"
+     ],
+     "why": "The letter asks Meloni for a truck of asphalt and 'a legion of painters' to repaint the lines.",
+     "p": true
+    },
+    {
+     "t": "La idea fue de un vecino, Gerardo Tamayo, que piensa que los legítimos dueños de la vía son los romanos.",
+     "p": false
+    },
+    {
+     "t": "Hace unos días, unas 400 personas se reunieron para protestar, porque sienten que nadie les hace caso.",
+     "err": "Hace unos días, unas 200 personas se reunieron para protestar, porque sienten que nadie les hace caso.",
+     "accept": [
+      "400",
+      "cuatrocientas",
+      "cuatrocientos"
+     ],
+     "bad": [
+      "200",
+      "doscientas",
+      "doscientos"
+     ],
+     "why": "About 400 people gathered to protest about the road.",
+     "p": false
+    },
+    {
+     "t": "Además, el problema se agrava cada año, ya que en invierno el estado de la carretera empeora.",
+     "err": "Además, el problema se agrava cada año, ya que en verano el estado de la carretera empeora.",
+     "accept": [
+      "invierno"
+     ],
+     "bad": [
+      "verano"
+     ],
+     "why": "The article says the road gets worse in winter.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1050,
+   "s": [
+    {
+     "t": "Hartos de esperar una solución que nunca llega, los vecinos de tres localidades de Badajoz han recurrido a una iniciativa tan curiosa como ingeniosa para reclamar el arreglo de una antigua calzada romana.",
+     "p": false
+    },
+    {
+     "t": "La vía, que atraviesa Valdelacalzada, Puebla de la Calzada y Torremayor, está tan deteriorada que, entre socavones y falta de señales, se ha vuelto realmente peligrosa.",
+     "p": true
+    },
+    {
+     "t": "Puesto que ni la Junta de Extremadura, ni el Gobierno central, ni la Diputación ni los ayuntamientos se hacen cargo de ella, los vecinos han decidido acudir a los herederos de quienes la construyeron.",
+     "p": false
+    },
+    {
+     "t": "Así, siguiendo la idea de un vecino llamado Gerardo Tamayo, han enviado una carta a la primera ministra italiana, Giorgia Meloni, argumentando que los verdaderos dueños de la calzada son los romanos.",
+     "p": false
+    },
+    {
+     "t": "En la misiva, le solicitan con humor que les envíe un camión de asfalto y una legión de pintores capaces de repintar las líneas de la carretera.",
+     "err": "En la misiva, le solicitan con humor que les envíe un camión de asfalto y una legión de albañiles capaces de repintar las líneas de la carretera.",
+     "accept": [
+      "pintores"
+     ],
+     "bad": [
+      "albañiles",
+      "obreros"
+     ],
+     "why": "The letter asks Meloni for a truck of asphalt and 'a legion of painters' to repaint the lines.",
+     "p": true
+    },
+    {
+     "t": "La broma tiene un fondo serio, ya que hace pocos días unas 400 personas se concentraron para denunciar el estado de la vía.",
+     "err": "La broma tiene un fondo serio, ya que hace pocos días unas 200 personas se concentraron para denunciar el estado de la vía.",
+     "accept": [
+      "400",
+      "cuatrocientas",
+      "cuatrocientos"
+     ],
+     "bad": [
+      "200",
+      "doscientas",
+      "doscientos"
+     ],
+     "why": "About 400 people gathered to protest about the road.",
+     "p": false
+    },
+    {
+     "t": "Según explican, la situación resulta especialmente preocupante en invierno, cuando las condiciones de la calzada empeoran todavía más.",
+     "err": "Según explican, la situación resulta especialmente preocupante en verano, cuando las condiciones de la calzada empeoran todavía más.",
+     "accept": [
+      "invierno"
+     ],
+     "bad": [
+      "verano"
+     ],
+     "why": "The article says the road gets worse in winter.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

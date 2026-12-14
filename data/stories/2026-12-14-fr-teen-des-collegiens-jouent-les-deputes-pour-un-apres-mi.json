@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-14-fr-teen-des-collegiens-jouent-les-deputes-pour-un-apres-mi",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "teen",
+ "url": "https://www.letudiant.fr/lifestyle/engagement-et-vie-associative/article/des-collegiens-simulent-un-debat-parlementaire-sur-le-vote-a-16-ans-ca-change-des-cours-habituels.html",
+ "source": "L'Étudiant",
+ "published": "2026-12-09",
+ "title": "Des collégiens jouent les députés pour un après-midi",
+ "kicker": "Démocratie",
+ "blurb": "Une classe de 3e a débattu du droit de vote à 16 ans dans un théâtre parisien.",
+ "levels": {
+  "low": {
+   "lexile": 640,
+   "s": [
+    {
+     "t": "Une classe de 3e de Paris a vécu une expérience originale.",
+     "p": false
+    },
+    {
+     "t": "Les 23 élèves ont joué le rôle de députés.",
+     "err": "Les 28 élèves ont joué le rôle de députés.",
+     "accept": [
+      "23",
+      "vingt-trois",
+      "vingt trois"
+     ],
+     "bad": [
+      "28",
+      "vingt-huit",
+      "vingt huit"
+     ],
+     "why": "The 'deputies' were 23 pupils from the collège George Sand.",
+     "p": false
+    },
+    {
+     "t": "Ils étaient sur la scène du Théâtre de la Concorde.",
+     "p": false
+    },
+    {
+     "t": "Ils ont débattu d'une loi sur le droit de vote à 16 ans.",
+     "p": true
+    },
+    {
+     "t": "Chaque élève avait un rôle : ministre, député ou chef de groupe.",
+     "p": false
+    },
+    {
+     "t": "Ils ont voté à main levée, comme à l'Assemblée nationale.",
+     "p": false
+    },
+    {
+     "t": "Noam, 14 ans, a dit que ça change des cours habituels.",
+     "p": true
+    },
+    {
+     "t": "L'association veut lutter contre l'abstention des jeunes.",
+     "p": false
+    },
+    {
+     "t": "En 2022, seulement 16 % des 18-24 ans ont voté aux deux tours de la présidentielle.",
+     "err": "En 2022, seulement 26 % des 18-24 ans ont voté aux deux tours de la présidentielle.",
+     "accept": [
+      "16 %",
+      "16%",
+      "seize pour cent",
+      "16 pour cent"
+     ],
+     "bad": [
+      "26 %",
+      "26%",
+      "vingt-six pour cent",
+      "26 pour cent"
+     ],
+     "why": "Only 16% of 18-24-year-olds voted in both rounds of the 2022 presidential election.",
+     "p": false
+    },
+    {
+     "t": "À la fin, les élèves ont adopté la loi.",
+     "err": "À la fin, les élèves ont rejeté la loi.",
+     "accept": [
+      "adopté",
+      "adoptent",
+      "ont voté pour",
+      "pour le droit de vote"
+     ],
+     "bad": [
+      "rejeté",
+      "rejettent",
+      "ont voté contre",
+      "refusé"
+     ],
+     "why": "At the end of the session the pupils adopted the right to vote at 16, for the first time in this activity.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 850,
+   "s": [
+    {
+     "t": "Pendant un après-midi, des collégiens parisiens se sont mis à la place des députés pour découvrir comment on fabrique une loi.",
+     "p": false
+    },
+    {
+     "t": "Sur la scène du Théâtre de la Concorde, 23 élèves de 3e du collège George Sand ont débattu du droit de vote à 16 ans.",
+     "err": "Sur la scène du Théâtre de la Concorde, 28 élèves de 3e du collège George Sand ont débattu du droit de vote à 16 ans.",
+     "accept": [
+      "23",
+      "vingt-trois",
+      "vingt trois"
+     ],
+     "bad": [
+      "28",
+      "vingt-huit",
+      "vingt huit"
+     ],
+     "why": "The 'deputies' were 23 pupils from the collège George Sand.",
+     "p": false
+    },
+    {
+     "t": "Cette mesure est d'ailleurs réclamée par plusieurs organisations lycéennes depuis septembre.",
+     "p": true
+    },
+    {
+     "t": "L'activité était organisée par l'association Parlons Démocratie, qui intervient dans les classes pour expliquer le fonctionnement de la démocratie.",
+     "p": false
+    },
+    {
+     "t": "Les élèves avaient préparé des amendements avec leur professeure d'éducation morale et civique, puis ils les ont présentés et votés.",
+     "p": false
+    },
+    {
+     "t": "Certains voulaient limiter ce droit aux élections municipales, tandis que d'autres s'y opposaient.",
+     "p": true
+    },
+    {
+     "t": "L'association veut aussi lutter contre l'abstention, car seulement 16 % des 18-24 ans ont voté aux deux tours de la présidentielle de 2022.",
+     "err": "L'association veut aussi lutter contre l'abstention, car seulement 26 % des 18-24 ans ont voté aux deux tours de la présidentielle de 2022.",
+     "accept": [
+      "16 %",
+      "16%",
+      "seize pour cent",
+      "16 pour cent"
+     ],
+     "bad": [
+      "26 %",
+      "26%",
+      "vingt-six pour cent",
+      "26 pour cent"
+     ],
+     "why": "Only 16% of 18-24-year-olds voted in both rounds of the 2022 presidential election.",
+     "p": false
+    },
+    {
+     "t": "À la fin de la séance, les apprentis députés ont adopté le droit de vote à 16 ans, ce qui n'était encore jamais arrivé.",
+     "err": "À la fin de la séance, les apprentis députés ont rejeté le droit de vote à 16 ans, ce qui n'était encore jamais arrivé.",
+     "accept": [
+      "adopté",
+      "adoptent",
+      "ont voté pour",
+      "pour le droit de vote"
+     ],
+     "bad": [
+      "rejeté",
+      "rejettent",
+      "ont voté contre",
+      "refusé"
+     ],
+     "why": "At the end of the session the pupils adopted the right to vote at 16, for the first time in this activity.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Afin d'initier de futurs citoyens à l'élaboration de la loi, l'association Parlons Démocratie a transformé une classe de 3e en assemblée de députés le temps d'un après-midi.",
+     "p": false
+    },
+    {
+     "t": "Sur les planches du Théâtre de la Concorde, à quelques rues de l'Assemblée nationale, 23 élèves du collège George Sand ont débattu du droit de vote à 16 ans.",
+     "err": "Sur les planches du Théâtre de la Concorde, à quelques rues de l'Assemblée nationale, 28 élèves du collège George Sand ont débattu du droit de vote à 16 ans.",
+     "accept": [
+      "23",
+      "vingt-trois",
+      "vingt trois"
+     ],
+     "bad": [
+      "28",
+      "vingt-huit",
+      "vingt huit"
+     ],
+     "why": "The 'deputies' were 23 pupils from the collège George Sand.",
+     "p": false
+    },
+    {
+     "t": "Le sujet ne pouvait pas être plus actuel, puisque cette mesure est réclamée par plusieurs organisations lycéennes mobilisées depuis la rentrée.",
+     "p": true
+    },
+    {
+     "t": "Ministres, rapporteurs ou simples députés, les collégiens ont présenté puis voté à main levée des amendements qu'ils avaient préparés avec leur professeure d'éducation morale et civique.",
+     "p": false
+    },
+    {
+     "t": "Même si certaines notions, comme l'abstention ou l'amendement, restaient floues pour eux, les intervenants ont été frappés par leur sérieux et leur engagement.",
+     "p": false
+    },
+    {
+     "t": "Selon Noam, 14 ans, cette expérience « change d'un cours habituel » et permet de mieux retenir ce qu'on apprend.",
+     "p": true
+    },
+    {
+     "t": "L'association cherche également à combattre l'abstention des jeunes, puisque seulement 16 % des 18-24 ans ont voté aux deux tours de la présidentielle de 2022, contre deux fois plus vingt ans plus tôt.",
+     "err": "L'association cherche également à combattre l'abstention des jeunes, puisque seulement 26 % des 18-24 ans ont voté aux deux tours de la présidentielle de 2022, contre deux fois plus vingt ans plus tôt.",
+     "accept": [
+      "16 %",
+      "16%",
+      "seize pour cent",
+      "16 pour cent"
+     ],
+     "bad": [
+      "26 %",
+      "26%",
+      "vingt-six pour cent",
+      "26 pour cent"
+     ],
+     "why": "Only 16% of 18-24-year-olds voted in both rounds of the 2022 presidential election.",
+     "p": false
+    },
+    {
+     "t": "Fait inédit selon l'animateur de la séance, les apprentis députés ont fini par adopter le droit de vote à 16 ans, ce qu'aucune classe n'avait fait avant eux.",
+     "err": "Fait inédit selon l'animateur de la séance, les apprentis députés ont fini par rejeter le droit de vote à 16 ans, ce qu'aucune classe n'avait fait avant eux.",
+     "accept": [
+      "adopté",
+      "adoptent",
+      "ont voté pour",
+      "pour le droit de vote"
+     ],
+     "bad": [
+      "rejeté",
+      "rejettent",
+      "ont voté contre",
+      "refusé"
+     ],
+     "why": "At the end of the session the pupils adopted the right to vote at 16, for the first time in this activity.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

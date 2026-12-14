@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-14-es-tech-un-pueblo-del-pirineo-pide-a-google-maps-que-deje-",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "tech",
+ "url": "https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo",
+ "source": "Xataka",
+ "published": "2026-12-13",
+ "title": "Un pueblo del Pirineo pide a Google Maps que deje de enviarle coches",
+ "kicker": "Tecnología",
+ "blurb": "Las rutas alternativas de las aplicaciones de navegación llenaron de tráfico el pequeño pueblo de Navasa.",
+ "levels": {
+  "low": {
+   "lexile": 660,
+   "s": [
+    {
+     "t": "Navasa es un pueblo muy bonito de los Pirineos, en España.",
+     "p": false
+    },
+    {
+     "t": "Es muy pequeño: solo tiene 51 habitantes.",
+     "err": "Es muy pequeño: solo tiene 85 habitantes.",
+     "accept": [
+      "51",
+      "cincuenta y uno"
+     ],
+     "bad": [
+      "85",
+      "ochenta y cinco"
+     ],
+     "why": "Navasa has 51 registered inhabitants.",
+     "p": false
+    },
+    {
+     "t": "En el puente de diciembre, muchos coches pasaron por sus calles.",
+     "p": true
+    },
+    {
+     "t": "La autovía principal, la A-23, está en obras.",
+     "p": false
+    },
+    {
+     "t": "Por eso, había atascos de hasta ocho kilómetros.",
+     "err": "Por eso, había atascos de hasta tres kilómetros.",
+     "accept": [
+      "ocho kilómetros",
+      "8 kilómetros",
+      "ocho km",
+      "8 km"
+     ],
+     "bad": [
+      "tres kilómetros",
+      "3 kilómetros",
+      "tres km",
+      "3 km"
+     ],
+     "why": "There were traffic jams of up to eight kilometres near Sabiñánigo.",
+     "p": false
+    },
+    {
+     "t": "Las aplicaciones de navegación mandaron a los coches por una carretera que cruza Navasa.",
+     "p": true
+    },
+    {
+     "t": "Los vecinos dicen que el tráfico es peligroso.",
+     "p": false
+    },
+    {
+     "t": "En el pueblo viven 12 niños y ya no pueden jugar en la calle.",
+     "err": "En el pueblo viven 20 niños y ya no pueden jugar en la calle.",
+     "accept": [
+      "12 niños",
+      "doce niños"
+     ],
+     "bad": [
+      "20 niños",
+      "veinte niños"
+     ],
+     "why": "The local association says 12 children live in the village all year.",
+     "p": false
+    },
+    {
+     "t": "Por eso, el Ayuntamiento de Jaca ha pedido a Google que quite esa ruta.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 850,
+   "s": [
+    {
+     "t": "Navasa es un pueblo de casas de piedra situado en el Pirineo, muy cerca de la ciudad de Jaca.",
+     "p": false
+    },
+    {
+     "t": "Con solo 51 habitantes censados, el pueblo no está preparado para recibir mucho tráfico.",
+     "err": "Con solo 85 habitantes censados, el pueblo no está preparado para recibir mucho tráfico.",
+     "accept": [
+      "51",
+      "cincuenta y uno"
+     ],
+     "bad": [
+      "85",
+      "ochenta y cinco"
+     ],
+     "why": "Navasa has 51 registered inhabitants.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, durante el puente de diciembre, sus vecinos vieron pasar coches durante todo el día.",
+     "p": true
+    },
+    {
+     "t": "Debido a las obras de la autovía A-23, hubo retenciones de hasta ocho kilómetros cerca de Sabiñánigo.",
+     "err": "Debido a las obras de la autovía A-23, hubo retenciones de hasta tres kilómetros cerca de Sabiñánigo.",
+     "accept": [
+      "ocho kilómetros",
+      "8 kilómetros",
+      "ocho km",
+      "8 km"
+     ],
+     "bad": [
+      "tres kilómetros",
+      "3 kilómetros",
+      "tres km",
+      "3 km"
+     ],
+     "why": "There were traffic jams of up to eight kilometres near Sabiñánigo.",
+     "p": false
+    },
+    {
+     "t": "Para evitar los atascos, las aplicaciones de navegación recomendaron una carretera secundaria que atraviesa el pueblo.",
+     "p": true
+    },
+    {
+     "t": "Según una asociación local, en Navasa viven 12 niños que ya no pueden jugar tranquilamente en la calle.",
+     "err": "Según una asociación local, en Navasa viven 20 niños que ya no pueden jugar tranquilamente en la calle.",
+     "accept": [
+      "12 niños",
+      "doce niños"
+     ],
+     "bad": [
+      "20 niños",
+      "veinte niños"
+     ],
+     "why": "The local association says 12 children live in the village all year.",
+     "p": false
+    },
+    {
+     "t": "Además, algunos vehículos grandes han dañado fachadas y aceras al quedarse bloqueados.",
+     "p": false
+    },
+    {
+     "t": "Por eso, el Ayuntamiento de Jaca ha pedido a Google que retire esa ruta alternativa.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Rodeado de un paisaje de postal y lleno de casas de piedra, Navasa es uno de esos pueblos del Pirineo que atraen a muchos turistas, sobre todo en temporada de esquí.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, con apenas 51 habitantes censados, sus calles estrechas no están pensadas para soportar el paso de cientos de coches.",
+     "err": "Sin embargo, con apenas 85 habitantes censados, sus calles estrechas no están pensadas para soportar el paso de cientos de coches.",
+     "accept": [
+      "51",
+      "cincuenta y uno"
+     ],
+     "bad": [
+      "85",
+      "ochenta y cinco"
+     ],
+     "why": "Navasa has 51 registered inhabitants.",
+     "p": true
+    },
+    {
+     "t": "Durante el puente de diciembre, las obras de la autovía A-23 provocaron retenciones de hasta ocho kilómetros en los alrededores de Sabiñánigo.",
+     "err": "Durante el puente de diciembre, las obras de la autovía A-23 provocaron retenciones de hasta tres kilómetros en los alrededores de Sabiñánigo.",
+     "accept": [
+      "ocho kilómetros",
+      "8 kilómetros",
+      "ocho km",
+      "8 km"
+     ],
+     "bad": [
+      "tres kilómetros",
+      "3 kilómetros",
+      "tres km",
+      "3 km"
+     ],
+     "why": "There were traffic jams of up to eight kilometres near Sabiñánigo.",
+     "p": false
+    },
+    {
+     "t": "Para ahorrar tiempo a los conductores, las aplicaciones de navegación recomendaron una carretera provincial que atraviesa el pueblo de lleno, hasta el punto de que los propios vecinos tuvieron que organizar la circulación.",
+     "p": true
+    },
+    {
+     "t": "La asociación local recuerda que en Navasa viven de forma continua 12 niños, a quienes el tráfico impide jugar en la calle, y que algunas maniobras han dañado fachadas y aceras.",
+     "err": "La asociación local recuerda que en Navasa viven de forma continua 20 niños, a quienes el tráfico impide jugar en la calle, y que algunas maniobras han dañado fachadas y aceras.",
+     "accept": [
+      "12 niños",
+      "doce niños"
+     ],
+     "bad": [
+      "20 niños",
+      "veinte niños"
+     ],
+     "why": "The local association says 12 children live in the village all year.",
+     "p": false
+    },
+    {
+     "t": "Por todo ello, el Ayuntamiento de Jaca ha solicitado a Google que elimine esa ruta alternativa de su navegador.",
+     "p": false
+    },
+    {
+     "t": "No sería la primera vez que lo consigue un municipio, ya que Girona logró que su centro histórico desapareciera de las rutas de Google y Waze.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

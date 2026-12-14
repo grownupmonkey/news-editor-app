@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-14-es-sports-maryland-deja-a-su-rival-a-cero-en-la-primera-part",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "sports",
+ "url": "https://www.marca.com/baloncesto/2026/12/13/brutal-equipo-ncaa-deja-rival-anotar-descanso-57-0.html",
+ "source": "Marca",
+ "published": "2026-12-13",
+ "title": "Maryland deja a su rival a cero en la primera parte: ¡57-0!",
+ "kicker": "Baloncesto",
+ "blurb": "El equipo femenino de Maryland ha hecho algo que nunca había pasado en la NCAA.",
+ "levels": {
+  "low": {
+   "lexile": 650,
+   "s": [
+    {
+     "t": "Maryland es un equipo universitario de baloncesto femenino de Estados Unidos.",
+     "p": false
+    },
+    {
+     "t": "Hace poco jugó contra Mount St. Mary's.",
+     "p": false
+    },
+    {
+     "t": "En el descanso, el marcador era 57 a 0.",
+     "p": false
+    },
+    {
+     "t": "Mount St. Mary's no marcó ni un punto en toda la primera parte.",
+     "p": true
+    },
+    {
+     "t": "Nunca había pasado en el baloncesto femenino de la NCAA.",
+     "p": false
+    },
+    {
+     "t": "Las rivales tiraron 29 veces a canasta y fallaron todos los tiros.",
+     "err": "Las rivales tiraron 19 veces a canasta y fallaron todos los tiros.",
+     "accept": [
+      "29",
+      "veintinueve"
+     ],
+     "bad": [
+      "19",
+      "diecinueve"
+     ],
+     "why": "Mount St. Mary's missed all 29 of its field-goal attempts in the first half (0 of 29).",
+     "p": false
+    },
+    {
+     "t": "Al final, Maryland ganó el partido 105 a 30.",
+     "err": "Al final, Maryland ganó el partido 95 a 30.",
+     "accept": [
+      "105",
+      "ciento cinco"
+     ],
+     "bad": [
+      "95",
+      "noventa y cinco"
+     ],
+     "why": "Maryland won the game 105-30.",
+     "p": true
+    },
+    {
+     "t": "En el baloncesto masculino, ya había pasado una vez.",
+     "p": false
+    },
+    {
+     "t": "En 1979, Duke ganaba 7 a 0 a North Carolina en el descanso.",
+     "err": "En 1989, Duke ganaba 7 a 0 a North Carolina en el descanso.",
+     "accept": [
+      "1979"
+     ],
+     "bad": [
+      "1989"
+     ],
+     "why": "The men's precedent was in 1979, when Duke led North Carolina 7-0 at halftime.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 850,
+   "s": [
+    {
+     "t": "El equipo femenino de la Universidad de Maryland ha entrado en la historia del baloncesto universitario de Estados Unidos.",
+     "p": false
+    },
+    {
+     "t": "En su partido contra Mount St. Mary's, llegó al descanso con un marcador increíble de 57 a 0.",
+     "p": false
+    },
+    {
+     "t": "Es la primera vez que un equipo de la NCAA femenina deja a su rival sin anotar en toda la primera parte.",
+     "p": true
+    },
+    {
+     "t": "Durante esos minutos, las rivales fallaron sus 29 tiros de campo y perdieron el balón 17 veces.",
+     "err": "Durante esos minutos, las rivales fallaron sus 19 tiros de campo y perdieron el balón 17 veces.",
+     "accept": [
+      "29",
+      "veintinueve"
+     ],
+     "bad": [
+      "19",
+      "diecinueve"
+     ],
+     "why": "Mount St. Mary's missed all 29 of its field-goal attempts in the first half (0 of 29).",
+     "p": false
+    },
+    {
+     "t": "Su primera canasta no llegó hasta el comienzo del tercer cuarto.",
+     "p": false
+    },
+    {
+     "t": "Maryland terminó ganando el partido por 105 a 30.",
+     "err": "Maryland terminó ganando el partido por 95 a 30.",
+     "accept": [
+      "105",
+      "ciento cinco"
+     ],
+     "bad": [
+      "95",
+      "noventa y cinco"
+     ],
+     "why": "Maryland won the game 105-30.",
+     "p": true
+    },
+    {
+     "t": "Entre los chicos sí había un precedente: en 1979, Duke llegó al descanso ganando 7 a 0 a North Carolina.",
+     "err": "Entre los chicos sí había un precedente: en 1989, Duke llegó al descanso ganando 7 a 0 a North Carolina.",
+     "accept": [
+      "1979"
+     ],
+     "bad": [
+      "1989"
+     ],
+     "why": "The men's precedent was in 1979, when Duke led North Carolina 7-0 at halftime.",
+     "p": false
+    },
+    {
+     "t": "Aquel partido llevó a la NCAA a crear poco después el reloj de posesión.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1050,
+   "s": [
+    {
+     "t": "El equipo femenino de Maryland se ha convertido en el primero de la historia de la NCAA femenina en llegar al descanso sin haber recibido ni un solo punto.",
+     "p": false
+    },
+    {
+     "t": "Las Terrapins aplastaron a Mount St. Mary's con un sorprendente 57 a 0 al final de la primera parte, demostrando tanto su potencia ofensiva como su enorme defensa.",
+     "p": false
+    },
+    {
+     "t": "Sus rivales, que no lanzaron ningún tiro libre, fallaron los 29 tiros de campo que intentaron y perdieron el balón en 17 ocasiones.",
+     "err": "Sus rivales, que no lanzaron ningún tiro libre, fallaron los 19 tiros de campo que intentaron y perdieron el balón en 17 ocasiones.",
+     "accept": [
+      "29",
+      "veintinueve"
+     ],
+     "bad": [
+      "19",
+      "diecinueve"
+     ],
+     "why": "Mount St. Mary's missed all 29 of its field-goal attempts in the first half (0 of 29).",
+     "p": true
+    },
+    {
+     "t": "Mount St. Mary's no consiguió su primera canasta hasta el inicio del tercer cuarto, con una jugada que incluyó un tiro libre adicional.",
+     "p": false
+    },
+    {
+     "t": "Cuando sonó la bocina final, Maryland se había impuesto por un contundente 105 a 30.",
+     "err": "Cuando sonó la bocina final, Maryland se había impuesto por un contundente 95 a 30.",
+     "accept": [
+      "105",
+      "ciento cinco"
+     ],
+     "bad": [
+      "95",
+      "noventa y cinco"
+     ],
+     "why": "Maryland won the game 105-30.",
+     "p": true
+    },
+    {
+     "t": "En la categoría masculina existía un precedente de 1979, cuando Duke se fue al descanso ganando 7 a 0 a North Carolina, cuyo entrenador retenía el balón al máximo.",
+     "err": "En la categoría masculina existía un precedente de 1989, cuando Duke se fue al descanso ganando 7 a 0 a North Carolina, cuyo entrenador retenía el balón al máximo.",
+     "accept": [
+      "1979"
+     ],
+     "bad": [
+      "1989"
+     ],
+     "why": "The men's precedent was in 1979, when Duke led North Carolina 7-0 at halftime.",
+     "p": false
+    },
+    {
+     "t": "Aquel partido, que terminaron ganando los Blue Devils, impulsó a la NCAA a introducir poco después un reloj de posesión, que hoy es de 30 segundos.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

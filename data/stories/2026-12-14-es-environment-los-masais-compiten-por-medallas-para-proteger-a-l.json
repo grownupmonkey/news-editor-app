@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-14-es-environment-los-masais-compiten-por-medallas-para-proteger-a-l",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "environment",
+ "url": "https://efeverde.com/los-guerreros-masais-celebran-sus-olimpiadas-bienales-para-proteger-a-los-leones-en-kenia/",
+ "source": "EFEverde",
+ "published": "2026-12-12",
+ "title": "Los masáis compiten por medallas para proteger a los leones",
+ "kicker": "Naturaleza",
+ "blurb": "En Kenia, los jóvenes guerreros masáis cambian la caza de leones por pruebas deportivas.",
+ "levels": {
+  "low": {
+   "lexile": 660,
+   "s": [
+    {
+     "t": "En el sur de Kenia viven los masáis.",
+     "p": false
+    },
+    {
+     "t": "Antes, los jóvenes guerreros masáis cazaban leones.",
+     "p": false
+    },
+    {
+     "t": "Ahora celebran los Juegos Olímpicos Masái.",
+     "p": false
+    },
+    {
+     "t": "Su lema es: «La caza de medallas, no de leones».",
+     "p": true
+    },
+    {
+     "t": "Los juegos fueron este sábado, cerca del monte Kilimanjaro.",
+     "p": false
+    },
+    {
+     "t": "Los atletas compitieron en seis pruebas, como el salto y la jabalina.",
+     "err": "Los atletas compitieron en ocho pruebas, como el salto y la jabalina.",
+     "accept": [
+      "seis",
+      "6 disciplinas",
+      "6 pruebas"
+     ],
+     "bad": [
+      "ocho",
+      "8 disciplinas",
+      "8 pruebas"
+     ],
+     "why": "The athletes competed in six events based on traditional skills.",
+     "p": false
+    },
+    {
+     "t": "El equipo ganador recibe un trofeo y un toro para su aldea.",
+     "err": "El equipo ganador recibe un trofeo y un camello para su aldea.",
+     "accept": [
+      "toro"
+     ],
+     "bad": [
+      "camello"
+     ],
+     "why": "The winning team receives a golden trophy and a breeding bull for its village.",
+     "p": true
+    },
+    {
+     "t": "Los juegos empezaron en 2012.",
+     "p": false
+    },
+    {
+     "t": "Antes, en la región se mataban unos cuarenta leones al año.",
+     "err": "Antes, en la región se mataban unos quince leones al año.",
+     "accept": [
+      "cuarenta",
+      "40"
+     ],
+     "bad": [
+      "quince",
+      "15"
+     ],
+     "why": "Lion killings in the Amboseli-Tsavo area fell from about forty a year to almost zero.",
+     "p": false
+    },
+    {
+     "t": "Hoy casi no matan ninguno.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Este sábado, las comunidades masáis del sur de Kenia celebraron una nueva edición de sus Juegos Olímpicos.",
+     "p": false
+    },
+    {
+     "t": "Estas competiciones, que se organizan cada dos años con la ONG Big Life Foundation, buscan sustituir la caza tradicional de leones por el deporte.",
+     "p": false
+    },
+    {
+     "t": "Los juegos tuvieron lugar en el Santuario de Kimana, al pie del monte Kilimanjaro.",
+     "p": true
+    },
+    {
+     "t": "Los jóvenes guerreros compitieron en seis disciplinas basadas en sus habilidades tradicionales, como la jabalina o las carreras.",
+     "err": "Los jóvenes guerreros compitieron en ocho disciplinas basadas en sus habilidades tradicionales, como la jabalina o las carreras.",
+     "accept": [
+      "seis",
+      "6 disciplinas",
+      "6 pruebas"
+     ],
+     "bad": [
+      "ocho",
+      "8 disciplinas",
+      "8 pruebas"
+     ],
+     "why": "The athletes competed in six events based on traditional skills.",
+     "p": false
+    },
+    {
+     "t": "Desde hace algunas ediciones, también hay pruebas femeninas para dar más importancia a las mujeres.",
+     "p": false
+    },
+    {
+     "t": "Además de medallas y becas, el equipo ganador recibe un trofeo dorado y un toro para su aldea.",
+     "err": "Además de medallas y becas, el equipo ganador recibe un trofeo dorado y un camello para su aldea.",
+     "accept": [
+      "toro"
+     ],
+     "bad": [
+      "camello"
+     ],
+     "why": "The winning team receives a golden trophy and a breeding bull for its village.",
+     "p": true
+    },
+    {
+     "t": "Desde 2012, el programa ha ayudado a reducir la caza de leones en la zona, de unos cuarenta al año a prácticamente cero.",
+     "err": "Desde 2012, el programa ha ayudado a reducir la caza de leones en la zona, de unos quince al año a prácticamente cero.",
+     "accept": [
+      "cuarenta",
+      "40"
+     ],
+     "bad": [
+      "quince",
+      "15"
+     ],
+     "why": "Lion killings in the Amboseli-Tsavo area fell from about forty a year to almost zero.",
+     "p": false
+    },
+    {
+     "t": "Aun así, en África solo quedan unos 30.000 leones, y su población sigue bajando.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1070,
+   "s": [
+    {
+     "t": "Las comunidades masáis del sur de Kenia celebraron este sábado una nueva edición de sus Juegos Olímpicos, unas competiciones bienales que buscan sustituir la caza tradicional de leones por pruebas deportivas.",
+     "p": false
+    },
+    {
+     "t": "Organizados junto a la ONG Big Life Foundation, los juegos se disputaron en el Santuario de Kimana, al pie del Kilimanjaro, bajo el lema «La caza de medallas, no de leones».",
+     "p": true
+    },
+    {
+     "t": "Los participantes, procedentes de diversas aldeas, se enfrentaron en seis disciplinas inspiradas en sus destrezas tradicionales, entre ellas el lanzamiento de jabalina y un salto de altura sin carrera.",
+     "err": "Los participantes, procedentes de diversas aldeas, se enfrentaron en ocho disciplinas inspiradas en sus destrezas tradicionales, entre ellas el lanzamiento de jabalina y un salto de altura sin carrera.",
+     "accept": [
+      "seis",
+      "6 disciplinas",
+      "6 pruebas"
+     ],
+     "bad": [
+      "ocho",
+      "8 disciplinas",
+      "8 pruebas"
+     ],
+     "why": "The athletes competed in six events based on traditional skills.",
+     "p": false
+    },
+    {
+     "t": "En ediciones recientes se han añadido pruebas femeninas, con el fin de impulsar la igualdad y reconocer el papel de las mujeres en la conservación.",
+     "p": false
+    },
+    {
+     "t": "Aparte de medallas, premios en efectivo y becas, el equipo vencedor se lleva un trofeo dorado y un toro reproductor para su aldea.",
+     "err": "Aparte de medallas, premios en efectivo y becas, el equipo vencedor se lleva un trofeo dorado y un camello reproductor para su aldea.",
+     "accept": [
+      "toro"
+     ],
+     "bad": [
+      "camello"
+     ],
+     "why": "The winning team receives a golden trophy and a breeding bull for its village.",
+     "p": true
+    },
+    {
+     "t": "Según la organización, desde su estreno en 2012 la iniciativa ha logrado que la caza de leones en la región pase de unos cuarenta ejemplares al año a prácticamente cero.",
+     "err": "Según la organización, desde su estreno en 2012 la iniciativa ha logrado que la caza de leones en la región pase de unos quince ejemplares al año a prácticamente cero.",
+     "accept": [
+      "cuarenta",
+      "40"
+     ],
+     "bad": [
+      "quince",
+      "15"
+     ],
+     "why": "Lion killings in the Amboseli-Tsavo area fell from about forty a year to almost zero.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, a escala continental el panorama sigue siendo preocupante, ya que en África quedan unos 30.000 leones, cuyas poblaciones se redujeron un 43 % entre 1993 y 2014.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

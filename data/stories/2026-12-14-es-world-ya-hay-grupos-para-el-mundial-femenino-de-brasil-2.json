@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-14-es-world-ya-hay-grupos-para-el-mundial-femenino-de-brasil-2",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "world",
+ "url": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o",
+ "source": "BBC Mundo",
+ "published": "2026-12-11",
+ "title": "Ya hay grupos para el Mundial Femenino de Brasil 2027",
+ "kicker": "Fútbol",
+ "blurb": "El sorteo en Río de Janeiro decidió los rivales de las 32 selecciones del primer Mundial femenino en Sudamérica.",
+ "levels": {
+  "low": {
+   "lexile": 660,
+   "s": [
+    {
+     "t": "En 2027, Brasil organiza el Mundial Femenino de fútbol.",
+     "p": false
+    },
+    {
+     "t": "Es el primer Mundial femenino de la FIFA en Sudamérica.",
+     "p": false
+    },
+    {
+     "t": "En total, juegan 32 selecciones de todo el mundo.",
+     "err": "En total, juegan 48 selecciones de todo el mundo.",
+     "accept": [
+      "32",
+      "treinta y dos"
+     ],
+     "bad": [
+      "48",
+      "cuarenta y ocho"
+     ],
+     "why": "The article says 32 national teams will play in the tournament.",
+     "p": false
+    },
+    {
+     "t": "El torneo empieza el 24 de junio y termina el 25 de julio.",
+     "p": true
+    },
+    {
+     "t": "Los partidos son en ocho ciudades de Brasil.",
+     "err": "Los partidos son en seis ciudades de Brasil.",
+     "accept": [
+      "ocho ciudades",
+      "8 ciudades"
+     ],
+     "bad": [
+      "seis ciudades",
+      "6 ciudades"
+     ],
+     "why": "The matches will be played in eight Brazilian cities.",
+     "p": false
+    },
+    {
+     "t": "El sorteo de los grupos fue en Río de Janeiro.",
+     "p": false
+    },
+    {
+     "t": "España es la campeona y quiere ganar otra vez.",
+     "p": false
+    },
+    {
+     "t": "En su grupo están Australia, Malaui y Argentina.",
+     "err": "En su grupo están Australia, Malaui y Colombia.",
+     "accept": [
+      "argentina"
+     ],
+     "bad": [
+      "colombia"
+     ],
+     "why": "Spain is in Group C with Australia, Malawi and Argentina.",
+     "p": true
+    },
+    {
+     "t": "Brasil quiere ganar su primera Copa del Mundo femenina.",
+     "p": false
+    },
+    {
+     "t": "Todavía quedan tres plazas para otros equipos.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 850,
+   "s": [
+    {
+     "t": "Ya se conocen los grupos del próximo Mundial Femenino, que se jugará en Brasil y será el primero de la FIFA organizado en Sudamérica.",
+     "p": false
+    },
+    {
+     "t": "Un total de 32 selecciones se enfrentarán entre el 24 de junio y el 25 de julio de 2027.",
+     "err": "Un total de 48 selecciones se enfrentarán entre el 24 de junio y el 25 de julio de 2027.",
+     "accept": [
+      "32",
+      "treinta y dos"
+     ],
+     "bad": [
+      "48",
+      "cuarenta y ocho"
+     ],
+     "why": "The article says 32 national teams will play in the tournament.",
+     "p": false
+    },
+    {
+     "t": "Los partidos se repartirán entre ocho ciudades brasileñas, y el sorteo se celebró en Río de Janeiro.",
+     "err": "Los partidos se repartirán entre seis ciudades brasileñas, y el sorteo se celebró en Río de Janeiro.",
+     "accept": [
+      "ocho ciudades",
+      "8 ciudades"
+     ],
+     "bad": [
+      "seis ciudades",
+      "6 ciudades"
+     ],
+     "why": "The matches will be played in eight Brazilian cities.",
+     "p": true
+    },
+    {
+     "t": "España, que ganó la última Copa del Mundo en 2023, intentará defender su título frente a rivales como Inglaterra, Alemania y Estados Unidos.",
+     "p": false
+    },
+    {
+     "t": "Las campeonas jugarán en el grupo C contra Australia, Malaui y Argentina.",
+     "err": "Las campeonas jugarán en el grupo C contra Australia, Malaui y Colombia.",
+     "accept": [
+      "argentina"
+     ],
+     "bad": [
+      "colombia"
+     ],
+     "why": "Spain is in Group C with Australia, Malawi and Argentina.",
+     "p": false
+    },
+    {
+     "t": "Por su parte, Brasil sueña con ganar su primer título femenino, algo que su selección masculina ya ha conseguido cinco veces.",
+     "p": true
+    },
+    {
+     "t": "Además, todavía quedan tres plazas que se decidirán en partidos de repesca entre febrero y marzo.",
+     "p": false
+    },
+    {
+     "t": "El Salvador, Venezuela y Haití luchan por estas plazas, y las dos primeras nunca han jugado un Mundial de la FIFA.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1070,
+   "s": [
+    {
+     "t": "Tras el sorteo celebrado este viernes en Río de Janeiro, ya se sabe cómo quedarán los grupos del Mundial Femenino de 2027, el primero que la FIFA organiza en Sudamérica.",
+     "p": false
+    },
+    {
+     "t": "En esta décima edición del torneo participarán 32 selecciones, que disputarán sus partidos entre el 24 de junio y el 25 de julio.",
+     "err": "En esta décima edición del torneo participarán 48 selecciones, que disputarán sus partidos entre el 24 de junio y el 25 de julio.",
+     "accept": [
+      "32",
+      "treinta y dos"
+     ],
+     "bad": [
+      "48",
+      "cuarenta y ocho"
+     ],
+     "why": "The article says 32 national teams will play in the tournament.",
+     "p": false
+    },
+    {
+     "t": "Brasil, el país anfitrión, repartirá los encuentros entre ocho ciudades, con la ilusión de que su equipo levante por fin una Copa del Mundo femenina.",
+     "err": "Brasil, el país anfitrión, repartirá los encuentros entre seis ciudades, con la ilusión de que su equipo levante por fin una Copa del Mundo femenina.",
+     "accept": [
+      "ocho ciudades",
+      "8 ciudades"
+     ],
+     "bad": [
+      "seis ciudades",
+      "6 ciudades"
+     ],
+     "why": "The matches will be played in eight Brazilian cities.",
+     "p": true
+    },
+    {
+     "t": "España, que se coronó campeona en 2023, intentará retener el título, aunque tendrá que enfrentarse a rivales temibles como Inglaterra, Alemania o Estados Unidos.",
+     "p": false
+    },
+    {
+     "t": "Antes de eso, las españolas deberán superar el grupo C, donde se medirán con Australia, Malaui y Argentina.",
+     "err": "Antes de eso, las españolas deberán superar el grupo C, donde se medirán con Australia, Malaui y Colombia.",
+     "accept": [
+      "argentina"
+     ],
+     "bad": [
+      "colombia"
+     ],
+     "why": "Spain is in Group C with Australia, Malawi and Argentina.",
+     "p": false
+    },
+    {
+     "t": "La ceremonia, que rindió homenaje a antiguas campeonas, fue inaugurada por la brasileña Formiga, quien llegó a disputar siete Mundiales con su selección.",
+     "p": true
+    },
+    {
+     "t": "Sin embargo, el cuadro todavía no está completo, ya que quedan tres plazas que se repartirán en partidos de repesca entre febrero y marzo.",
+     "p": false
+    },
+    {
+     "t": "Entre los equipos que aún aspiran a clasificarse figuran El Salvador, Venezuela y Haití, y los dos primeros podrían jugar su primer Mundial de la FIFA.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

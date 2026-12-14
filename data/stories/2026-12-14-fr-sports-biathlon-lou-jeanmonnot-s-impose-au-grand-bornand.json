@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-14-fr-sports-biathlon-lou-jeanmonnot-s-impose-au-grand-bornand",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "sports",
+ "url": "https://www.20minutes.fr/sport/biathlon/4269676-20261213-biathlon-premiere-victoire-saison-lou-jeanmonnot-remporte-mass-start-grand-bornand",
+ "source": "20 Minutes Sport",
+ "published": "2026-12-13",
+ "title": "Biathlon : Lou Jeanmonnot s'impose au Grand-Bornand",
+ "kicker": "Biathlon",
+ "blurb": "Devant son public, la Française a signé sa première victoire de la saison.",
+ "levels": {
+  "low": {
+   "lexile": 660,
+   "s": [
+    {
+     "t": "Dimanche, il y avait une course de biathlon au Grand-Bornand, en Haute-Savoie.",
+     "p": false
+    },
+    {
+     "t": "La Française Lou Jeanmonnot a gagné la mass start.",
+     "p": false
+    },
+    {
+     "t": "C'est sa première victoire de la saison.",
+     "p": true
+    },
+    {
+     "t": "Au tir, elle a fait un score parfait de 20 sur 20.",
+     "err": "Au tir, elle a fait un score parfait de 18 sur 20.",
+     "accept": [
+      "20 sur 20",
+      "20/20",
+      "vingt sur vingt"
+     ],
+     "bad": [
+      "18 sur 20",
+      "18/20",
+      "dix-huit sur vingt"
+     ],
+     "why": "Jeanmonnot hit all her targets: 20 out of 20.",
+     "p": false
+    },
+    {
+     "t": "C'est sa 16e victoire individuelle en Coupe du monde.",
+     "err": "C'est sa 12e victoire individuelle en Coupe du monde.",
+     "accept": [
+      "16e",
+      "seizième"
+     ],
+     "bad": [
+      "12e",
+      "douzième"
+     ],
+     "why": "It is her 16th individual World Cup victory.",
+     "p": false
+    },
+    {
+     "t": "Le public français l'a beaucoup encouragée.",
+     "p": false
+    },
+    {
+     "t": "Elle a commencé le dernier tour avec une trentaine de secondes d'avance.",
+     "err": "Elle a commencé le dernier tour avec une dizaine de secondes d'avance.",
+     "accept": [
+      "trentaine",
+      "30 secondes",
+      "trente secondes"
+     ],
+     "bad": [
+      "dizaine",
+      "10 secondes",
+      "dix secondes"
+     ],
+     "why": "She started her last lap about thirty seconds ahead of Maren Kirkeeide.",
+     "p": true
+    },
+    {
+     "t": "Elle a passé la ligne d'arrivée avec un drapeau français.",
+     "p": false
+    },
+    {
+     "t": "La Norvégienne Maren Kirkeeide est deuxième.",
+     "p": false
+    },
+    {
+     "t": "La Suissesse Amy Baserga est troisième.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 850,
+   "s": [
+    {
+     "t": "La biathlète française Lou Jeanmonnot a enfin remporté sa première course de l'hiver, dimanche au Grand-Bornand, en Haute-Savoie.",
+     "p": false
+    },
+    {
+     "t": "Gagnante de la Coupe du monde la saison passée, elle s'est imposée dans la mass start de 12,5 kilomètres.",
+     "p": true
+    },
+    {
+     "t": "Grâce à un tir parfait de 20 sur 20, elle a dominé la course devant son public.",
+     "err": "Grâce à un tir parfait de 18 sur 20, elle a dominé la course devant son public.",
+     "accept": [
+      "20 sur 20",
+      "20/20",
+      "vingt sur vingt"
+     ],
+     "bad": [
+      "18 sur 20",
+      "18/20",
+      "dix-huit sur vingt"
+     ],
+     "why": "Jeanmonnot hit all her targets: 20 out of 20.",
+     "p": false
+    },
+    {
+     "t": "Il s'agit de sa 16e victoire individuelle en Coupe du monde, la première depuis janvier 2026.",
+     "err": "Il s'agit de sa 12e victoire individuelle en Coupe du monde, la première depuis janvier 2026.",
+     "accept": [
+      "16e",
+      "seizième"
+     ],
+     "bad": [
+      "12e",
+      "douzième"
+     ],
+     "why": "It is her 16th individual World Cup victory.",
+     "p": false
+    },
+    {
+     "t": "Lors du dernier tir, ses quatre poursuivantes ont fait des fautes, alors qu'elle a réussi ses cinq balles.",
+     "p": false
+    },
+    {
+     "t": "Avec une trentaine de secondes d'avance, elle a pu profiter de son dernier tour et franchir la ligne avec le drapeau français.",
+     "err": "Avec une dizaine de secondes d'avance, elle a pu profiter de son dernier tour et franchir la ligne avec le drapeau français.",
+     "accept": [
+      "trentaine",
+      "30 secondes",
+      "trente secondes"
+     ],
+     "bad": [
+      "dizaine",
+      "10 secondes",
+      "dix secondes"
+     ],
+     "why": "She started her last lap about thirty seconds ahead of Maren Kirkeeide.",
+     "p": true
+    },
+    {
+     "t": "La Norvégienne Maren Kirkeeide a pris la deuxième place, devant la Suissesse Amy Baserga.",
+     "p": false
+    },
+    {
+     "t": "La Suédoise Elvira Oeberg, quatrième, reste en tête du classement général.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Après plusieurs semaines sans succès, la Française Lou Jeanmonnot, lauréate de la Coupe du monde de biathlon la saison passée, a enfin renoué avec la victoire dimanche au Grand-Bornand.",
+     "p": false
+    },
+    {
+     "t": "Dans cette mass start de 12,5 kilomètres disputée en Haute-Savoie, elle a réalisé une véritable démonstration, grâce à un passage parfait de 20 sur 20 au tir.",
+     "err": "Dans cette mass start de 12,5 kilomètres disputée en Haute-Savoie, elle a réalisé une véritable démonstration, grâce à un passage parfait de 18 sur 20 au tir.",
+     "accept": [
+      "20 sur 20",
+      "20/20",
+      "vingt sur vingt"
+     ],
+     "bad": [
+      "18 sur 20",
+      "18/20",
+      "dix-huit sur vingt"
+     ],
+     "why": "Jeanmonnot hit all her targets: 20 out of 20.",
+     "p": false
+    },
+    {
+     "t": "Ce succès, qui est sa 16e victoire individuelle en Coupe du monde, est le premier depuis la poursuite de Ruhpolding en janvier 2026.",
+     "err": "Ce succès, qui est sa 12e victoire individuelle en Coupe du monde, est le premier depuis la poursuite de Ruhpolding en janvier 2026.",
+     "accept": [
+      "16e",
+      "seizième"
+     ],
+     "bad": [
+      "12e",
+      "douzième"
+     ],
+     "why": "It is her 16th individual World Cup victory.",
+     "p": true
+    },
+    {
+     "t": "Elle a fait la différence sur les skis lors de la quatrième des cinq boucles, puis a conservé son sang-froid au dernier tir, tandis que ses rivales partaient sur l'anneau de pénalité.",
+     "p": false
+    },
+    {
+     "t": "Forte d'une trentaine de secondes d'avance, elle a pu savourer son dernier tour, avant de franchir la ligne d'arrivée en brandissant le drapeau français.",
+     "err": "Forte d'une dizaine de secondes d'avance, elle a pu savourer son dernier tour, avant de franchir la ligne d'arrivée en brandissant le drapeau français.",
+     "accept": [
+      "trentaine",
+      "30 secondes",
+      "trente secondes"
+     ],
+     "bad": [
+      "dizaine",
+      "10 secondes",
+      "dix secondes"
+     ],
+     "why": "She started her last lap about thirty seconds ahead of Maren Kirkeeide.",
+     "p": false
+    },
+    {
+     "t": "La Norvégienne Maren Kirkeeide et la Suissesse Amy Baserga ont complété le podium.",
+     "p": true
+    },
+    {
+     "t": "Quant à la Suédoise Elvira Oeberg, qui n'a terminé que quatrième, elle conserve néanmoins la tête du classement général avec 431 points.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-14-fr-gaming-la-wii-a-20-ans-le-pari-fou-de-nintendo",
+ "date": "2026-12-14",
+ "lang": "fr",
+ "topic": "gaming",
+ "url": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
+ "source": "Numerama",
+ "published": "2026-12-13",
+ "title": "La Wii a 20 ans : le pari fou de Nintendo",
+ "kicker": "Jeux vidéo",
+ "blurb": "Moins puissante que ses rivales, la console à télécommande a pourtant conquis le monde entier.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Il y a 20 ans, Nintendo a lancé une nouvelle console : la Wii.",
+     "p": false
+    },
+    {
+     "t": "Elle est sortie en Europe le 8 décembre 2006.",
+     "err": "Elle est sortie en Europe le 1er décembre 2006.",
+     "accept": [
+      "8 décembre",
+      "huit décembre"
+     ],
+     "bad": [
+      "1er décembre",
+      "premier décembre"
+     ],
+     "why": "The Wii was launched in Europe on 8 December 2006.",
+     "p": false
+    },
+    {
+     "t": "Elle était moins puissante que la PlayStation 3 et la Xbox 360.",
+     "p": false
+    },
+    {
+     "t": "Mais elle avait une manette spéciale, comme une télécommande.",
+     "p": true
+    },
+    {
+     "t": "On jouait en bougeant les bras.",
+     "p": false
+    },
+    {
+     "t": "Elle coûtait aussi moins cher que ses rivales.",
+     "p": false
+    },
+    {
+     "t": "Les familles et même les grands-parents ont adoré la Wii.",
+     "p": true
+    },
+    {
+     "t": "Nintendo a vendu plus de 100 millions de Wii dans le monde.",
+     "err": "Nintendo a vendu plus de 70 millions de Wii dans le monde.",
+     "accept": [
+      "100 millions",
+      "cent millions"
+     ],
+     "bad": [
+      "70 millions",
+      "soixante-dix millions"
+     ],
+     "why": "The Wii passed 100 million units, the only console of its generation to do so.",
+     "p": false
+    },
+    {
+     "t": "Le jeu Wii Sports s'est vendu à 82,9 millions d'exemplaires.",
+     "err": "Le jeu Wii Sports s'est vendu à 42,9 millions d'exemplaires.",
+     "accept": [
+      "82,9",
+      "82.9",
+      "82 millions",
+      "quatre-vingt-deux"
+     ],
+     "bad": [
+      "42,9",
+      "42.9",
+      "42 millions",
+      "quarante-deux"
+     ],
+     "why": "Wii Sports sold 82.9 million copies.",
+     "p": false
+    },
+    {
+     "t": "Pendant des années, c'était le jeu vidéo le plus vendu de l'histoire.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Il y a vingt ans, Nintendo surprenait tout le monde avec une console très différente des autres : la Wii.",
+     "p": false
+    },
+    {
+     "t": "Lancée en Europe le 8 décembre 2006, elle remplaçait la Game Cube, qui ne s'était vendue qu'à 21 millions d'exemplaires.",
+     "err": "Lancée en Europe le 1er décembre 2006, elle remplaçait la Game Cube, qui ne s'était vendue qu'à 21 millions d'exemplaires.",
+     "accept": [
+      "8 décembre",
+      "huit décembre"
+     ],
+     "bad": [
+      "1er décembre",
+      "premier décembre"
+     ],
+     "why": "The Wii was launched in Europe on 8 December 2006.",
+     "p": false
+    },
+    {
+     "t": "Alors que Sony et Microsoft misaient sur la haute définition, Nintendo a choisi une machine moins puissante et moins chère.",
+     "p": true
+    },
+    {
+     "t": "Sa grande nouveauté était une manette en forme de télécommande, accompagnée du nunchuk, qui permettait de jouer avec des gestes.",
+     "p": false
+    },
+    {
+     "t": "Grâce à elle, des personnes qui ne jouaient jamais aux jeux vidéo, comme les seniors, ont adopté la console.",
+     "p": false
+    },
+    {
+     "t": "Au total, la Wii a dépassé les 100 millions d'unités, ce qu'aucune autre console de sa génération n'a réussi.",
+     "err": "Au total, la Wii a dépassé les 70 millions d'unités, ce qu'aucune autre console de sa génération n'a réussi.",
+     "accept": [
+      "100 millions",
+      "cent millions"
+     ],
+     "bad": [
+      "70 millions",
+      "soixante-dix millions"
+     ],
+     "why": "The Wii passed 100 million units, the only console of its generation to do so.",
+     "p": true
+    },
+    {
+     "t": "Son jeu le plus célèbre, Wii Sports, s'est vendu à 82,9 millions d'exemplaires.",
+     "err": "Son jeu le plus célèbre, Wii Sports, s'est vendu à 42,9 millions d'exemplaires.",
+     "accept": [
+      "82,9",
+      "82.9",
+      "82 millions",
+      "quatre-vingt-deux"
+     ],
+     "bad": [
+      "42,9",
+      "42.9",
+      "42 millions",
+      "quarante-deux"
+     ],
+     "why": "Wii Sports sold 82.9 million copies.",
+     "p": false
+    },
+    {
+     "t": "Il est resté le jeu vidéo le plus vendu de tous les temps jusqu'à ce que Minecraft le dépasse.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1080,
+   "s": [
+    {
+     "t": "Dans un paysage vidéoludique tourné vers la haute définition et le réalisme, l'arrivée de la Wii, il y a vingt ans, a constitué un pari que peu d'observateurs croyaient gagnable.",
+     "p": false
+    },
+    {
+     "t": "Lancée en Europe le 8 décembre 2006, la console succédait à la Game Cube, un échec commercial qui ne s'était vendu qu'à 21 millions d'exemplaires.",
+     "err": "Lancée en Europe le 1er décembre 2006, la console succédait à la Game Cube, un échec commercial qui ne s'était vendu qu'à 21 millions d'exemplaires.",
+     "accept": [
+      "8 décembre",
+      "huit décembre"
+     ],
+     "bad": [
+      "1er décembre",
+      "premier décembre"
+     ],
+     "why": "The Wii was launched in Europe on 8 December 2006.",
+     "p": false
+    },
+    {
+     "t": "Plutôt que de rivaliser avec Sony et Microsoft sur le plan technique, Nintendo a conçu une machine bon marché, vendue moitié prix par rapport à la PlayStation 3, et jouable grâce à une télécommande détectant les mouvements.",
+     "p": true
+    },
+    {
+     "t": "Ce concept, qui paraissait ridicule à beaucoup de joueurs, a séduit un public qui ne s'intéressait pas aux jeux vidéo, des familles jusqu'aux seniors.",
+     "p": false
+    },
+    {
+     "t": "Résultat : la Wii est la seule console de sa génération à avoir franchi le cap des 100 millions d'unités, un record pour une console de salon de Nintendo.",
+     "err": "Résultat : la Wii est la seule console de sa génération à avoir franchi le cap des 70 millions d'unités, un record pour une console de salon de Nintendo.",
+     "accept": [
+      "100 millions",
+      "cent millions"
+     ],
+     "bad": [
+      "70 millions",
+      "soixante-dix millions"
+     ],
+     "why": "The Wii passed 100 million units, the only console of its generation to do so.",
+     "p": true
+    },
+    {
+     "t": "Inclus dans les packs vendus en Occident, Wii Sports s'est écoulé à 82,9 millions d'exemplaires, devenant le jeu le plus vendu de l'histoire jusqu'à l'arrivée de Minecraft.",
+     "err": "Inclus dans les packs vendus en Occident, Wii Sports s'est écoulé à 42,9 millions d'exemplaires, devenant le jeu le plus vendu de l'histoire jusqu'à l'arrivée de Minecraft.",
+     "accept": [
+      "82,9",
+      "82.9",
+      "82 millions",
+      "quatre-vingt-deux"
+     ],
+     "bad": [
+      "42,9",
+      "42.9",
+      "42 millions",
+      "quarante-deux"
+     ],
+     "why": "Wii Sports sold 82.9 million copies.",
+     "p": false
+    },
+    {
+     "t": "Selon l'auteur de l'article, aucune console n'a mieux illustré la philosophie de Nintendo, qui privilégie l'accessibilité et le plaisir de jeu plutôt que la puissance technique.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

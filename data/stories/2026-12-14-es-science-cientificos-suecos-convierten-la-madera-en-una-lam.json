@@ -1,0 +1,211 @@
+{
+ "id": "2026-12-14-es-science-cientificos-suecos-convierten-la-madera-en-una-lam",
+ "date": "2026-12-14",
+ "lang": "es",
+ "topic": "science",
+ "url": "https://muyinteresante.okdiario.com/ciencia/madera-transparente-flexible-resistente-aluminio.html",
+ "source": "Muy Interesante",
+ "published": "2026-12-12",
+ "title": "Científicos suecos convierten la madera en una lámina transparente",
+ "kicker": "Materiales",
+ "blurb": "Un nuevo método transforma la madera en una película flexible que algún día podría sustituir a ciertos plásticos.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Unos científicos de Suecia han hecho un descubrimiento curioso.",
+     "p": false
+    },
+    {
+     "t": "Trabajan en la Universidad de Linköping.",
+     "p": false
+    },
+    {
+     "t": "Buscan materiales naturales para usar menos plásticos del petróleo.",
+     "p": true
+    },
+    {
+     "t": "Usaron una madera muy ligera, la madera de balsa.",
+     "err": "Usaron una madera muy ligera, la madera de roble.",
+     "accept": [
+      "balsa"
+     ],
+     "bad": [
+      "roble"
+     ],
+     "why": "The researchers used balsa wood.",
+     "p": false
+    },
+    {
+     "t": "Primero quitaron algunas sustancias de la madera con productos químicos.",
+     "p": false
+    },
+    {
+     "t": "Después la dejaron secar al aire, sin aplastarla con una máquina.",
+     "p": false
+    },
+    {
+     "t": "Al final, obtuvieron una lámina fina, flexible y transparente.",
+     "p": true
+    },
+    {
+     "t": "Es tan resistente como el aluminio.",
+     "err": "Es tan resistente como el acero.",
+     "accept": [
+      "aluminio"
+     ],
+     "bad": [
+      "acero"
+     ],
+     "why": "According to the university, the film's performance is comparable to aluminium.",
+     "p": false
+    },
+    {
+     "t": "Además, deja pasar hasta el 80 % de la luz.",
+     "err": "Además, deja pasar hasta el 50 % de la luz.",
+     "accept": [
+      "80",
+      "ochenta"
+     ],
+     "bad": [
+      "50",
+      "cincuenta"
+     ],
+     "why": "The film lets through up to 80 per cent of light.",
+     "p": false
+    },
+    {
+     "t": "Un día, podría servir para hacer envases.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 870,
+   "s": [
+    {
+     "t": "Un equipo de químicos de la Universidad de Linköping, en Suecia, ha conseguido transformar la madera en un material resistente, flexible y transparente.",
+     "p": false
+    },
+    {
+     "t": "Para su experimento, eligieron la madera de balsa, que es muy ligera porque el aire ocupa casi todo su volumen.",
+     "err": "Para su experimento, eligieron la madera de roble, que es muy ligera porque el aire ocupa casi todo su volumen.",
+     "accept": [
+      "balsa"
+     ],
+     "bad": [
+      "roble"
+     ],
+     "why": "The researchers used balsa wood.",
+     "p": false
+    },
+    {
+     "t": "La madera normal no deja pasar la luz porque está llena de pequeños huecos y contiene lignina, que le da su color marrón.",
+     "p": true
+    },
+    {
+     "t": "Los científicos eliminaron la lignina y otras sustancias, y luego dejaron secar la madera al aire.",
+     "p": false
+    },
+    {
+     "t": "Al evaporarse el agua, las paredes de las células se juntaron solas y los huecos casi desaparecieron, sin usar ninguna prensa.",
+     "p": false
+    },
+    {
+     "t": "Según la universidad, la película obtenida es tan resistente como el aluminio y supera a plásticos como el nailon.",
+     "err": "Según la universidad, la película obtenida es tan resistente como el acero y supera a plásticos como el nailon.",
+     "accept": [
+      "aluminio"
+     ],
+     "bad": [
+      "acero"
+     ],
+     "why": "According to the university, the film's performance is comparable to aluminium.",
+     "p": true
+    },
+    {
+     "t": "Además, deja pasar hasta el 80 % de la luz, aunque la imagen a través de ella no es del todo nítida.",
+     "err": "Además, deja pasar hasta el 50 % de la luz, aunque la imagen a través de ella no es del todo nítida.",
+     "accept": [
+      "80",
+      "ochenta"
+     ],
+     "bad": [
+      "50",
+      "cincuenta"
+     ],
+     "why": "The film lets through up to 80 per cent of light.",
+     "p": false
+    },
+    {
+     "t": "Antes de usarla en envases o fachadas, los investigadores todavía tienen que resolver muchas preguntas.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1080,
+   "s": [
+    {
+     "t": "En busca de alternativas a los plásticos derivados del petróleo, un equipo de la Universidad de Linköping, en Suecia, ha logrado convertir una fina chapa de madera en una película resistente, flexible y transparente.",
+     "p": false
+    },
+    {
+     "t": "Los investigadores eligieron la madera de balsa, tan apreciada en el aeromodelismo, porque sus paredes celulares son finísimas y el aire ocupa casi todo su volumen.",
+     "err": "Los investigadores eligieron la madera de roble, tan apreciada en el aeromodelismo, porque sus paredes celulares son finísimas y el aire ocupa casi todo su volumen.",
+     "accept": [
+      "balsa"
+     ],
+     "bad": [
+      "roble"
+     ],
+     "why": "The researchers used balsa wood.",
+     "p": false
+    },
+    {
+     "t": "Normalmente, la madera es opaca porque la luz se dispersa al pasar una y otra vez entre el aire de sus poros y la celulosa, mientras que la lignina absorbe parte de ella.",
+     "p": true
+    },
+    {
+     "t": "Tras eliminar la lignina y las hemicelulosas mediante baños químicos, los científicos dejaron que las muestras se secaran al aire libremente.",
+     "p": false
+    },
+    {
+     "t": "A medida que el agua se evaporaba, las fuerzas capilares acercaron las paredes celulares hasta borrar prácticamente todos los huecos, sin que hiciera falta ninguna prensa.",
+     "p": false
+    },
+    {
+     "t": "En los ensayos, la lámina resistió hasta 400 megapascales, un rendimiento que, según la universidad, es comparable al del aluminio.",
+     "err": "En los ensayos, la lámina resistió hasta 400 megapascales, un rendimiento que, según la universidad, es comparable al del acero.",
+     "accept": [
+      "aluminio"
+     ],
+     "bad": [
+      "acero"
+     ],
+     "why": "According to the university, the film's performance is comparable to aluminium.",
+     "p": true
+    },
+    {
+     "t": "Por otra parte, las mediciones ópticas mostraron que el material deja pasar hasta el 80 % de la luz, aunque las imágenes vistas a través de él no son totalmente nítidas.",
+     "err": "Por otra parte, las mediciones ópticas mostraron que el material deja pasar hasta el 50 % de la luz, aunque las imágenes vistas a través de él no son totalmente nítidas.",
+     "accept": [
+      "80",
+      "ochenta"
+     ],
+     "bad": [
+      "50",
+      "cincuenta"
+     ],
+     "why": "The film lets through up to 80 per cent of light.",
+     "p": false
+    },
+    {
+     "t": "Antes de que llegue a los supermercados o a las fachadas, sin embargo, habrá que comprobar cómo soporta la humedad, el calor y el sol, y si puede fabricarse a gran escala.",
+     "p": false
+    }
+   ]
+  }
+ }
+}
