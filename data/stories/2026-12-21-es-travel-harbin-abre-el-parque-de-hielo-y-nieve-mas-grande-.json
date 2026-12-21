@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-21-es-travel-harbin-abre-el-parque-de-hielo-y-nieve-mas-grande-",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "travel",
+ "url": "https://www.20minutos.es/viajes/destinos/china-abre-parque-tematico-hielo-nieve-mas-grande-mundo-mas-800-000-m2-un-tobogan-500-metros-personajes-disney_7074882_0.html",
+ "source": "20minutos Viajes",
+ "published": "2026-12-18",
+ "title": "Harbin abre el parque de hielo y nieve más grande del mundo",
+ "kicker": "Viajes",
+ "blurb": "Castillos de hielo, un tobogán gigante y personajes de Frozen esperan a los visitantes en China.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "En la ciudad china de Harbin hay un gran festival de hielo y nieve.",
+     "p": false
+    },
+    {
+     "t": "Su parque temático es el más grande del mundo.",
+     "p": false
+    },
+    {
+     "t": "En invierno, allí hace mucho frío: unos -16,8 grados de media.",
+     "p": true
+    },
+    {
+     "t": "El parque tiene más de 1.000 construcciones de hielo y nieve.",
+     "p": false
+    },
+    {
+     "t": "Hay castillos, animales y copias de monumentos famosos, como la Gran Muralla.",
+     "p": false
+    },
+    {
+     "t": "Este año tiene un tobogán de hielo nuevo de 521 metros.",
+     "err": "Este año tiene un tobogán de hielo nuevo de 321 metros.",
+     "accept": [
+      "521",
+      "quinientos veintiuno"
+     ],
+     "bad": [
+      "321",
+      "trescientos veintiuno"
+     ],
+     "why": "The article says the new ice slide is 521 metres long.",
+     "p": true
+    },
+    {
+     "t": "También hay una zona dedicada a la película Frozen.",
+     "p": false
+    },
+    {
+     "t": "Esta zona mide casi 20.000 metros cuadrados.",
+     "err": "Esta zona mide casi 5.000 metros cuadrados.",
+     "accept": [
+      "20.000",
+      "20000",
+      "veinte mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says the Frozen area covers almost 20,000 square metres.",
+     "p": false
+    },
+    {
+     "t": "Tiene esculturas de hielo de Elsa, Anna y Olaf.",
+     "p": false
+    },
+    {
+     "t": "La entrada cuesta unos 45,5 euros.",
+     "err": "La entrada cuesta unos 25,5 euros.",
+     "accept": [
+      "45,5",
+      "45.5",
+      "328 yuanes",
+      "cuarenta y cinco"
+     ],
+     "bad": [
+      "25,5",
+      "25.5",
+      "veinticinco"
+     ],
+     "why": "The article says a ticket costs 328 yuan, about 45.5 euros.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "La 28.ª edición del festival de hielo y nieve de Harbin, en China, ya ha abierto sus puertas.",
+     "p": false
+    },
+    {
+     "t": "En esta ciudad, la temperatura media en invierno ronda los -16,8 grados, así que hay que ir muy abrigado.",
+     "p": false
+    },
+    {
+     "t": "El parque tiene más de 1.000 estructuras de hielo y nieve repartidas en seis secciones.",
+     "p": true
+    },
+    {
+     "t": "Entre ellas hay castillos de cuento y copias de monumentos como la Gran Muralla china.",
+     "p": false
+    },
+    {
+     "t": "La gran novedad de este año es un tobogán de hielo de 521 metros con siete carriles.",
+     "err": "La gran novedad de este año es un tobogán de hielo de 321 metros con siete carriles.",
+     "accept": [
+      "521",
+      "quinientos veintiuno"
+     ],
+     "bad": [
+      "321",
+      "trescientos veintiuno"
+     ],
+     "why": "The article says the new ice slide is 521 metres long.",
+     "p": false
+    },
+    {
+     "t": "Además, gracias a una colaboración con Disney, hay una zona de casi 20.000 metros cuadrados inspirada en Frozen.",
+     "err": "Además, gracias a una colaboración con Disney, hay una zona de casi 5.000 metros cuadrados inspirada en Frozen.",
+     "accept": [
+      "20.000",
+      "20000",
+      "veinte mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says the Frozen area covers almost 20,000 square metres.",
+     "p": true
+    },
+    {
+     "t": "En 2023, el parque entró en el libro Guinness como el parque de nieve más grande del mundo.",
+     "p": false
+    },
+    {
+     "t": "Ocupa más de 800.000 metros cuadrados.",
+     "p": false
+    },
+    {
+     "t": "La entrada cuesta 328 yuanes, unos 45,5 euros.",
+     "err": "La entrada cuesta 328 yuanes, unos 25,5 euros.",
+     "accept": [
+      "45,5",
+      "45.5",
+      "328 yuanes",
+      "cuarenta y cinco"
+     ],
+     "bad": [
+      "25,5",
+      "25.5",
+      "veinticinco"
+     ],
+     "why": "The article says a ticket costs 328 yuan, about 45.5 euros.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "La ciudad china de Harbin, que busca consolidarse como destino de turismo invernal, ha inaugurado la 28.ª edición de su festival de hielo y nieve.",
+     "p": false
+    },
+    {
+     "t": "Con una temperatura media invernal de -16,8 grados, que puede bajar hasta los -38,1, es uno de los lugares más fríos donde se celebra un evento de este tipo.",
+     "p": true
+    },
+    {
+     "t": "Su parque temático reúne más de 1.000 estructuras de hielo y nieve, entre ellas castillos de cuento y réplicas de monumentos como la Gran Muralla o el castillo suizo de Chillon.",
+     "p": false
+    },
+    {
+     "t": "La principal novedad de esta edición es un tobogán de hielo de 521 metros, con un desnivel de 20 metros, siete carriles y ascensor incluido.",
+     "err": "La principal novedad de esta edición es un tobogán de hielo de 321 metros, con un desnivel de 20 metros, siete carriles y ascensor incluido.",
+     "accept": [
+      "521",
+      "quinientos veintiuno"
+     ],
+     "bad": [
+      "321",
+      "trescientos veintiuno"
+     ],
+     "why": "The article says the new ice slide is 521 metres long.",
+     "p": false
+    },
+    {
+     "t": "Gracias a un acuerdo con Disney, los visitantes también pueden recorrer una zona de casi 20.000 metros cuadrados inspirada en Frozen, con esculturas de Elsa, Anna y Olaf.",
+     "err": "Gracias a un acuerdo con Disney, los visitantes también pueden recorrer una zona de casi 5.000 metros cuadrados inspirada en Frozen, con esculturas de Elsa, Anna y Olaf.",
+     "accept": [
+      "20.000",
+      "20000",
+      "veinte mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says the Frozen area covers almost 20,000 square metres.",
+     "p": true
+    },
+    {
+     "t": "El recinto es tan enorme que en 2023 entró en el libro Guinness como el mayor parque de nieve del mundo, con más de 800.000 metros cuadrados.",
+     "p": false
+    },
+    {
+     "t": "Para construirlo se usaron más de 300.000 metros cúbicos de hielo y nieve.",
+     "p": false
+    },
+    {
+     "t": "Quien quiera visitarlo deberá pagar 328 yuanes, lo que equivale aproximadamente a 45,5 euros.",
+     "err": "Quien quiera visitarlo deberá pagar 328 yuanes, lo que equivale aproximadamente a 25,5 euros.",
+     "accept": [
+      "45,5",
+      "45.5",
+      "328 yuanes",
+      "cuarenta y cinco"
+     ],
+     "bad": [
+      "25,5",
+      "25.5",
+      "veinticinco"
+     ],
+     "why": "The article says a ticket costs 328 yuan, about 45.5 euros.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

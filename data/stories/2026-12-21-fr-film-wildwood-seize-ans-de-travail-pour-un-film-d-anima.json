@@ -1,0 +1,249 @@
+{
+ "id": "2026-12-21-fr-film-wildwood-seize-ans-de-travail-pour-un-film-d-anima",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "film",
+ "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238119.html",
+ "source": "AlloCiné",
+ "published": "2026-12-20",
+ "title": "Wildwood : seize ans de travail pour un film d'animation",
+ "kicker": "Cinéma",
+ "blurb": "Le studio Laika revient avec un conte animé image par image aux chiffres impressionnants.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Le studio Laika fait des films avec des marionnettes.",
+     "p": false
+    },
+    {
+     "t": "Son nouveau film s'appelle « Wildwood ».",
+     "p": false
+    },
+    {
+     "t": "C'est l'histoire de Prue, une fille qui cherche son petit frère dans une forêt magique.",
+     "p": true
+    },
+    {
+     "t": "Le studio a travaillé seize ans sur ce projet.",
+     "p": false
+    },
+    {
+     "t": "Le tournage a duré plus de cinq ans.",
+     "err": "Le tournage a duré plus de deux ans.",
+     "accept": [
+      "cinq ans",
+      "5 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says the shoot itself lasted a little more than five years.",
+     "p": false
+    },
+    {
+     "t": "Les artistes ont animé le film image par image.",
+     "p": true
+    },
+    {
+     "t": "Il y avait 236 marionnettes différentes.",
+     "err": "Il y avait 136 marionnettes différentes.",
+     "accept": [
+      "236",
+      "deux cent trente-six",
+      "deux cent trente six"
+     ],
+     "bad": [
+      "136",
+      "cent trente-six",
+      "cent trente six"
+     ],
+     "why": "The article says there were 236 different puppets, twice as many as in Missing Link.",
+     "p": false
+    },
+    {
+     "t": "L'héroïne, Prue, avait 44 versions.",
+     "p": false
+    },
+    {
+     "t": "Le studio a imprimé 142 030 visages pour le film.",
+     "err": "Le studio a imprimé 42 030 visages pour le film.",
+     "accept": [
+      "142 030",
+      "142030",
+      "142.030",
+      "142 000"
+     ],
+     "bad": [
+      "42 030",
+      "42030",
+      "42.030",
+      "42 000"
+     ],
+     "why": "The article says the film used 142,030 printed faces.",
+     "p": false
+    },
+    {
+     "t": "Le film dure plus de deux heures.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Sept ans après son dernier film, le studio américain Laika revient avec « Wildwood », un conte animé image par image.",
+     "p": false
+    },
+    {
+     "t": "Le film raconte l'aventure de Prue, une jeune fille courageuse qui part chercher son petit frère dans une forêt interdite.",
+     "p": true
+    },
+    {
+     "t": "Selon le réalisateur Travis Knight, le projet a commencé en 2010 et a demandé seize ans de travail.",
+     "p": false
+    },
+    {
+     "t": "Le tournage lui-même a duré un peu plus de cinq ans, car chaque animateur ne produisait qu'une seconde de film par jour.",
+     "err": "Le tournage lui-même a duré un peu plus de deux ans, car chaque animateur ne produisait qu'une seconde de film par jour.",
+     "accept": [
+      "cinq ans",
+      "5 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says the shoot itself lasted a little more than five years.",
+     "p": false
+    },
+    {
+     "t": "Les chiffres du film sont impressionnants.",
+     "p": true
+    },
+    {
+     "t": "L'équipe a utilisé 236 marionnettes différentes, soit le double de leur film précédent.",
+     "err": "L'équipe a utilisé 136 marionnettes différentes, soit le double de leur film précédent.",
+     "accept": [
+      "236",
+      "deux cent trente-six",
+      "deux cent trente six"
+     ],
+     "bad": [
+      "136",
+      "cent trente-six",
+      "cent trente six"
+     ],
+     "why": "The article says there were 236 different puppets, twice as many as in Missing Link.",
+     "p": false
+    },
+    {
+     "t": "Elle a aussi imprimé 142 030 visages pour obtenir exactement les expressions voulues.",
+     "err": "Elle a aussi imprimé 42 030 visages pour obtenir exactement les expressions voulues.",
+     "accept": [
+      "142 030",
+      "142030",
+      "142.030",
+      "142 000"
+     ],
+     "bad": [
+      "42 030",
+      "42030",
+      "42.030",
+      "42 000"
+     ],
+     "why": "The article says the film used 142,030 printed faces.",
+     "p": false
+    },
+    {
+     "t": "Avec plus de deux heures, c'est un record pour un film de ce genre.",
+     "p": false
+    },
+    {
+     "t": "Pour Travis Knight, chaque image a pris vie grâce aux mains d'un artiste.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Sept ans après « Monsieur Link », le studio Laika, à qui l'on doit aussi « Coraline », revient au cinéma avec « Wildwood », un conte en stop-motion d'une ambition rare.",
+     "p": false
+    },
+    {
+     "t": "On y suit Prue, une jeune fille courageuse qui s'aventure dans une forêt interdite, peuplée de créatures enchantées, pour retrouver son petit frère enlevé.",
+     "p": true
+    },
+    {
+     "t": "Son réalisateur, Travis Knight, explique que le studio a commencé à développer le projet en 2010, avant même la fin de l'écriture du livre, si bien qu'il a fallu seize ans pour arriver au bout.",
+     "p": false
+    },
+    {
+     "t": "Le tournage proprement dit a duré un peu plus de cinq ans, chaque animateur étant chargé d'une seule seconde de film par jour.",
+     "err": "Le tournage proprement dit a duré un peu plus de deux ans, chaque animateur étant chargé d'une seule seconde de film par jour.",
+     "accept": [
+      "cinq ans",
+      "5 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says the shoot itself lasted a little more than five years.",
+     "p": false
+    },
+    {
+     "t": "Les chiffres de la production donnent le vertige.",
+     "p": true
+    },
+    {
+     "t": "Le film compte 236 marionnettes distinctes, soit deux fois plus que « Monsieur Link », et l'héroïne existait à elle seule en 44 exemplaires.",
+     "err": "Le film compte 136 marionnettes distinctes, soit deux fois plus que « Monsieur Link », et l'héroïne existait à elle seule en 44 exemplaires.",
+     "accept": [
+      "236",
+      "deux cent trente-six",
+      "deux cent trente six"
+     ],
+     "bad": [
+      "136",
+      "cent trente-six",
+      "cent trente six"
+     ],
+     "why": "The article says there were 236 different puppets, twice as many as in Missing Link.",
+     "p": false
+    },
+    {
+     "t": "Plutôt que d'assembler des morceaux de visages, l'équipe a imprimé 142 030 visages différents afin d'obtenir exactement l'expression recherchée.",
+     "err": "Plutôt que d'assembler des morceaux de visages, l'équipe a imprimé 42 030 visages différents afin d'obtenir exactement l'expression recherchée.",
+     "accept": [
+      "142 030",
+      "142030",
+      "142.030",
+      "142 000"
+     ],
+     "bad": [
+      "42 030",
+      "42030",
+      "42.030",
+      "42 000"
+     ],
+     "why": "The article says the film used 142,030 printed faces.",
+     "p": false
+    },
+    {
+     "t": "Avec une durée de plus de deux heures, un record pour un film de ce genre, « Wildwood » est aussi nommé aux Golden Globes.",
+     "p": false
+    },
+    {
+     "t": "Pour Travis Knight, à l'heure où l'on s'interroge sur l'intelligence artificielle, le film rappelle que tout ce qu'on voit à l'écran est né de la main d'un artiste.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

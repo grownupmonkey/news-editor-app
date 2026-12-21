@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-21-es-fashion-los-clubs-de-cartas-vuelven-a-llenar-los-buzones",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "fashion",
+ "url": "https://www.vogue.es/articulos/clubs-de-correspondencia-nuevo-fenomeno-que-triunfa-en-las-redes-sociales",
+ "source": "Vogue España",
+ "published": "2026-12-18",
+ "title": "Los clubs de cartas vuelven a llenar los buzones",
+ "kicker": "Tendencias",
+ "blurb": "Una joven diseñadora envía cada mes un sobre lleno de sorpresas a sus suscriptores.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Los clubs de correspondencia están de moda.",
+     "p": false
+    },
+    {
+     "t": "En estos clubs, la gente recibe cartas por correo cada mes.",
+     "p": false
+    },
+    {
+     "t": "Sofía Ostoic es una joven chilena que vive en Altea, en Alicante.",
+     "p": true
+    },
+    {
+     "t": "En el verano de 2024, creó su propio club: Mail Club.",
+     "err": "En el verano de 2022, creó su propio club: Mail Club.",
+     "accept": [
+      "2024",
+      "dos mil veinticuatro"
+     ],
+     "bad": [
+      "2022",
+      "dos mil veintidós"
+     ],
+     "why": "The article says Sofía Ostoic started Mail Club in the summer of 2024.",
+     "p": false
+    },
+    {
+     "t": "Es una suscripción de pago mensual.",
+     "p": false
+    },
+    {
+     "t": "Cada sobre tiene una carta, una postal y pegatinas.",
+     "p": true
+    },
+    {
+     "t": "La carta está escrita en inglés y en español.",
+     "p": false
+    },
+    {
+     "t": "Del 15 al 20 de cada mes, Sofía imprime y prepara los sobres.",
+     "err": "Del 1 al 5 de cada mes, Sofía imprime y prepara los sobres.",
+     "accept": [
+      "15 al 20",
+      "del 15",
+      "quince al veinte",
+      "15 y el 20"
+     ],
+     "bad": [
+      "1 al 5",
+      "del 1",
+      "uno al cinco",
+      "primero al cinco"
+     ],
+     "why": "The article says she prints, packs and stamps the letters from the 15th to the 20th of each month.",
+     "p": false
+    },
+    {
+     "t": "Ella usa las redes sociales para mostrar su trabajo.",
+     "p": false
+    },
+    {
+     "t": "Hay personas en Canadá que reciben sus cartas y le escriben.",
+     "err": "Hay personas en Australia que reciben sus cartas y le escriben.",
+     "accept": [
+      "Canadá",
+      "Canada"
+     ],
+     "bad": [
+      "Australia"
+     ],
+     "why": "The article says people in Canada see her videos, receive Mail Club and write back.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Después de los clubs de lectura, ahora triunfan los clubs de correspondencia, que envían cartas a sus miembros.",
+     "p": false
+    },
+    {
+     "t": "Una de las protagonistas de esta moda en España es Sofía Ostoic, nacida en Santiago de Chile en 1999 y afincada en Altea.",
+     "p": false
+    },
+    {
+     "t": "En el verano de 2024 fundó Mail Club, porque quería empezar un proyecto propio y recuperar el arte de escribir cartas.",
+     "err": "En el verano de 2022 fundó Mail Club, porque quería empezar un proyecto propio y recuperar el arte de escribir cartas.",
+     "accept": [
+      "2024",
+      "dos mil veinticuatro"
+     ],
+     "bad": [
+      "2022",
+      "dos mil veintidós"
+     ],
+     "why": "The article says Sofía Ostoic started Mail Club in the summer of 2024.",
+     "p": true
+    },
+    {
+     "t": "Los suscriptores pagan cada mes y reciben en su buzón un sobre lleno de sorpresas.",
+     "p": false
+    },
+    {
+     "t": "Siempre incluye una postal, una hoja de pegatinas y una carta en inglés y en castellano.",
+     "p": false
+    },
+    {
+     "t": "Del 15 al 20 de cada mes, Sofía se dedica a imprimir, empaquetar y sellar las cartas.",
+     "err": "Del 1 al 5 de cada mes, Sofía se dedica a imprimir, empaquetar y sellar las cartas.",
+     "accept": [
+      "15 al 20",
+      "del 15",
+      "quince al veinte",
+      "15 y el 20"
+     ],
+     "bad": [
+      "1 al 5",
+      "del 1",
+      "uno al cinco",
+      "primero al cinco"
+     ],
+     "why": "The article says she prints, packs and stamps the letters from the 15th to the 20th of each month.",
+     "p": true
+    },
+    {
+     "t": "El resto del tiempo lo pasa diseñando nuevos temas y productos.",
+     "p": false
+    },
+    {
+     "t": "Gracias a las redes sociales, incluso personas de Canadá reciben su club y le contestan con cartas.",
+     "err": "Gracias a las redes sociales, incluso personas de Australia reciben su club y le contestan con cartas.",
+     "accept": [
+      "Canadá",
+      "Canada"
+     ],
+     "bad": [
+      "Australia"
+     ],
+     "why": "The article says people in Canada see her videos, receive Mail Club and write back.",
+     "p": false
+    },
+    {
+     "t": "Para ella, enseñar el proceso creativo en vídeo añade valor a toda la experiencia.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Tras el auge de los clubs de lectura, los clubs de correspondencia se multiplican, en un momento en que también vuelven la música y la fotografía analógicas.",
+     "p": false
+    },
+    {
+     "t": "Sofía Ostoic, nacida en Santiago de Chile en 1999 y afincada en Altea, en la provincia de Alicante, es una de las caras de este fenómeno en España.",
+     "p": false
+    },
+    {
+     "t": "Fundó Mail Club en el verano de 2024, cuando redescubrió el placer de escribir un diario y decidió revivir el arte de la correspondencia.",
+     "err": "Fundó Mail Club en el verano de 2022, cuando redescubrió el placer de escribir un diario y decidió revivir el arte de la correspondencia.",
+     "accept": [
+      "2024",
+      "dos mil veinticuatro"
+     ],
+     "bad": [
+      "2022",
+      "dos mil veintidós"
+     ],
+     "why": "The article says Sofía Ostoic started Mail Club in the summer of 2024.",
+     "p": true
+    },
+    {
+     "t": "Se trata de una suscripción mensual de pago en la que cada envío gira en torno a un tema y a una técnica artística diferentes.",
+     "p": false
+    },
+    {
+     "t": "Además de la carta, que explica su proceso creativo en inglés y en castellano, el sobre incluye siempre una postal, una hoja de pegatinas y pequeñas sorpresas.",
+     "p": false
+    },
+    {
+     "t": "Su calendario depende ahora del proyecto: del 15 al 20 de cada mes imprime, empaqueta y sella las cartas, y el resto del tiempo diseña.",
+     "err": "Su calendario depende ahora del proyecto: del 1 al 5 de cada mes imprime, empaqueta y sella las cartas, y el resto del tiempo diseña.",
+     "accept": [
+      "15 al 20",
+      "del 15",
+      "quince al veinte",
+      "15 y el 20"
+     ],
+     "bad": [
+      "1 al 5",
+      "del 1",
+      "uno al cinco",
+      "primero al cinco"
+     ],
+     "why": "The article says she prints, packs and stamps the letters from the 15th to the 20th of each month.",
+     "p": true
+    },
+    {
+     "t": "Para Ostoic, las redes sociales son una herramienta para llegar más lejos.",
+     "p": false
+    },
+    {
+     "t": "Le parece increíble que alguien en Canadá vea un vídeo grabado en su estudio, reciba su club y le escriba una carta de vuelta.",
+     "err": "Le parece increíble que alguien en Australia vea un vídeo grabado en su estudio, reciba su club y le escriba una carta de vuelta.",
+     "accept": [
+      "Canadá",
+      "Canada"
+     ],
+     "bad": [
+      "Australia"
+     ],
+     "why": "The article says people in Canada see her videos, receive Mail Club and write back.",
+     "p": false
+    },
+    {
+     "t": "Además, cree que mostrar cuánto cuesta producir cada elemento da más valor a toda la experiencia.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-21-fr-weird-pas-d-affiche-pour-dune-3-un-employe-la-dessine",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "weird",
+ "url": "https://www.20minutes.fr/arts-stars/insolite/4270720-20261217-ajoute-vaisseaux-star-wars-cinema-vendeen-recoit-affiche-dune-3-employe-dessine",
+ "source": "20 Minutes Insolite",
+ "published": "2026-12-17",
+ "title": "Pas d'affiche pour Dune 3 ? Un employé la dessine",
+ "kicker": "Insolite",
+ "blurb": "Dans un petit cinéma de Vendée, une affiche faite à la main fait rire les spectateurs.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Le film « Dune : troisième partie » arrive bientôt au cinéma.",
+     "p": false
+    },
+    {
+     "t": "Mais le cinéma Grand Écran de Montaigu, en Vendée, n'a pas reçu l'affiche.",
+     "err": "Mais le cinéma Grand Écran de Challans, en Vendée, n'a pas reçu l'affiche.",
+     "accept": [
+      "Montaigu"
+     ],
+     "bad": [
+      "Challans"
+     ],
+     "why": "The article says the cinema is the Grand Écran in Montaigu, Vendée.",
+     "p": false
+    },
+    {
+     "t": "Les employés l'ont remarqué fin octobre.",
+     "err": "Les employés l'ont remarqué fin septembre.",
+     "accept": [
+      "fin octobre",
+      "octobre"
+     ],
+     "bad": [
+      "fin septembre",
+      "septembre"
+     ],
+     "why": "The article says the staff noticed the missing poster at the end of October.",
+     "p": true
+    },
+    {
+     "t": "Ils avaient reçu l'affiche du nouveau film Avengers, mais pas celle de Dune.",
+     "err": "Ils avaient reçu l'affiche du nouveau film Jumanji, mais pas celle de Dune.",
+     "accept": [
+      "Avengers"
+     ],
+     "bad": [
+      "Jumanji"
+     ],
+     "why": "The article says the cinema did receive the poster for the new Avengers film.",
+     "p": false
+    },
+    {
+     "t": "Alors, un employé, Erwann Richard, a pris un marqueur.",
+     "p": false
+    },
+    {
+     "t": "Il a dessiné l'affiche lui-même, au dos d'une vieille affiche.",
+     "p": true
+    },
+    {
+     "t": "Il a fait un très grand menton à l'acteur Timothée Chalamet.",
+     "p": false
+    },
+    {
+     "t": "Il a aussi ajouté des vaisseaux de Star Wars, pour rire.",
+     "p": false
+    },
+    {
+     "t": "Les spectateurs ont trouvé l'affiche très drôle.",
+     "p": true
+    },
+    {
+     "t": "Le cinéma va sûrement la garder et l'exposer.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "À l'approche de la sortie de « Dune : troisième partie », un petit cinéma de Vendée a eu une mauvaise surprise.",
+     "p": false
+    },
+    {
+     "t": "Le cinéma Grand Écran de Montaigu n'avait pas reçu l'affiche du film, sans doute oubliée par le distributeur.",
+     "err": "Le cinéma Grand Écran de Challans n'avait pas reçu l'affiche du film, sans doute oubliée par le distributeur.",
+     "accept": [
+      "Montaigu"
+     ],
+     "bad": [
+      "Challans"
+     ],
+     "why": "The article says the cinema is the Grand Écran in Montaigu, Vendée.",
+     "p": false
+    },
+    {
+     "t": "Fin octobre, les employés ont constaté que cette affiche manquait.",
+     "err": "Fin septembre, les employés ont constaté que cette affiche manquait.",
+     "accept": [
+      "fin octobre",
+      "octobre"
+     ],
+     "bad": [
+      "fin septembre",
+      "septembre"
+     ],
+     "why": "The article says the staff noticed the missing poster at the end of October.",
+     "p": true
+    },
+    {
+     "t": "Ils avaient bien reçu celle du dernier Avengers, mais pas celle de Dune.",
+     "err": "Ils avaient bien reçu celle du dernier Jumanji, mais pas celle de Dune.",
+     "accept": [
+      "Avengers"
+     ],
+     "bad": [
+      "Jumanji"
+     ],
+     "why": "The article says the cinema did receive the poster for the new Avengers film.",
+     "p": false
+    },
+    {
+     "t": "Erwann Richard, un employé qui est aussi dessinateur, a alors retourné une vieille affiche et a pris un marqueur.",
+     "p": false
+    },
+    {
+     "t": "Avec l'accord de sa direction, il a dessiné une copie volontairement maladroite de l'affiche originale.",
+     "p": false
+    },
+    {
+     "t": "Il a donné un énorme menton à Timothée Chalamet, ajouté des vaisseaux de Star Wars et écrit « désolé on n'a pas reçu l'affiche ».",
+     "p": true
+    },
+    {
+     "t": "Le résultat a beaucoup plu aux habitués du cinéma, qui sont venus dire qu'ils trouvaient ça drôle.",
+     "p": false
+    },
+    {
+     "t": "Beaucoup ont aimé ce travail fait à la main plutôt qu'avec l'intelligence artificielle.",
+     "p": false
+    },
+    {
+     "t": "Après le film, l'affiche devrait rester exposée.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Personne n'aurait pu prévoir qu'un petit cinéma vendéen ne recevrait pas l'affiche de l'un des films les plus attendus de l'année, « Dune : troisième partie ».",
+     "p": false
+    },
+    {
+     "t": "C'est pourtant ce qui est arrivé au cinéma Grand Écran de Montaigu, probablement oublié par le distributeur.",
+     "err": "C'est pourtant ce qui est arrivé au cinéma Grand Écran de Challans, probablement oublié par le distributeur.",
+     "accept": [
+      "Montaigu"
+     ],
+     "bad": [
+      "Challans"
+     ],
+     "why": "The article says the cinema is the Grand Écran in Montaigu, Vendée.",
+     "p": false
+    },
+    {
+     "t": "Fin octobre, alors qu'ils s'apprêtaient à annoncer la sortie du film de Denis Villeneuve, les employés ont fait une drôle de découverte.",
+     "err": "Fin septembre, alors qu'ils s'apprêtaient à annoncer la sortie du film de Denis Villeneuve, les employés ont fait une drôle de découverte.",
+     "accept": [
+      "fin octobre",
+      "octobre"
+     ],
+     "bad": [
+      "fin septembre",
+      "septembre"
+     ],
+     "why": "The article says the staff noticed the missing poster at the end of October.",
+     "p": false
+    },
+    {
+     "t": "Sur les deux affiches attendues, une seule était arrivée : celle du dernier Avengers.",
+     "err": "Sur les deux affiches attendues, une seule était arrivée : celle du dernier Jumanji.",
+     "accept": [
+      "Avengers"
+     ],
+     "bad": [
+      "Jumanji"
+     ],
+     "why": "The article says the cinema did receive the poster for the new Avengers film.",
+     "p": true
+    },
+    {
+     "t": "Sans perdre de temps, Erwann Richard, un employé qui travaille aussi comme dessinateur de presse, a retourné l'affiche d'un ancien film et s'est mis à dessiner au marqueur.",
+     "p": false
+    },
+    {
+     "t": "Avec le feu vert de sa direction, il a donné à Timothée Chalamet un menton démesuré, ajouté des vaisseaux de Star Wars sortis de nulle part et inscrit en haut « désolé on n'a pas reçu l'affiche ».",
+     "p": false
+    },
+    {
+     "t": "Son idée était de faire croire que l'affiche avait été dessinée par quelqu'un qui ne connaissait rien au film, tout en restant honnête avec le public.",
+     "p": true
+    },
+    {
+     "t": "Le résultat a rapproché ce petit cinéma de ses habitués, nombreux à saluer un travail fait maison plutôt que par une intelligence artificielle.",
+     "p": false
+    },
+    {
+     "t": "Quant à l'avenir de l'œuvre, l'employé répond avec humour qu'elle restera sûrement exposée après la diffusion du film.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

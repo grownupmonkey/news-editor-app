@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-21-es-food-asi-es-el-mejor-queso-del-mundo-de-2026",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "food",
+ "url": "https://www.directoalpaladar.com/ingredientes-y-alimentos/probamos-queso-comte-que-gano-world-cheese-awards-2026-dos-anos-afinado-antigua-fortaleza-jura",
+ "source": "Directo al Paladar",
+ "published": "2026-12-20",
+ "title": "Así es el mejor queso del mundo de 2026",
+ "kicker": "Gastronomía",
+ "blurb": "Un Comté francés madurado en una antigua fortaleza ganó los World Cheese Awards.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Los World Cheese Awards son un concurso mundial de quesos.",
+     "p": false
+    },
+    {
+     "t": "En 2026, el concurso fue en Córdoba, en España.",
+     "p": false
+    },
+    {
+     "t": "Los jueces probaron 5.330 quesos de 45 países.",
+     "err": "Los jueces probaron 3.330 quesos de 45 países.",
+     "accept": [
+      "5.330",
+      "5330",
+      "cinco mil trescientos treinta"
+     ],
+     "bad": [
+      "3.330",
+      "3330",
+      "tres mil trescientos treinta"
+     ],
+     "why": "The article says 5,330 cheeses were tasted at the 2026 World Cheese Awards.",
+     "p": false
+    },
+    {
+     "t": "Solo 14 quesos llegaron a la final.",
+     "err": "Solo 30 quesos llegaron a la final.",
+     "accept": [
+      "14",
+      "catorce"
+     ],
+     "bad": [
+      "30",
+      "treinta"
+     ],
+     "why": "The article says only 14 cheeses reached the final.",
+     "p": true
+    },
+    {
+     "t": "Ganó un queso francés: un Comté de 24 meses.",
+     "p": false
+    },
+    {
+     "t": "El Comté se hace con leche cruda de vaca en las montañas del Jura.",
+     "p": true
+    },
+    {
+     "t": "Este queso madura dos años en un fuerte antiguo.",
+     "p": false
+    },
+    {
+     "t": "El fuerte está a 1.150 metros de altura.",
+     "err": "El fuerte está a 2.150 metros de altura.",
+     "accept": [
+      "1.150 metros",
+      "1150 metros",
+      "mil ciento cincuenta"
+     ],
+     "bad": [
+      "2.150 metros",
+      "2150 metros",
+      "dos mil ciento cincuenta"
+     ],
+     "why": "The article says the Fort des Rousses is at 1,150 metres of altitude.",
+     "p": false
+    },
+    {
+     "t": "Tiene un sabor a frutos secos y a mantequilla.",
+     "p": false
+    },
+    {
+     "t": "En España, una cuña de 250 gramos cuesta 11,90 euros.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Los World Cheese Awards de 2026 se celebraron en Córdoba el pasado 12 de noviembre.",
+     "p": false
+    },
+    {
+     "t": "Ese día, los jueces cataron 5.330 quesos de 45 países diferentes.",
+     "err": "Ese día, los jueces cataron 3.330 quesos de 45 países diferentes.",
+     "accept": [
+      "5.330",
+      "5330",
+      "cinco mil trescientos treinta"
+     ],
+     "bad": [
+      "3.330",
+      "3330",
+      "tres mil trescientos treinta"
+     ],
+     "why": "The article says 5,330 cheeses were tasted at the 2026 World Cheese Awards.",
+     "p": false
+    },
+    {
+     "t": "Solo 14 llegaron a la final, y tres de ellos terminaron empatados con 81 puntos.",
+     "err": "Solo 30 llegaron a la final, y tres de ellos terminaron empatados con 81 puntos.",
+     "accept": [
+      "14",
+      "catorce"
+     ],
+     "bad": [
+      "30",
+      "treinta"
+     ],
+     "why": "The article says only 14 cheeses reached the final.",
+     "p": true
+    },
+    {
+     "t": "Tras aplicar una regla de desempate poco habitual, ganó un Comté francés madurado durante 24 meses.",
+     "p": false
+    },
+    {
+     "t": "El Comté se elabora en el macizo del Jura con leche cruda de vaca.",
+     "p": true
+    },
+    {
+     "t": "Aunque la ley exige solo cuatro meses de maduración, este queso pasa dos años en las cuevas del Fort des Rousses.",
+     "p": false
+    },
+    {
+     "t": "Este fuerte militar del siglo XIX se encuentra a 1.150 metros de altitud.",
+     "err": "Este fuerte militar del siglo XIX se encuentra a 2.150 metros de altitud.",
+     "accept": [
+      "1.150 metros",
+      "1150 metros",
+      "mil ciento cincuenta"
+     ],
+     "bad": [
+      "2.150 metros",
+      "2150 metros",
+      "dos mil ciento cincuenta"
+     ],
+     "why": "The article says the Fort des Rousses is at 1,150 metres of altitude.",
+     "p": false
+    },
+    {
+     "t": "Sus bóvedas de piedra renuevan el aire de forma natural, sin ventiladores.",
+     "p": true
+    },
+    {
+     "t": "Al probarlo, aparecen notas de frutos secos y mantequilla, y un final ligeramente dulce.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "El queso que se llevó el título mundial en los World Cheese Awards de 2026, celebrados en Córdoba, es un Comté francés madurado durante 24 meses.",
+     "p": false
+    },
+    {
+     "t": "El 12 de noviembre, los jueces cataron 5.330 quesos procedentes de 45 países en una jornada intensa.",
+     "err": "El 12 de noviembre, los jueces cataron 3.330 quesos procedentes de 45 países en una jornada intensa.",
+     "accept": [
+      "5.330",
+      "5330",
+      "cinco mil trescientos treinta"
+     ],
+     "bad": [
+      "3.330",
+      "3330",
+      "tres mil trescientos treinta"
+     ],
+     "why": "The article says 5,330 cheeses were tasted at the 2026 World Cheese Awards.",
+     "p": false
+    },
+    {
+     "t": "Solo 14 alcanzaron la final y, como tres empataron a 81 puntos, hubo que descartar la nota más alta y la más baja de cada uno para decidir el ganador.",
+     "err": "Solo 30 alcanzaron la final y, como tres empataron a 81 puntos, hubo que descartar la nota más alta y la más baja de cada uno para decidir el ganador.",
+     "accept": [
+      "14",
+      "catorce"
+     ],
+     "bad": [
+      "30",
+      "treinta"
+     ],
+     "why": "The article says only 14 cheeses reached the final.",
+     "p": true
+    },
+    {
+     "t": "El Comté es un queso de pasta prensada cocida que se elabora con leche cruda de vaca en el macizo del Jura, donde pequeñas queserías cooperativas recogen la leche cada día.",
+     "p": false
+    },
+    {
+     "t": "Aunque la denominación de origen exige un mínimo de cuatro meses de maduración, este queso permanece dos años en las cavas del Fort des Rousses.",
+     "p": true
+    },
+    {
+     "t": "Construido en el siglo XIX con fines militares, este fuerte situado a 1.150 metros de altitud conserva bóvedas de piedra que renuevan el aire de forma natural.",
+     "err": "Construido en el siglo XIX con fines militares, este fuerte situado a 2.150 metros de altitud conserva bóvedas de piedra que renuevan el aire de forma natural.",
+     "accept": [
+      "1.150 metros",
+      "1150 metros",
+      "mil ciento cincuenta"
+     ],
+     "bad": [
+      "2.150 metros",
+      "2150 metros",
+      "dos mil ciento cincuenta"
+     ],
+     "why": "The article says the Fort des Rousses is at 1,150 metres of altitude.",
+     "p": false
+    },
+    {
+     "t": "En boca ofrece notas de frutos secos y mantequilla, seguidas de un punto dulce que permanece largo rato.",
+     "p": false
+    },
+    {
+     "t": "Según los periodistas que lo probaron, su verdadera diferencia frente a un Comté más joven está en la riqueza de matices que deja una maduración tan larga.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

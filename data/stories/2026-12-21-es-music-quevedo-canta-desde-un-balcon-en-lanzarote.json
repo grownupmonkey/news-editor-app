@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-21-es-music-quevedo-canta-desde-un-balcon-en-lanzarote",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "music",
+ "url": "https://www.20minutos.es/musica/quevedo-ofrece-otro-concierto-sorpresa-canarias-subido-balcon-una-casa-frente-2-000-personas_7072985_0.html",
+ "source": "20minutos Música",
+ "published": "2026-12-14",
+ "title": "Quevedo canta desde un balcón en Lanzarote",
+ "kicker": "Música",
+ "blurb": "El cantante canario sorprendió a sus fans con un concierto gratis antes de su gran gira.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Quevedo es un cantante español de las islas Canarias.",
+     "p": false
+    },
+    {
+     "t": "Este domingo, dio un concierto sorpresa en Lanzarote.",
+     "p": false
+    },
+    {
+     "t": "Unas 2.000 personas fueron a verlo.",
+     "err": "Unas 5.000 personas fueron a verlo.",
+     "accept": [
+      "2.000",
+      "2000",
+      "dos mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says about 2,000 people came to the surprise concert.",
+     "p": false
+    },
+    {
+     "t": "El cantante llamó a sus fans por las redes sociales.",
+     "p": true
+    },
+    {
+     "t": "Cantó desde el balcón de una casa muy famosa.",
+     "p": false
+    },
+    {
+     "t": "La casa se llama Casa Carmelina y tiene muchos cactus.",
+     "p": false
+    },
+    {
+     "t": "Quevedo cantó durante 40 minutos.",
+     "err": "Quevedo cantó durante dos horas.",
+     "accept": [
+      "40 minutos",
+      "cuarenta minutos"
+     ],
+     "bad": [
+      "dos horas",
+      "2 horas"
+     ],
+     "why": "The article says Quevedo sang the main songs of El Baifo for 40 minutes.",
+     "p": true
+    },
+    {
+     "t": "Cantó las canciones de su nuevo disco, El Baifo.",
+     "p": false
+    },
+    {
+     "t": "En 2027, va a visitar quince ciudades de América.",
+     "err": "En 2027, va a visitar treinta ciudades de América.",
+     "accept": [
+      "quince",
+      "15"
+     ],
+     "bad": [
+      "treinta",
+      "30"
+     ],
+     "why": "The article says the tour will visit fifteen cities in the Americas.",
+     "p": false
+    },
+    {
+     "t": "También va a dar ocho conciertos en Madrid.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "El cantante canario Quevedo ofreció este domingo otro concierto sorpresa en su tierra antes de empezar su gira oficial.",
+     "p": false
+    },
+    {
+     "t": "Esta vez lo vieron unas 2.000 personas, que se enteraron del plan a última hora por las redes sociales.",
+     "err": "Esta vez lo vieron unas 5.000 personas, que se enteraron del plan a última hora por las redes sociales.",
+     "accept": [
+      "2.000",
+      "2000",
+      "dos mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says about 2,000 people came to the surprise concert.",
+     "p": false
+    },
+    {
+     "t": "El concierto fue en Punta Mujeres, un pueblo del norte de Lanzarote.",
+     "p": true
+    },
+    {
+     "t": "Como escenario, Quevedo eligió el balcón de la Casa Carmelina, una vivienda famosa por las plantas de su fachada.",
+     "p": false
+    },
+    {
+     "t": "Su concierto sorpresa anterior había sido el 2 de diciembre en Agüimes, en Gran Canaria.",
+     "p": false
+    },
+    {
+     "t": "Durante 40 minutos, cantó las canciones principales de su disco El Baifo ante adultos, familias y muchos jóvenes.",
+     "err": "Durante dos horas, cantó las canciones principales de su disco El Baifo ante adultos, familias y muchos jóvenes.",
+     "accept": [
+      "40 minutos",
+      "cuarenta minutos"
+     ],
+     "bad": [
+      "dos horas",
+      "2 horas"
+     ],
+     "why": "The article says Quevedo sang the main songs of El Baifo for 40 minutes.",
+     "p": true
+    },
+    {
+     "t": "Entre abril y diciembre de 2027, el artista recorrerá quince ciudades de América.",
+     "err": "Entre abril y diciembre de 2027, el artista recorrerá treinta ciudades de América.",
+     "accept": [
+      "quince",
+      "15"
+     ],
+     "bad": [
+      "treinta",
+      "30"
+     ],
+     "why": "The article says the tour will visit fifteen cities in the Americas.",
+     "p": false
+    },
+    {
+     "t": "Además, dará ocho conciertos en Madrid y otros ocho en Barcelona.",
+     "p": false
+    },
+    {
+     "t": "Por eso, según dijo, quería pasar primero un rato con su público.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Antes de embarcarse en la gira oficial de su disco El Baifo, Quevedo ha vuelto a sorprender a sus paisanos con un concierto improvisado en Canarias.",
+     "p": false
+    },
+    {
+     "t": "En esta ocasión, cerca de 2.000 personas, convocadas sobre la marcha a través de las redes sociales, se reunieron en Punta Mujeres, en el norte de Lanzarote.",
+     "err": "En esta ocasión, cerca de 5.000 personas, convocadas sobre la marcha a través de las redes sociales, se reunieron en Punta Mujeres, en el norte de Lanzarote.",
+     "accept": [
+      "2.000",
+      "2000",
+      "dos mil"
+     ],
+     "bad": [
+      "5.000",
+      "5000",
+      "cinco mil"
+     ],
+     "why": "The article says about 2,000 people came to the surprise concert.",
+     "p": false
+    },
+    {
+     "t": "El escenario elegido fue el balcón de la Casa Carmelina, una de las viviendas más fotografiadas de la isla gracias a los cactus que adornan su fachada.",
+     "p": true
+    },
+    {
+     "t": "Su encuentro anterior con el público canario había tenido lugar el 2 de diciembre en un terrero de lucha canaria de Agüimes, en Gran Canaria.",
+     "p": false
+    },
+    {
+     "t": "Durante 40 minutos, el cantante interpretó los temas principales de El Baifo ante un público muy variado, en el que abundaban los jóvenes.",
+     "err": "Durante dos horas, el cantante interpretó los temas principales de El Baifo ante un público muy variado, en el que abundaban los jóvenes.",
+     "accept": [
+      "40 minutos",
+      "cuarenta minutos"
+     ],
+     "bad": [
+      "dos horas",
+      "2 horas"
+     ],
+     "why": "The article says Quevedo sang the main songs of El Baifo for 40 minutes.",
+     "p": true
+    },
+    {
+     "t": "Entre abril y diciembre de 2027, el artista, que ha sido el cantante español más escuchado en las plataformas en los dos últimos años, visitará quince ciudades de América.",
+     "err": "Entre abril y diciembre de 2027, el artista, que ha sido el cantante español más escuchado en las plataformas en los dos últimos años, visitará treinta ciudades de América.",
+     "accept": [
+      "quince",
+      "15"
+     ],
+     "bad": [
+      "treinta",
+      "30"
+     ],
+     "why": "The article says the tour will visit fifteen cities in the Americas.",
+     "p": false
+    },
+    {
+     "t": "A esas fechas se suman ocho conciertos en Madrid y otros ocho en Barcelona.",
+     "p": false
+    },
+    {
+     "t": "Quizá por eso, como él mismo explicó, quería estar primero con su gente, sabiendo que pasará bastante tiempo lejos de casa.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

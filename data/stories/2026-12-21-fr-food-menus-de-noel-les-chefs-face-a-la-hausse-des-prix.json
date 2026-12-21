@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-21-fr-food-menus-de-noel-les-chefs-face-a-la-hausse-des-prix",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "food",
+ "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html",
+ "source": "franceinfo Culture",
+ "published": "2026-12-20",
+ "title": "Menus de Noël : les chefs face à la hausse des prix",
+ "kicker": "Cuisine",
+ "blurb": "Les restaurateurs parisiens cherchent des astuces pour proposer des repas de fête à prix correct.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "À Noël, les restaurants préparent des menus de fête.",
+     "p": false
+    },
+    {
+     "t": "Mais cette année, les produits frais coûtent plus cher.",
+     "p": false
+    },
+    {
+     "t": "Beaucoup de chefs font leurs courses chez Metro, un grand magasin pour les professionnels.",
+     "p": true
+    },
+    {
+     "t": "Là-bas, on vend le saumon par lots de dix kilos.",
+     "err": "Là-bas, on vend le saumon par lots de cinq kilos.",
+     "accept": [
+      "dix kilos",
+      "10 kilos",
+      "dix kg",
+      "10 kg"
+     ],
+     "bad": [
+      "cinq kilos",
+      "5 kilos",
+      "cinq kg",
+      "5 kg"
+     ],
+     "why": "The article says salmon is sold at Metro in lots of ten kilos.",
+     "p": false
+    },
+    {
+     "t": "En moyenne, un client dépense environ 400 euros.",
+     "err": "En moyenne, un client dépense environ 200 euros.",
+     "accept": [
+      "400 euros",
+      "quatre cents euros",
+      "400"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the average shopping basket at Metro is around 400 euros.",
+     "p": false
+    },
+    {
+     "t": "Cédric, un restaurateur, achète ses produits à la dernière minute.",
+     "p": true
+    },
+    {
+     "t": "Comme ça, il paie moins cher et ses clients sont contents.",
+     "p": false
+    },
+    {
+     "t": "Le chef Guillaume Goupil change de poisson selon les prix.",
+     "p": false
+    },
+    {
+     "t": "Le prix de la lotte peut passer de 35 à 25 euros le kilo en un jour.",
+     "err": "Le prix de la lotte peut passer de 55 à 25 euros le kilo en un jour.",
+     "accept": [
+      "35 euros",
+      "trente-cinq euros",
+      "35"
+     ],
+     "bad": [
+      "55 euros",
+      "cinquante-cinq euros",
+      "55"
+     ],
+     "why": "The article says monkfish can drop from 35 euros a kilo to 25 euros from one day to the next.",
+     "p": false
+    },
+    {
+     "t": "La sécheresse de l'été explique aussi la hausse des prix.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "À quelques jours de Noël, les restaurateurs préparent leurs menus de fête, mais ils doivent faire face à des prix en hausse.",
+     "p": false
+    },
+    {
+     "t": "Selon l'Insee, les produits frais ont augmenté de 10 % en un an.",
+     "p": false
+    },
+    {
+     "t": "Chez Metro, le premier grossiste pour les restaurants, tout se vend en grande quantité.",
+     "p": true
+    },
+    {
+     "t": "Le saumon, par exemple, est vendu par lots de dix kilos.",
+     "err": "Le saumon, par exemple, est vendu par lots de cinq kilos.",
+     "accept": [
+      "dix kilos",
+      "10 kilos",
+      "dix kg",
+      "10 kg"
+     ],
+     "bad": [
+      "cinq kilos",
+      "5 kilos",
+      "cinq kg",
+      "5 kg"
+     ],
+     "why": "The article says salmon is sold at Metro in lots of ten kilos.",
+     "p": false
+    },
+    {
+     "t": "Le panier moyen tourne autour de 400 euros, donc il faut bien réfléchir à son menu.",
+     "err": "Le panier moyen tourne autour de 200 euros, donc il faut bien réfléchir à son menu.",
+     "accept": [
+      "400 euros",
+      "quatre cents euros",
+      "400"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the average shopping basket at Metro is around 400 euros.",
+     "p": false
+    },
+    {
+     "t": "Cédric, qui tient un restaurant à Paris, achète des produits de qualité à la dernière minute pour payer moins cher.",
+     "p": true
+    },
+    {
+     "t": "Le chef Guillaume Goupil, lui, s'adapte aux arrivages : la lotte peut passer de 35 à 25 euros le kilo d'un jour à l'autre.",
+     "err": "Le chef Guillaume Goupil, lui, s'adapte aux arrivages : la lotte peut passer de 55 à 25 euros le kilo d'un jour à l'autre.",
+     "accept": [
+      "35 euros",
+      "trente-cinq euros",
+      "35"
+     ],
+     "bad": [
+      "55 euros",
+      "cinquante-cinq euros",
+      "55"
+     ],
+     "why": "The article says monkfish can drop from 35 euros a kilo to 25 euros from one day to the next.",
+     "p": false
+    },
+    {
+     "t": "Quand un poisson est trop cher, il en choisit un autre plus abordable.",
+     "p": false
+    },
+    {
+     "t": "La hausse s'explique aussi par la sécheresse et la canicule de l'été, qui ont touché les fruits, les légumes et la volaille.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "En ce début de vacances de Noël, les restaurateurs élaborent déjà leurs menus de fête, tout en essayant de ne pas faire exploser les prix.",
+     "p": false
+    },
+    {
+     "t": "La tâche n'est pas simple, puisque les produits frais ont augmenté de 10 % en un an, d'après l'Insee.",
+     "p": true
+    },
+    {
+     "t": "Dans une halle Metro à Paris, le principal grossiste des restaurants, tout est prévu pour les gros volumes : le saumon, par exemple, se vend par lots de dix kilos.",
+     "err": "Dans une halle Metro à Paris, le principal grossiste des restaurants, tout est prévu pour les gros volumes : le saumon, par exemple, se vend par lots de cinq kilos.",
+     "accept": [
+      "dix kilos",
+      "10 kilos",
+      "dix kg",
+      "10 kg"
+     ],
+     "bad": [
+      "cinq kilos",
+      "5 kilos",
+      "cinq kg",
+      "5 kg"
+     ],
+     "why": "The article says salmon is sold at Metro in lots of ten kilos.",
+     "p": false
+    },
+    {
+     "t": "Comme le panier moyen y atteint environ 400 euros, chaque chef doit composer son menu avec soin.",
+     "err": "Comme le panier moyen y atteint environ 200 euros, chaque chef doit composer son menu avec soin.",
+     "accept": [
+      "400 euros",
+      "quatre cents euros",
+      "400"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the average shopping basket at Metro is around 400 euros.",
+     "p": false
+    },
+    {
+     "t": "Cédric, qui tient un restaurant dans le centre de Paris, préfère acheter au dernier moment des produits de déstockage, que les fournisseurs vendent moins cher pour récupérer leur argent.",
+     "p": true
+    },
+    {
+     "t": "Dans un restaurant étoilé du 17e arrondissement, le chef Guillaume Goupil observe que la lotte peut passer en décembre de 35 à 25 euros le kilo d'un jour à l'autre.",
+     "err": "Dans un restaurant étoilé du 17e arrondissement, le chef Guillaume Goupil observe que la lotte peut passer en décembre de 55 à 25 euros le kilo d'un jour à l'autre.",
+     "accept": [
+      "35 euros",
+      "trente-cinq euros",
+      "35"
+     ],
+     "bad": [
+      "55 euros",
+      "cinquante-cinq euros",
+      "55"
+     ],
+     "why": "The article says monkfish can drop from 35 euros a kilo to 25 euros from one day to the next.",
+     "p": false
+    },
+    {
+     "t": "Lorsqu'un poisson devient trop cher, il se tourne vers une espèce plus abordable, comme le lieu jaune.",
+     "p": false
+    },
+    {
+     "t": "Plus largement, cette hausse s'explique par la sécheresse et par la canicule de l'été, qui ont fait grimper le prix des fruits, des légumes et de la volaille.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

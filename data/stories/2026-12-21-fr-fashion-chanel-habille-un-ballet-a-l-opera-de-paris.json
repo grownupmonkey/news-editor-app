@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-21-fr-fashion-chanel-habille-un-ballet-a-l-opera-de-paris",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "fashion",
+ "url": "https://www.vogue.fr/article/opera-de-paris-chanel-costumes-ballet-path19-lucinda-childs-pulsations",
+ "source": "Vogue France",
+ "published": "2026-12-18",
+ "title": "Chanel habille un ballet à l'Opéra de Paris",
+ "kicker": "Mode",
+ "blurb": "La maison de couture a créé les costumes de Path19, le nouveau ballet de Lucinda Childs.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Lucinda Childs est une chorégraphe américaine.",
+     "p": false
+    },
+    {
+     "t": "Elle a 86 ans et elle crée encore des ballets.",
+     "p": false
+    },
+    {
+     "t": "Cet hiver, elle présente un nouveau ballet à l'Opéra de Paris : « Path19 ».",
+     "p": true
+    },
+    {
+     "t": "Elle revient dans cet opéra 42 ans après ses débuts.",
+     "err": "Elle revient dans cet opéra 22 ans après ses débuts.",
+     "accept": [
+      "42 ans",
+      "quarante-deux ans",
+      "quarante deux ans",
+      "42"
+     ],
+     "bad": [
+      "22 ans",
+      "vingt-deux ans",
+      "vingt deux ans",
+      "22"
+     ],
+     "why": "The article says Lucinda Childs returns to the Paris Opera 42 years after her debut there.",
+     "p": false
+    },
+    {
+     "t": "La musique du ballet est de Max Richter.",
+     "p": false
+    },
+    {
+     "t": "Les costumes sont signés par la maison Chanel.",
+     "p": true
+    },
+    {
+     "t": "Chanel a habillé les cinq couples de danseurs.",
+     "err": "Chanel a habillé les huit couples de danseurs.",
+     "accept": [
+      "cinq couples",
+      "5 couples"
+     ],
+     "bad": [
+      "huit couples",
+      "8 couples"
+     ],
+     "why": "The article says Chanel designed costumes for the ballet's five couples of dancers.",
+     "p": false
+    },
+    {
+     "t": "Les tissus sont souples et transparents, du beige au gris.",
+     "p": false
+    },
+    {
+     "t": "Le style du ballet est simple et minimaliste.",
+     "p": false
+    },
+    {
+     "t": "Le spectacle est à l'affiche jusqu'au 2 janvier.",
+     "err": "Le spectacle est à l'affiche jusqu'au 15 janvier.",
+     "accept": [
+      "2 janvier",
+      "deux janvier"
+     ],
+     "bad": [
+      "15 janvier",
+      "quinze janvier"
+     ],
+     "why": "The article says the Pulsations evening runs until 2 January 2027.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Cet hiver, la chorégraphe américaine Lucinda Childs présente un ballet inédit, « Path19 », à l'Opéra de Paris.",
+     "p": false
+    },
+    {
+     "t": "Le ballet s'inspire d'un morceau de Max Richter, un musicien qui a composé un album pour accompagner une nuit de sommeil.",
+     "p": false
+    },
+    {
+     "t": "Pour Lucinda Childs, c'est un retour sur cette scène 42 ans après ses débuts.",
+     "err": "Pour Lucinda Childs, c'est un retour sur cette scène 22 ans après ses débuts.",
+     "accept": [
+      "42 ans",
+      "quarante-deux ans",
+      "quarante deux ans",
+      "42"
+     ],
+     "bad": [
+      "22 ans",
+      "vingt-deux ans",
+      "vingt deux ans",
+      "22"
+     ],
+     "why": "The article says Lucinda Childs returns to the Paris Opera 42 years after her debut there.",
+     "p": true
+    },
+    {
+     "t": "Née à New York en 1940, elle danse encore parfois devant son public.",
+     "p": false
+    },
+    {
+     "t": "Sa danse est minimaliste et abstraite, inspirée par l'univers des rêves.",
+     "p": true
+    },
+    {
+     "t": "La maison Chanel a créé les costumes des cinq couples de danseurs du ballet.",
+     "err": "La maison Chanel a créé les costumes des huit couples de danseurs du ballet.",
+     "accept": [
+      "cinq couples",
+      "5 couples"
+     ],
+     "bad": [
+      "huit couples",
+      "8 couples"
+     ],
+     "why": "The article says Chanel designed costumes for the ballet's five couples of dancers.",
+     "p": false
+    },
+    {
+     "t": "Elle a choisi des matières souples et transparentes, dans des couleurs qui vont du beige au gris.",
+     "p": false
+    },
+    {
+     "t": "Le but est d'accompagner les gestes sans cacher le corps.",
+     "p": false
+    },
+    {
+     "t": "« Path19 » fait partie de la soirée « Pulsations », présentée jusqu'au 2 janvier.",
+     "err": "« Path19 » fait partie de la soirée « Pulsations », présentée jusqu'au 15 janvier.",
+     "accept": [
+      "2 janvier",
+      "deux janvier"
+     ],
+     "bad": [
+      "15 janvier",
+      "quinze janvier"
+     ],
+     "why": "The article says the Pulsations evening runs until 2 January 2027.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Figure majeure de la danse post-moderne, la chorégraphe américaine Lucinda Childs présente cet hiver à l'Opéra de Paris un ballet inédit, « Path19 », dont la musique est signée Max Richter.",
+     "p": false
+    },
+    {
+     "t": "Le compositeur avait imaginé ce morceau pour un album destiné à accompagner une nuit de sommeil complète, après des échanges avec un neuroscientifique.",
+     "p": false
+    },
+    {
+     "t": "Pour la chorégraphe, née à New York en 1940, ce ballet marque un retour sur la scène de l'Opéra 42 ans après ses débuts.",
+     "err": "Pour la chorégraphe, née à New York en 1940, ce ballet marque un retour sur la scène de l'Opéra 22 ans après ses débuts.",
+     "accept": [
+      "42 ans",
+      "quarante-deux ans",
+      "quarante deux ans",
+      "42"
+     ],
+     "bad": [
+      "22 ans",
+      "vingt-deux ans",
+      "vingt deux ans",
+      "22"
+     ],
+     "why": "The article says Lucinda Childs returns to the Paris Opera 42 years after her debut there.",
+     "p": true
+    },
+    {
+     "t": "À 86 ans, elle signe une pièce à son image, minimaliste et épurée, qui s'inspire de l'univers des rêves et demande aux danseurs une autre forme de virtuosité.",
+     "p": true
+    },
+    {
+     "t": "Pour mettre en valeur cette esthétique, Chanel a conçu les costumes des cinq couples de danseurs dans des matières souples et transparentes.",
+     "err": "Pour mettre en valeur cette esthétique, Chanel a conçu les costumes des huit couples de danseurs dans des matières souples et transparentes.",
+     "accept": [
+      "cinq couples",
+      "5 couples"
+     ],
+     "bad": [
+      "huit couples",
+      "8 couples"
+     ],
+     "why": "The article says Chanel designed costumes for the ballet's five couples of dancers.",
+     "p": false
+    },
+    {
+     "t": "Leurs couleurs, du beige au gris, doivent selon la maison accompagner le geste sans masquer le corps.",
+     "p": false
+    },
+    {
+     "t": "Les danseurs étoiles Roxane Stojanov et Marc Moreau mènent la pièce.",
+     "p": true
+    },
+    {
+     "t": "« Path19 » est au cœur de la soirée « Pulsations », qui réunit trois œuvres et se joue jusqu'au 2 janvier.",
+     "err": "« Path19 » est au cœur de la soirée « Pulsations », qui réunit trois œuvres et se joue jusqu'au 15 janvier.",
+     "accept": [
+      "2 janvier",
+      "deux janvier"
+     ],
+     "bad": [
+      "15 janvier",
+      "quinze janvier"
+     ],
+     "why": "The article says the Pulsations evening runs until 2 January 2027.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

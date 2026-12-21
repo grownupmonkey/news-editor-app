@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-21-fr-travel-aux-emirats-un-musee-rempli-de-voitures-uniques",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "travel",
+ "url": "https://information.tv5monde.com/international/aux-emirats-lextraordinaire-collection-dun-cheikh-passionne-de-voitures-2849777",
+ "source": "TV5MONDE",
+ "published": "2026-12-19",
+ "title": "Aux Émirats, un musée rempli de voitures uniques",
+ "kicker": "Voyage",
+ "blurb": "Un collectionneur émirati expose des centaines de véhicules rares et veut agrandir son musée.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Le cheikh Hamad ben Hamdan Al Nahyane adore les voitures.",
+     "p": false
+    },
+    {
+     "t": "Il a un musée privé à Sharjah, près de Dubaï, aux Émirats arabes unis.",
+     "p": false
+    },
+    {
+     "t": "Dans son musée, il n'y a jamais deux voitures pareilles.",
+     "p": true
+    },
+    {
+     "t": "La voiture la plus précieuse est une Ford T de 1914.",
+     "p": false
+    },
+    {
+     "t": "Depuis 2020, il a le record de la plus grande collection de 4x4 : 718 véhicules.",
+     "err": "Depuis 2020, il a le record de la plus grande collection de 4x4 : 518 véhicules.",
+     "accept": [
+      "718",
+      "sept cent dix-huit",
+      "sept cent dix huit"
+     ],
+     "bad": [
+      "518",
+      "cinq cent dix-huit",
+      "cinq cent dix huit"
+     ],
+     "why": "The article says he has held the world record for the largest 4x4 collection since 2020, with 718 vehicles.",
+     "p": false
+    },
+    {
+     "t": "Le billet d'entrée coûte 15 dollars.",
+     "err": "Le billet d'entrée coûte 50 dollars.",
+     "accept": [
+      "15 dollars",
+      "quinze dollars",
+      "15"
+     ],
+     "bad": [
+      "50 dollars",
+      "cinquante dollars",
+      "50"
+     ],
+     "why": "The article says a ticket to the museum costs 15 dollars.",
+     "p": true
+    },
+    {
+     "t": "À l'entrée, il y a un Hummer trois fois plus grand que le vrai.",
+     "p": false
+    },
+    {
+     "t": "Dedans, il y a une cuisine, une salle de bains et un salon.",
+     "p": false
+    },
+    {
+     "t": "Le cheikh a aussi ouvert deux musées au Maroc.",
+     "err": "Le cheikh a aussi ouvert deux musées en Égypte.",
+     "accept": [
+      "Maroc"
+     ],
+     "bad": [
+      "Égypte",
+      "Egypte"
+     ],
+     "why": "The article says he also opened two museums in Morocco, where he lives part of the year.",
+     "p": true
+    },
+    {
+     "t": "Il veut maintenant agrandir son musée de Sharjah.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Aux Émirats arabes unis, un collectionneur passionné a réuni des centaines de voitures dans son musée privé de Sharjah, au nord-est de Dubaï.",
+     "p": false
+    },
+    {
+     "t": "Le cheikh Hamad ben Hamdan Al Nahyane affirme qu'aucune voiture n'y est en double.",
+     "p": false
+    },
+    {
+     "t": "Les deux pièces les plus précieuses sont une Ford T de 1914 et une Dodge de 1934.",
+     "p": true
+    },
+    {
+     "t": "Il possède aussi un énorme véhicule amphibie utilisé par l'armée américaine pendant la guerre du Vietnam.",
+     "p": false
+    },
+    {
+     "t": "Depuis 2020, il détient le record mondial de la plus grande collection de 4x4, avec 718 véhicules.",
+     "err": "Depuis 2020, il détient le record mondial de la plus grande collection de 4x4, avec 518 véhicules.",
+     "accept": [
+      "718",
+      "sept cent dix-huit",
+      "sept cent dix huit"
+     ],
+     "bad": [
+      "518",
+      "cinq cent dix-huit",
+      "cinq cent dix huit"
+     ],
+     "why": "The article says he has held the world record for the largest 4x4 collection since 2020, with 718 vehicles.",
+     "p": true
+    },
+    {
+     "t": "À l'entrée du musée, où le billet coûte 15 dollars, un Hummer géant accueille les visiteurs.",
+     "err": "À l'entrée du musée, où le billet coûte 50 dollars, un Hummer géant accueille les visiteurs.",
+     "accept": [
+      "15 dollars",
+      "quinze dollars",
+      "15"
+     ],
+     "bad": [
+      "50 dollars",
+      "cinquante dollars",
+      "50"
+     ],
+     "why": "The article says a ticket to the museum costs 15 dollars.",
+     "p": false
+    },
+    {
+     "t": "Le cheikh a également ouvert deux musées au Maroc, où il vit une partie de l'année.",
+     "err": "Le cheikh a également ouvert deux musées en Égypte, où il vit une partie de l'année.",
+     "accept": [
+      "Maroc"
+     ],
+     "bad": [
+      "Égypte",
+      "Egypte"
+     ],
+     "why": "The article says he also opened two museums in Morocco, where he lives part of the year.",
+     "p": false
+    },
+    {
+     "t": "Au total, ses collections comptent environ 1 300 véhicules.",
+     "p": true
+    },
+    {
+     "t": "Il prévoit de tripler la surface du musée de Sharjah d'ici deux ans.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Une Ford T de 1914, un véhicule amphibie qui a servi au Vietnam, des tout-terrain hors norme : un collectionneur émirati a rassemblé des centaines d'automobiles dans son musée de Sharjah, au nord-est de Dubaï.",
+     "p": false
+    },
+    {
+     "t": "Le cheikh Hamad ben Hamdan Al Nahyane, habitué du livre Guinness des records, insiste sur le fait qu'aucune voiture n'y figure en double.",
+     "p": false
+    },
+    {
+     "t": "Né en 1958 à Abou Dhabi, cet ancien militaire a pu se consacrer à sa passion une fois à la retraite, avec l'aide d'un réseau international de contacts.",
+     "p": true
+    },
+    {
+     "t": "Depuis 2020, il détient le record mondial de la plus vaste collection de 4x4, qui compte 718 véhicules au total.",
+     "err": "Depuis 2020, il détient le record mondial de la plus vaste collection de 4x4, qui compte 518 véhicules au total.",
+     "accept": [
+      "718",
+      "sept cent dix-huit",
+      "sept cent dix huit"
+     ],
+     "bad": [
+      "518",
+      "cinq cent dix-huit",
+      "cinq cent dix huit"
+     ],
+     "why": "The article says he has held the world record for the largest 4x4 collection since 2020, with 718 vehicles.",
+     "p": false
+    },
+    {
+     "t": "À l'entrée du musée, dont le billet coûte 15 dollars, les visiteurs découvrent un Hummer trois fois plus grand que l'original, qui abrite une cuisine, une salle de bains et un salon.",
+     "err": "À l'entrée du musée, dont le billet coûte 50 dollars, les visiteurs découvrent un Hummer trois fois plus grand que l'original, qui abrite une cuisine, une salle de bains et un salon.",
+     "accept": [
+      "15 dollars",
+      "quinze dollars",
+      "15"
+     ],
+     "bad": [
+      "50 dollars",
+      "cinquante dollars",
+      "50"
+     ],
+     "why": "The article says a ticket to the museum costs 15 dollars.",
+     "p": true
+    },
+    {
+     "t": "Pour lui, l'important n'est pas le prix d'un véhicule mais sa valeur sentimentale.",
+     "p": false
+    },
+    {
+     "t": "Ses collections, qui comprennent aussi deux musées ouverts au Maroc, où il vit une partie de l'année, avoisinent les 1 300 véhicules.",
+     "err": "Ses collections, qui comprennent aussi deux musées ouverts en Égypte, où il vit une partie de l'année, avoisinent les 1 300 véhicules.",
+     "accept": [
+      "Maroc"
+     ],
+     "bad": [
+      "Égypte",
+      "Egypte"
+     ],
+     "why": "The article says he also opened two museums in Morocco, where he lives part of the year.",
+     "p": false
+    },
+    {
+     "t": "Comme le musée de Sharjah est désormais à l'étroit, un projet doit tripler sa surface d'ici deux ans, et le cheikh rêve d'en faire un musée national.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

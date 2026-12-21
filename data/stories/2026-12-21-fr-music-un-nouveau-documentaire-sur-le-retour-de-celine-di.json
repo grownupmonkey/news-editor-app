@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-21-fr-music-un-nouveau-documentaire-sur-le-retour-de-celine-di",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "music",
+ "url": "https://www.franceinfo.fr/culture/musique/celine-dion-i-will-go-on-un-nouveau-documentaire-sur-les-coulisses-du-retour-de-la-diva-bientot-disponible_8332272.html",
+ "source": "franceinfo Musique",
+ "published": "2026-12-16",
+ "title": "Un nouveau documentaire sur le retour de Céline Dion",
+ "kicker": "Musique",
+ "blurb": "Prime Video va montrer les coulisses des concerts parisiens de la chanteuse québécoise.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Céline Dion est une grande chanteuse du Québec.",
+     "p": false
+    },
+    {
+     "t": "Prime Video prépare un nouveau film documentaire sur elle.",
+     "p": false
+    },
+    {
+     "t": "Le film s'appelle « Céline Dion: I Will Go On ».",
+     "p": true
+    },
+    {
+     "t": "Il montre les coulisses de cinq semaines de concerts à Paris.",
+     "err": "Il montre les coulisses de trois semaines de concerts à Paris.",
+     "accept": [
+      "cinq semaines",
+      "5 semaines"
+     ],
+     "bad": [
+      "trois semaines",
+      "3 semaines"
+     ],
+     "why": "The article says the documentary covers five weeks of concerts at the Paris La Défense Arena (Plenitude Arena).",
+     "p": false
+    },
+    {
+     "t": "Les concerts ont eu lieu dans la plus grande salle d'Europe.",
+     "p": false
+    },
+    {
+     "t": "La chanteuse est malade, mais elle a dit au public : « Je vais bien ».",
+     "p": true
+    },
+    {
+     "t": "Elle est revenue sur scène après six ans d'absence.",
+     "err": "Elle est revenue sur scène après deux ans d'absence.",
+     "accept": [
+      "six ans",
+      "6 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says Céline Dion came back to the stage after six years away.",
+     "p": false
+    },
+    {
+     "t": "Ses fans l'ont beaucoup soutenue.",
+     "p": false
+    },
+    {
+     "t": "En mai 2027, elle va donner dix concerts de plus à Paris.",
+     "err": "En mai 2027, elle va donner vingt concerts de plus à Paris.",
+     "accept": [
+      "dix concerts",
+      "10 concerts",
+      "dix",
+      "10"
+     ],
+     "bad": [
+      "vingt concerts",
+      "20 concerts",
+      "vingt",
+      "20"
+     ],
+     "why": "The article says she has planned ten more concerts in Paris in May 2027.",
+     "p": false
+    },
+    {
+     "t": "Elle va aussi chanter à Londres en juillet.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "La plateforme Prime Video a annoncé un nouveau documentaire consacré au retour sur scène de Céline Dion à Paris.",
+     "p": false
+    },
+    {
+     "t": "Intitulé « Céline Dion: I Will Go On », il dévoile les coulisses de cinq semaines de concerts dans la plus grande salle d'Europe.",
+     "err": "Intitulé « Céline Dion: I Will Go On », il dévoile les coulisses de trois semaines de concerts dans la plus grande salle d'Europe.",
+     "accept": [
+      "cinq semaines",
+      "5 semaines"
+     ],
+     "bad": [
+      "trois semaines",
+      "3 semaines"
+     ],
+     "why": "The article says the documentary covers five weeks of concerts at the Paris La Défense Arena (Plenitude Arena).",
+     "p": false
+    },
+    {
+     "t": "La date de sortie n'est pas encore connue.",
+     "p": true
+    },
+    {
+     "t": "Le film est réalisé par l'Américaine Irene Taylor, qui avait déjà filmé la star dans un documentaire sorti en 2024.",
+     "p": false
+    },
+    {
+     "t": "Dans ce premier film, la chanteuse parlait de sa maladie neurologique rare, qui provoque des douleurs et des spasmes.",
+     "p": false
+    },
+    {
+     "t": "En septembre, après six ans d'absence, elle a retrouvé son public en lui disant qu'elle allait bien.",
+     "err": "En septembre, après deux ans d'absence, elle a retrouvé son public en lui disant qu'elle allait bien.",
+     "accept": [
+      "six ans",
+      "6 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says Céline Dion came back to the stage after six years away.",
+     "p": true
+    },
+    {
+     "t": "Céline Dion a prévu dix concerts supplémentaires à Paris en mai 2027.",
+     "err": "Céline Dion a prévu vingt concerts supplémentaires à Paris en mai 2027.",
+     "accept": [
+      "dix concerts",
+      "10 concerts",
+      "dix",
+      "10"
+     ],
+     "bad": [
+      "vingt concerts",
+      "20 concerts",
+      "vingt",
+      "20"
+     ],
+     "why": "The article says she has planned ten more concerts in Paris in May 2027.",
+     "p": false
+    },
+    {
+     "t": "Ensuite, elle chantera deux fois à Hyde Park, à Londres, en juillet.",
+     "p": false
+    },
+    {
+     "t": "Un nouvel album est aussi attendu au printemps.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Prime Video a annoncé mercredi la sortie prochaine d'un documentaire, « Céline Dion: I Will Go On », consacré au retour triomphal de la diva québécoise sur les scènes parisiennes.",
+     "p": false
+    },
+    {
+     "t": "Le film, dont la date de diffusion reste inconnue, permettra de découvrir les coulisses de cinq semaines de concerts donnés dans la plus grande salle d'Europe, à Nanterre.",
+     "err": "Le film, dont la date de diffusion reste inconnue, permettra de découvrir les coulisses de trois semaines de concerts donnés dans la plus grande salle d'Europe, à Nanterre.",
+     "accept": [
+      "cinq semaines",
+      "5 semaines"
+     ],
+     "bad": [
+      "trois semaines",
+      "3 semaines"
+     ],
+     "why": "The article says the documentary covers five weeks of concerts at the Paris La Défense Arena (Plenitude Arena).",
+     "p": false
+    },
+    {
+     "t": "Il est signé par la réalisatrice américaine Irene Taylor, qui avait déjà recueilli les confidences de la chanteuse dans un précédent documentaire sorti en 2024.",
+     "p": true
+    },
+    {
+     "t": "Celle-ci y évoquait sans détour son combat contre une maladie neurologique rare qui provoque des douleurs et des spasmes musculaires, ce qui avait bouleversé ses fans.",
+     "p": false
+    },
+    {
+     "t": "Lorsqu'elle a retrouvé le public en septembre, après six ans d'absence, elle a résumé sa situation en trois mots : « je vais bien ».",
+     "err": "Lorsqu'elle a retrouvé le public en septembre, après deux ans d'absence, elle a résumé sa situation en trois mots : « je vais bien ».",
+     "accept": [
+      "six ans",
+      "6 ans"
+     ],
+     "bad": [
+      "deux ans",
+      "2 ans"
+     ],
+     "why": "The article says Céline Dion came back to the stage after six years away.",
+     "p": true
+    },
+    {
+     "t": "Ces concerts ont symbolisé sa renaissance et montré que ses admirateurs la soutenaient toujours sans condition.",
+     "p": false
+    },
+    {
+     "t": "La star a d'ailleurs programmé dix concerts supplémentaires à Paris en mai 2027, avant deux spectacles à Hyde Park, à Londres, en juillet.",
+     "err": "La star a d'ailleurs programmé vingt concerts supplémentaires à Paris en mai 2027, avant deux spectacles à Hyde Park, à Londres, en juillet.",
+     "accept": [
+      "dix concerts",
+      "10 concerts",
+      "dix",
+      "10"
+     ],
+     "bad": [
+      "vingt concerts",
+      "20 concerts",
+      "vingt",
+      "20"
+     ],
+     "why": "The article says she has planned ten more concerts in Paris in May 2027.",
+     "p": false
+    },
+    {
+     "t": "Un nouvel album studio est également attendu au printemps.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

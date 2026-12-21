@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-21-es-animals-el-meloncillo-se-extiende-por-castilla-la-mancha",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "animals",
+ "url": "https://efeverde.com/meloncillo-presencia-en-castilla-la-mancha/",
+ "source": "EFEverde",
+ "published": "2026-12-19",
+ "title": "El meloncillo se extiende por Castilla-La Mancha",
+ "kicker": "Animales",
+ "blurb": "Un estudio muestra que este pequeño carnívoro vive hoy en muchos más pueblos que a comienzos de siglo.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "El meloncillo es un pequeño animal carnívoro.",
+     "p": false
+    },
+    {
+     "t": "En Europa vive sobre todo en el suroeste de la península ibérica.",
+     "p": false
+    },
+    {
+     "t": "Un estudio dice que ahora vive en muchos más pueblos de Castilla-La Mancha.",
+     "p": true
+    },
+    {
+     "t": "A comienzos de siglo, estaba en el 6,8 % de los municipios.",
+     "p": false
+    },
+    {
+     "t": "Entre 2016 y 2018, ya estaba en el 24,6 %.",
+     "err": "Entre 2016 y 2018, ya estaba en el 44,6 %.",
+     "accept": [
+      "24,6",
+      "24.6",
+      "veinticuatro"
+     ],
+     "bad": [
+      "44,6",
+      "44.6",
+      "cuarenta y cuatro"
+     ],
+     "why": "The article says the mongoose went from 6.8% to 24.6% of the region's municipalities.",
+     "p": false
+    },
+    {
+     "t": "Vive sobre todo en Ciudad Real y Toledo.",
+     "p": true
+    },
+    {
+     "t": "Para el estudio, 308 agentes medioambientales contaron dónde vieron al animal.",
+     "err": "Para el estudio, 108 agentes medioambientales contaron dónde vieron al animal.",
+     "accept": [
+      "308",
+      "trescientos ocho"
+     ],
+     "bad": [
+      "108",
+      "ciento ocho"
+     ],
+     "why": "The article says 308 environmental agents took part in the study.",
+     "p": false
+    },
+    {
+     "t": "Al meloncillo le gustan los lugares cálidos con mucho matorral.",
+     "p": false
+    },
+    {
+     "t": "Este animal llegó del norte de África hace muchísimo tiempo.",
+     "err": "Este animal llegó de Asia hace muchísimo tiempo.",
+     "accept": [
+      "norte de África",
+      "África"
+     ],
+     "bad": [
+      "Asia",
+      "Oriente Próximo"
+     ],
+     "why": "The article says genetic studies show it arrived from North Africa during the Pleistocene.",
+     "p": true
+    },
+    {
+     "t": "Por eso es una especie nativa, no introducida.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "El meloncillo es un carnívoro que, en Europa, vive sobre todo en el suroeste de la península ibérica.",
+     "p": false
+    },
+    {
+     "t": "Según un estudio del Instituto de Investigación en Recursos Cinegéticos, su presencia en Castilla-La Mancha se ha multiplicado por 3,6.",
+     "p": false
+    },
+    {
+     "t": "A comienzos de siglo ocupaba el 6,8 % de los municipios de la región, y entre 2016 y 2018 ya ocupaba el 24,6 %.",
+     "err": "A comienzos de siglo ocupaba el 6,8 % de los municipios de la región, y entre 2016 y 2018 ya ocupaba el 44,6 %.",
+     "accept": [
+      "24,6",
+      "24.6",
+      "veinticuatro"
+     ],
+     "bad": [
+      "44,6",
+      "44.6",
+      "cuarenta y cuatro"
+     ],
+     "why": "The article says the mongoose went from 6.8% to 24.6% of the region's municipalities.",
+     "p": true
+    },
+    {
+     "t": "Para reconstruir su evolución, los científicos preguntaron a 308 agentes medioambientales en qué municipios habían visto la especie.",
+     "err": "Para reconstruir su evolución, los científicos preguntaron a 108 agentes medioambientales en qué municipios habían visto la especie.",
+     "accept": [
+      "308",
+      "trescientos ocho"
+     ],
+     "bad": [
+      "108",
+      "ciento ocho"
+     ],
+     "why": "The article says 308 environmental agents took part in the study.",
+     "p": false
+    },
+    {
+     "t": "Su expansión se ha concentrado en el oeste de la región, sobre todo en Ciudad Real y Toledo.",
+     "p": false
+    },
+    {
+     "t": "El animal coloniza sobre todo municipios cálidos, con mucho matorral y cerca de zonas donde ya vive.",
+     "p": true
+    },
+    {
+     "t": "Los estudios genéticos muestran que llegó desde el norte de África durante el Pleistoceno, así que es una especie nativa.",
+     "err": "Los estudios genéticos muestran que llegó desde Asia durante el Pleistoceno, así que es una especie nativa.",
+     "accept": [
+      "norte de África",
+      "África"
+     ],
+     "bad": [
+      "Asia",
+      "Oriente Próximo"
+     ],
+     "why": "The article says genetic studies show it arrived from North Africa during the Pleistocene.",
+     "p": false
+    },
+    {
+     "t": "Su avance puede afectar a sus presas y a otros depredadores.",
+     "p": false
+    },
+    {
+     "t": "Los investigadores creen que el calor y el aumento del matorral podrían ayudarle a llegar a nuevos territorios.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "El meloncillo, un carnívoro generalista cuya distribución europea se concentra en el suroeste de la península ibérica, ha ampliado notablemente su territorio en Castilla-La Mancha.",
+     "p": false
+    },
+    {
+     "t": "Según un estudio publicado en la revista Scientific Reports, pasó de ocupar el 6,8 % de los municipios de la región a comienzos de siglo al 24,6 % entre 2016 y 2018.",
+     "err": "Según un estudio publicado en la revista Scientific Reports, pasó de ocupar el 6,8 % de los municipios de la región a comienzos de siglo al 44,6 % entre 2016 y 2018.",
+     "accept": [
+      "24,6",
+      "24.6",
+      "veinticuatro"
+     ],
+     "bad": [
+      "44,6",
+      "44.6",
+      "cuarenta y cuatro"
+     ],
+     "why": "The article says the mongoose went from 6.8% to 24.6% of the region's municipalities.",
+     "p": true
+    },
+    {
+     "t": "Para reconstruir esta evolución, los investigadores encuestaron a 308 agentes medioambientales, que indicaron en qué municipios habían observado al animal durante tres periodos.",
+     "err": "Para reconstruir esta evolución, los investigadores encuestaron a 108 agentes medioambientales, que indicaron en qué municipios habían observado al animal durante tres periodos.",
+     "accept": [
+      "308",
+      "trescientos ocho"
+     ],
+     "bad": [
+      "108",
+      "ciento ocho"
+     ],
+     "why": "The article says 308 environmental agents took part in the study.",
+     "p": false
+    },
+    {
+     "t": "Gracias a modelos estadísticos, pudieron estimar su presencia incluso en lugares donde había pasado desapercibido.",
+     "p": false
+    },
+    {
+     "t": "La expansión se ha concentrado en el oeste de la región, principalmente en Ciudad Real y Toledo, y avanza hacia municipios cálidos, con abundante matorral y cercanos a zonas ya colonizadas.",
+     "p": true
+    },
+    {
+     "t": "Los análisis genéticos indican que la especie llegó desde el norte de África durante el Pleistoceno, por lo que se considera nativa y no introducida.",
+     "err": "Los análisis genéticos indican que la especie llegó desde Asia durante el Pleistoceno, por lo que se considera nativa y no introducida.",
+     "accept": [
+      "norte de África",
+      "África"
+     ],
+     "bad": [
+      "Asia",
+      "Oriente Próximo"
+     ],
+     "why": "The article says genetic studies show it arrived from North Africa during the Pleistocene.",
+     "p": false
+    },
+    {
+     "t": "Aun así, su crecimiento podría afectar a sus presas y a otros depredadores, además de provocar conflictos con cazadores y agricultores.",
+     "p": false
+    },
+    {
+     "t": "Los autores advierten de que el aumento de las temperaturas y la expansión del matorral podrían favorecer su llegada a nuevos territorios.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

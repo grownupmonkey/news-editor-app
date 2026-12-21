@@ -1,0 +1,245 @@
+{
+ "id": "2026-12-21-es-film-el-salto-record-de-un-doble-de-accion-en-assassin-",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "film",
+ "url": "https://www.sensacine.com/noticias/cine/noticia-1000237859/",
+ "source": "SensaCine",
+ "published": "2026-12-20",
+ "title": "El salto récord de un doble de acción en 'Assassin's Creed'",
+ "kicker": "Cine",
+ "blurb": "Un especialista saltó desde muy alto para la película, pero en la pantalla casi no se nota.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Assassin's Creed es una saga de videojuegos muy famosa.",
+     "p": false
+    },
+    {
+     "t": "En 2016, salió una película basada en los juegos.",
+     "err": "En 2012, salió una película basada en los juegos.",
+     "accept": [
+      "2016",
+      "dos mil dieciséis"
+     ],
+     "bad": [
+      "2012",
+      "dos mil doce"
+     ],
+     "why": "The article says the Assassin's Creed film came out in 2016.",
+     "p": false
+    },
+    {
+     "t": "El actor principal fue Michael Fassbender.",
+     "p": true
+    },
+    {
+     "t": "El equipo quería escenas reales, sin efectos de ordenador.",
+     "p": false
+    },
+    {
+     "t": "Por eso, el doble de acción Damien Walters hizo un salto enorme.",
+     "p": false
+    },
+    {
+     "t": "Saltó desde una altura de 38 metros.",
+     "err": "Saltó desde una altura de 58 metros.",
+     "accept": [
+      "38 metros",
+      "treinta y ocho metros",
+      "38"
+     ],
+     "bad": [
+      "58 metros",
+      "cincuenta y ocho metros",
+      "58"
+     ],
+     "why": "The article says the stuntman fell 38 metres in free fall.",
+     "p": false
+    },
+    {
+     "t": "Fue el salto más alto de un doble en 35 años.",
+     "err": "Fue el salto más alto de un doble en 20 años.",
+     "accept": [
+      "35 años",
+      "treinta y cinco años",
+      "tres décadas",
+      "35"
+     ],
+     "bad": [
+      "20 años",
+      "veinte años",
+      "dos décadas",
+      "20"
+     ],
+     "why": "The article says it was the highest jump by a stunt double in 35 years.",
+     "p": true
+    },
+    {
+     "t": "Pero en la película casi no se ve bien.",
+     "p": false
+    },
+    {
+     "t": "Los efectos visuales del fondo quitan emoción a la escena.",
+     "p": false
+    },
+    {
+     "t": "Ahora Netflix prepara una serie de Assassin's Creed.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "La saga de videojuegos Assassin's Creed nació en 2007 y todavía tiene mucho éxito.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, su película de 2016, protagonizada por Michael Fassbender, ganó mucho menos dinero de lo esperado.",
+     "err": "Sin embargo, su película de 2012, protagonizada por Michael Fassbender, ganó mucho menos dinero de lo esperado.",
+     "accept": [
+      "2016",
+      "dos mil dieciséis"
+     ],
+     "bad": [
+      "2012",
+      "dos mil doce"
+     ],
+     "why": "The article says the Assassin's Creed film came out in 2016.",
+     "p": true
+    },
+    {
+     "t": "Aun así, el equipo se esforzó para que todo pareciera real y sin efectos digitales.",
+     "p": false
+    },
+    {
+     "t": "Le pidieron al doble de acción Damien Walters que hiciera un «salto de fe», como los personajes del juego.",
+     "p": false
+    },
+    {
+     "t": "Walters cayó 38 metros en caída libre desde lo alto de un edificio.",
+     "err": "Walters cayó 58 metros en caída libre desde lo alto de un edificio.",
+     "accept": [
+      "38 metros",
+      "treinta y ocho metros",
+      "38"
+     ],
+     "bad": [
+      "58 metros",
+      "cincuenta y ocho metros",
+      "58"
+     ],
+     "why": "The article says the stuntman fell 38 metres in free fall.",
+     "p": false
+    },
+    {
+     "t": "Era el salto más alto hecho por un doble de acción en 35 años.",
+     "err": "Era el salto más alto hecho por un doble de acción en 20 años.",
+     "accept": [
+      "35 años",
+      "treinta y cinco años",
+      "tres décadas",
+      "35"
+     ],
+     "bad": [
+      "20 años",
+      "veinte años",
+      "dos décadas",
+      "20"
+     ],
+     "why": "The article says it was the highest jump by a stunt double in 35 years.",
+     "p": true
+    },
+    {
+     "t": "El problema es que, en la escena final, el salto casi no impresiona.",
+     "p": false
+    },
+    {
+     "t": "Los efectos visuales del entorno hacen que el público apenas sienta la caída.",
+     "p": false
+    },
+    {
+     "t": "Mientras tanto, Netflix prepara una nueva adaptación en forma de serie.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Aunque la saga de videojuegos de Ubisoft sigue en muy buena forma desde su estreno en 2007, su salto al cine no tuvo la misma suerte.",
+     "p": false
+    },
+    {
+     "t": "La película de 2016, protagonizada por Michael Fassbender, no fue exactamente un fracaso, pero recaudó muchísimo menos de lo que se esperaba.",
+     "err": "La película de 2012, protagonizada por Michael Fassbender, no fue exactamente un fracaso, pero recaudó muchísimo menos de lo que se esperaba.",
+     "accept": [
+      "2016",
+      "dos mil dieciséis"
+     ],
+     "bad": [
+      "2012",
+      "dos mil doce"
+     ],
+     "why": "The article says the Assassin's Creed film came out in 2016.",
+     "p": true
+    },
+    {
+     "t": "Eso no significa que el equipo no lo diera todo, ya que quería que las escenas parecieran reales y evitaran los efectos generados por ordenador.",
+     "p": false
+    },
+    {
+     "t": "Por eso pidió a Damien Walters, el doble de acción de Fassbender, que realizara uno de los famosos «saltos de fe» de la saga.",
+     "p": false
+    },
+    {
+     "t": "El especialista se lanzó en caída libre desde 38 metros de altura, sin ningún doble digital.",
+     "err": "El especialista se lanzó en caída libre desde 58 metros de altura, sin ningún doble digital.",
+     "accept": [
+      "38 metros",
+      "treinta y ocho metros",
+      "38"
+     ],
+     "bad": [
+      "58 metros",
+      "cincuenta y ocho metros",
+      "58"
+     ],
+     "why": "The article says the stuntman fell 38 metres in free fall.",
+     "p": true
+    },
+    {
+     "t": "Según la revista, ninguna otra persona había hecho algo parecido en 35 años: era el salto más alto de un doble de acción en todo ese tiempo.",
+     "err": "Según la revista, ninguna otra persona había hecho algo parecido en 20 años: era el salto más alto de un doble de acción en todo ese tiempo.",
+     "accept": [
+      "35 años",
+      "treinta y cinco años",
+      "tres décadas",
+      "35"
+     ],
+     "bad": [
+      "20 años",
+      "veinte años",
+      "dos décadas",
+      "20"
+     ],
+     "why": "The article says it was the highest jump by a stunt double in 35 years.",
+     "p": false
+    },
+    {
+     "t": "Lo curioso es que, en la escena final, el esfuerzo apenas luce, porque los efectos visuales que recrean el entorno restan casi toda la sensación de vértigo.",
+     "p": false
+    },
+    {
+     "t": "Mientras tanto, Netflix ha anunciado que prepara una nueva versión de la historia, esta vez como serie de televisión y con personajes nuevos.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

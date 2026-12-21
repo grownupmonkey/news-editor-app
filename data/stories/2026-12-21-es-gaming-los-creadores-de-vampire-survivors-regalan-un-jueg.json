@@ -1,0 +1,243 @@
+{
+ "id": "2026-12-21-es-gaming-los-creadores-de-vampire-survivors-regalan-un-jueg",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "gaming",
+ "url": "https://www.3djuegos.com/juegos/vampire-survivors/noticias/creadores-vampire-survivors-acaban-estrenar-nuevo-juego-gratis-cooperativo-e-ideal-para-jugar-esta-navidad",
+ "source": "3DJuegos",
+ "published": "2026-12-18",
+ "title": "Los creadores de Vampire Survivors regalan un juego por Navidad",
+ "kicker": "Videojuegos",
+ "blurb": "Vampire Party es un juego corto y cooperativo para jugar con amigos.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Poncle es la empresa que creó el juego Vampire Survivors.",
+     "p": false
+    },
+    {
+     "t": "Ahora ha publicado un juego nuevo en Steam.",
+     "p": false
+    },
+    {
+     "t": "Se llama Vampire Party y es gratis.",
+     "p": true
+    },
+    {
+     "t": "Es un juego cooperativo para cuatro jugadores como máximo.",
+     "err": "Es un juego cooperativo para seis jugadores como máximo.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "seis",
+      "6"
+     ],
+     "why": "The article says the co-op game is for up to four players.",
+     "p": false
+    },
+    {
+     "t": "Es un juego corto: en dos o tres horas ves todo el contenido.",
+     "err": "Es un juego corto: en diez horas ves todo el contenido.",
+     "accept": [
+      "dos o tres horas",
+      "2 o 3 horas",
+      "dos o tres",
+      "2 o 3"
+     ],
+     "bad": [
+      "diez horas",
+      "10 horas",
+      "diez",
+      "10"
+     ],
+     "why": "The article says it takes only two or three hours to try all the content.",
+     "p": false
+    },
+    {
+     "t": "Además, no necesitas mucha habilidad para jugar.",
+     "p": false
+    },
+    {
+     "t": "Dos personas pueden jugar con un solo teclado.",
+     "p": true
+    },
+    {
+     "t": "Con mandos, pueden jugar más amigos juntos.",
+     "p": false
+    },
+    {
+     "t": "La oferta gratis terminó el 20 de diciembre.",
+     "err": "La oferta gratis terminó el 31 de diciembre.",
+     "accept": [
+      "20 de diciembre",
+      "veinte de diciembre"
+     ],
+     "bad": [
+      "31 de diciembre",
+      "treinta y uno de diciembre"
+     ],
+     "why": "The article says the free promotion ended on 20 December at 17:00 (Spanish time).",
+     "p": false
+    },
+    {
+     "t": "Pero quien lo reclamó antes puede quedárselo para siempre.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Los creadores de Vampire Survivors, el estudio Poncle, han lanzado un nuevo juego en Steam como regalo de Navidad.",
+     "p": false
+    },
+    {
+     "t": "Se llama Vampire Party y es un juego de fiesta basado en su famoso universo.",
+     "p": true
+    },
+    {
+     "t": "Es un cooperativo para un máximo de cuatro jugadores, y el estudio no gastó muchos recursos en crearlo.",
+     "err": "Es un cooperativo para un máximo de seis jugadores, y el estudio no gastó muchos recursos en crearlo.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "seis",
+      "6"
+     ],
+     "why": "The article says the co-op game is for up to four players.",
+     "p": false
+    },
+    {
+     "t": "Según Poncle, es un juego corto que se puede explorar entero en dos o tres horas.",
+     "err": "Según Poncle, es un juego corto que se puede explorar entero en unas diez horas.",
+     "accept": [
+      "dos o tres horas",
+      "2 o 3 horas",
+      "dos o tres",
+      "2 o 3"
+     ],
+     "bad": [
+      "diez horas",
+      "10 horas",
+      "diez",
+      "10"
+     ],
+     "why": "The article says it takes only two or three hours to try all the content.",
+     "p": false
+    },
+    {
+     "t": "Su objetivo, dicen, es simplemente pasar un buen rato con los amigos.",
+     "p": true
+    },
+    {
+     "t": "Además, tiene cooperativo local, algo que no siempre existe en los juegos de PC.",
+     "p": false
+    },
+    {
+     "t": "Dos personas pueden compartir un teclado, y con mandos pueden jugar más.",
+     "p": false
+    },
+    {
+     "t": "El juego no fue gratis para siempre, porque la promoción terminó el 20 de diciembre por la tarde.",
+     "err": "El juego no fue gratis para siempre, porque la promoción terminó el 31 de diciembre por la tarde.",
+     "accept": [
+      "20 de diciembre",
+      "veinte de diciembre"
+     ],
+     "bad": [
+      "31 de diciembre",
+      "treinta y uno de diciembre"
+     ],
+     "why": "The article says the free promotion ended on 20 December at 17:00 (Spanish time).",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, los jugadores que lo reclamaron a tiempo pueden conservarlo sin pagar nada.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Más como un regalo navideño que como un gran lanzamiento, Poncle, el estudio que creó Vampire Survivors, ha publicado un juego gratuito en Steam.",
+     "p": false
+    },
+    {
+     "t": "El título, Vampire Party, es un juego de fiesta inspirado en su conocida saga, pensado para divertirse sin grandes pretensiones.",
+     "p": true
+    },
+    {
+     "t": "Se trata de un cooperativo para un máximo de cuatro jugadores cuyo desarrollo, según la prensa, no consumió demasiados recursos de la compañía.",
+     "err": "Se trata de un cooperativo para un máximo de seis jugadores cuyo desarrollo, según la prensa, no consumió demasiados recursos de la compañía.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "seis",
+      "6"
+     ],
+     "why": "The article says the co-op game is for up to four players.",
+     "p": false
+    },
+    {
+     "t": "El propio estudio reconoce que es una experiencia breve, que exige poca habilidad y cuyo contenido completo puede probarse en apenas dos o tres horas.",
+     "err": "El propio estudio reconoce que es una experiencia breve, que exige poca habilidad y cuyo contenido completo puede probarse en apenas diez horas.",
+     "accept": [
+      "dos o tres horas",
+      "2 o 3 horas",
+      "dos o tres",
+      "2 o 3"
+     ],
+     "bad": [
+      "diez horas",
+      "10 horas",
+      "diez",
+      "10"
+     ],
+     "why": "The article says it takes only two or three hours to try all the content.",
+     "p": false
+    },
+    {
+     "t": "Su intención declarada es que sirva únicamente para perder un poco de tiempo con los amigos.",
+     "p": true
+    },
+    {
+     "t": "Además, incluye una función que no siempre aparece en los lanzamientos de PC: el cooperativo local, que permite a dos personas jugar con un mismo teclado y a más si se conectan mandos.",
+     "p": false
+    },
+    {
+     "t": "Como funciona en cualquier ordenador, prácticamente nadie tenía excusas para no probarlo.",
+     "p": false
+    },
+    {
+     "t": "Eso sí, la promoción gratuita terminó el 20 de diciembre a las cinco de la tarde, hora peninsular española.",
+     "err": "Eso sí, la promoción gratuita terminó el 31 de diciembre a las cinco de la tarde, hora peninsular española.",
+     "accept": [
+      "20 de diciembre",
+      "veinte de diciembre"
+     ],
+     "bad": [
+      "31 de diciembre",
+      "treinta y uno de diciembre"
+     ],
+     "why": "The article says the free promotion ended on 20 December at 17:00 (Spanish time).",
+     "p": false
+    },
+    {
+     "t": "Quienes lo reclamaron antes de esa fecha, en cambio, podrán conservarlo para siempre.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

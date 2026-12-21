@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-21-es-weird-por-que-nos-gustan-mas-las-caras-comunes",
+ "date": "2026-12-21",
+ "lang": "es",
+ "topic": "weird",
+ "url": "https://www.20minutos.es/salud/por-que-caras-comunes-son-mas-atractivas-rasgos-marcados-segun-estudio-perciben-mas-saludables_7075934_0.html",
+ "source": "20minutos",
+ "published": "2026-12-20",
+ "title": "¿Por qué nos gustan más las caras comunes?",
+ "kicker": "Curiosidades",
+ "blurb": "Un estudio escocés explica por qué solemos preferir los rostros parecidos a la media.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Un nuevo estudio habla de la belleza de las caras.",
+     "p": false
+    },
+    {
+     "t": "Dice que las caras más comunes nos parecen más atractivas.",
+     "p": false
+    },
+    {
+     "t": "El estudio es de la Universidad de Strathclyde, en Escocia.",
+     "err": "El estudio es de la Universidad de Strathclyde, en Irlanda.",
+     "accept": [
+      "Escocia"
+     ],
+     "bad": [
+      "Irlanda"
+     ],
+     "why": "The article says the study was led from the University of Strathclyde, in Scotland.",
+     "p": true
+    },
+    {
+     "t": "Participaron 200 hombres y 200 mujeres.",
+     "err": "Participaron 100 hombres y 100 mujeres.",
+     "accept": [
+      "200 hombres",
+      "doscientos hombres",
+      "200",
+      "doscientos"
+     ],
+     "bad": [
+      "100 hombres",
+      "cien hombres",
+      "100",
+      "cien"
+     ],
+     "why": "The article says the researchers recruited 200 men and 200 women.",
+     "p": false
+    },
+    {
+     "t": "Vieron fotos de 50 rostros de hombres y 50 de mujeres.",
+     "err": "Vieron fotos de 80 rostros de hombres y 80 de mujeres.",
+     "accept": [
+      "50 rostros",
+      "cincuenta rostros",
+      "50 caras",
+      "cincuenta caras",
+      "50",
+      "cincuenta"
+     ],
+     "bad": [
+      "80 rostros",
+      "ochenta rostros",
+      "80 caras",
+      "ochenta caras",
+      "80",
+      "ochenta"
+     ],
+     "why": "The article says participants saw images of 50 men's faces and 50 women's faces.",
+     "p": false
+    },
+    {
+     "t": "Después, dijeron si cada cara les parecía atractiva y sana.",
+     "p": true
+    },
+    {
+     "t": "Las caras muy distintas recibieron notas más bajas.",
+     "p": false
+    },
+    {
+     "t": "Según el estudio, las caras comunes parecen más sanas.",
+     "p": false
+    },
+    {
+     "t": "Pero parecer sano no significa estar sano.",
+     "p": true
+    },
+    {
+     "t": "Quizá nuestro cerebro procesa mejor las caras comunes.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Un nuevo estudio ha llegado a una conclusión sorprendente: las caras con rasgos menos distintivos suelen parecernos más atractivas.",
+     "p": false
+    },
+    {
+     "t": "La investigación, dirigida por Victor Shiramizu desde la Universidad de Strathclyde, en Escocia, se publicó en la revista Evolutionary Psychology.",
+     "err": "La investigación, dirigida por Victor Shiramizu desde la Universidad de Strathclyde, en Irlanda, se publicó en la revista Evolutionary Psychology.",
+     "accept": [
+      "Escocia"
+     ],
+     "bad": [
+      "Irlanda"
+     ],
+     "why": "The article says the study was led from the University of Strathclyde, in Scotland.",
+     "p": true
+    },
+    {
+     "t": "Para el experimento, los investigadores reclutaron a 200 hombres y 200 mujeres.",
+     "err": "Para el experimento, los investigadores reclutaron a 100 hombres y 100 mujeres.",
+     "accept": [
+      "200 hombres",
+      "doscientos hombres",
+      "200",
+      "doscientos"
+     ],
+     "bad": [
+      "100 hombres",
+      "cien hombres",
+      "100",
+      "cien"
+     ],
+     "why": "The article says the researchers recruited 200 men and 200 women.",
+     "p": false
+    },
+    {
+     "t": "Les mostraron imágenes de 50 rostros de hombres y 50 de mujeres, sacadas de una base de datos abierta.",
+     "err": "Les mostraron imágenes de 80 rostros de hombres y 80 de mujeres, sacadas de una base de datos abierta.",
+     "accept": [
+      "50 rostros",
+      "cincuenta rostros",
+      "50 caras",
+      "cincuenta caras",
+      "50",
+      "cincuenta"
+     ],
+     "bad": [
+      "80 rostros",
+      "ochenta rostros",
+      "80 caras",
+      "ochenta caras",
+      "80",
+      "ochenta"
+     ],
+     "why": "The article says participants saw images of 50 men's faces and 50 women's faces.",
+     "p": false
+    },
+    {
+     "t": "Los participantes puntuaron cada cara según su atractivo y su aspecto saludable.",
+     "p": true
+    },
+    {
+     "t": "Con un programa informático, el equipo midió cuánto se alejaba cada rostro de la cara promedio.",
+     "p": false
+    },
+    {
+     "t": "Los resultados mostraron que las caras más distintivas parecían menos atractivas y menos sanas.",
+     "p": true
+    },
+    {
+     "t": "Según Shiramizu, una razón es que percibimos las caras comunes como más saludables, aunque eso no signifique que lo sean.",
+     "p": false
+    },
+    {
+     "t": "Otra posible explicación es que a nuestro cerebro le resulta más fácil procesarlas.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Aunque sobre la belleza humana se ha escrito muchísimo, un estudio reciente sostiene algo inesperado: los rostros que solemos encontrar más atractivos son los menos distintivos.",
+     "p": false
+    },
+    {
+     "t": "El trabajo, dirigido por el investigador Victor Shiramizu desde la Universidad de Strathclyde, en Escocia, se publicó en la revista Evolutionary Psychology.",
+     "err": "El trabajo, dirigido por el investigador Victor Shiramizu desde la Universidad de Strathclyde, en Irlanda, se publicó en la revista Evolutionary Psychology.",
+     "accept": [
+      "Escocia"
+     ],
+     "bad": [
+      "Irlanda"
+     ],
+     "why": "The article says the study was led from the University of Strathclyde, in Scotland.",
+     "p": false
+    },
+    {
+     "t": "Según el autor, tener una forma de cara cercana a la media de una población no impide que alguien sea considerado excepcionalmente atractivo.",
+     "p": true
+    },
+    {
+     "t": "Para averiguar por qué preferimos los rasgos comunes, el equipo reclutó a 200 hombres y 200 mujeres, a quienes pidió que puntuaran el atractivo y la salud aparente de varias caras.",
+     "err": "Para averiguar por qué preferimos los rasgos comunes, el equipo reclutó a 100 hombres y 100 mujeres, a quienes pidió que puntuaran el atractivo y la salud aparente de varias caras.",
+     "accept": [
+      "200 hombres",
+      "doscientos hombres",
+      "200",
+      "doscientos"
+     ],
+     "bad": [
+      "100 hombres",
+      "cien hombres",
+      "100",
+      "cien"
+     ],
+     "why": "The article says the researchers recruited 200 men and 200 women.",
+     "p": false
+    },
+    {
+     "t": "En total vieron imágenes de 50 rostros masculinos y 50 femeninos, cuya forma se comparó con la de una cara promedio mediante un programa informático.",
+     "err": "En total vieron imágenes de 80 rostros masculinos y 80 femeninos, cuya forma se comparó con la de una cara promedio mediante un programa informático.",
+     "accept": [
+      "50 rostros",
+      "cincuenta rostros",
+      "50 caras",
+      "cincuenta caras",
+      "50",
+      "cincuenta"
+     ],
+     "bad": [
+      "80 rostros",
+      "ochenta rostros",
+      "80 caras",
+      "ochenta caras",
+      "80",
+      "ochenta"
+     ],
+     "why": "The article says participants saw images of 50 men's faces and 50 women's faces.",
+     "p": false
+    },
+    {
+     "t": "Los rostros más distintivos fueron calificados, en general, como menos atractivos y menos saludables que los más comunes.",
+     "p": true
+    },
+    {
+     "t": "Para Shiramizu, una de las razones es precisamente que percibimos las caras comunes como más sanas, aunque recuerda que parecer sano no equivale a estarlo.",
+     "p": false
+    },
+    {
+     "t": "Otra hipótesis es que nuestro cerebro procesa con más facilidad los rostros parecidos a la media de los que hemos visto a lo largo de la vida.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

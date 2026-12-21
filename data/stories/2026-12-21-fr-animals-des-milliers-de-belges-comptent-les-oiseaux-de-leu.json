@@ -1,0 +1,263 @@
+{
+ "id": "2026-12-21-fr-animals-des-milliers-de-belges-comptent-les-oiseaux-de-leu",
+ "date": "2026-12-21",
+ "lang": "fr",
+ "topic": "animals",
+ "url": "https://www.futura-sciences.com/maison/actualites/jardin-depuis-plus-20-ans-milliers-belges-observent-oiseaux-leur-jardin-ornithologues-font-aujourdhui-evoluer-leurs-conseils-nourrissage-140329/",
+ "source": "Futura Sciences",
+ "published": "2026-12-20",
+ "title": "Des milliers de Belges comptent les oiseaux de leur jardin",
+ "kicker": "Animaux",
+ "blurb": "Après vingt ans de comptages, des ornithologues changent leurs conseils pour nourrir les oiseaux en hiver.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "En Belgique, une association compte les oiseaux chaque hiver.",
+     "p": false
+    },
+    {
+     "t": "Elle s'appelle Natagora.",
+     "p": false
+    },
+    {
+     "t": "Le comptage a lieu le week-end le plus proche du 1er février.",
+     "err": "Le comptage a lieu le week-end le plus proche du 1er mars.",
+     "accept": [
+      "1er février",
+      "premier février",
+      "1 février"
+     ],
+     "bad": [
+      "1er mars",
+      "premier mars",
+      "1 mars"
+     ],
+     "why": "The article says the count takes place on the weekend closest to 1 February.",
+     "p": false
+    },
+    {
+     "t": "Les habitants regardent les oiseaux dans leur jardin et notent leur nombre.",
+     "p": true
+    },
+    {
+     "t": "En 2025, 11 683 personnes ont participé.",
+     "p": false
+    },
+    {
+     "t": "Sur 37 espèces, 20 sont en déclin.",
+     "err": "Sur 37 espèces, 10 sont en déclin.",
+     "accept": [
+      "20 en déclin",
+      "vingt en déclin",
+      "20 espèces",
+      "vingt espèces",
+      "20",
+      "vingt"
+     ],
+     "bad": [
+      "10 en déclin",
+      "dix en déclin",
+      "10 espèces",
+      "dix espèces",
+      "10",
+      "dix"
+     ],
+     "why": "The article says that of 37 species, 12 are increasing, 20 declining and 5 stable.",
+     "p": false
+    },
+    {
+     "t": "Seulement 12 espèces sont en augmentation.",
+     "p": true
+    },
+    {
+     "t": "L'association a changé ses conseils pour nourrir les oiseaux.",
+     "p": false
+    },
+    {
+     "t": "Il faut nettoyer souvent les mangeoires.",
+     "p": false
+    },
+    {
+     "t": "Et il ne faut pas donner de graines entre le 1er mai et le 31 octobre.",
+     "err": "Et il ne faut pas donner de graines entre le 1er juillet et le 31 octobre.",
+     "accept": [
+      "1er mai",
+      "premier mai",
+      "1 mai"
+     ],
+     "bad": [
+      "1er juillet",
+      "premier juillet",
+      "1 juillet"
+     ],
+     "why": "The article says seeds and peanuts should not be given between 1 May and 31 October.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Depuis plus de vingt ans, l'association belge Natagora organise chaque hiver un grand comptage des oiseaux des jardins.",
+     "p": false
+    },
+    {
+     "t": "Pendant le week-end le plus proche du 1er février, les habitants observent les oiseaux et notent combien ils en voient pour chaque espèce.",
+     "err": "Pendant le week-end le plus proche du 1er mars, les habitants observent les oiseaux et notent combien ils en voient pour chaque espèce.",
+     "accept": [
+      "1er février",
+      "premier février",
+      "1 février"
+     ],
+     "bad": [
+      "1er mars",
+      "premier mars",
+      "1 mars"
+     ],
+     "why": "The article says the count takes place on the weekend closest to 1 February.",
+     "p": false
+    },
+    {
+     "t": "En 2025, 11 683 participants ont compté 368 504 oiseaux dans 8 357 jardins.",
+     "p": true
+    },
+    {
+     "t": "Pourtant, les résultats ne sont pas rassurants.",
+     "p": false
+    },
+    {
+     "t": "Parmi les 37 espèces étudiées, 12 semblent en augmentation, 20 en déclin et 5 restent stables.",
+     "err": "Parmi les 37 espèces étudiées, 12 semblent en augmentation, 10 en déclin et 5 restent stables.",
+     "accept": [
+      "20 en déclin",
+      "vingt en déclin",
+      "20 espèces",
+      "vingt espèces",
+      "20",
+      "vingt"
+     ],
+     "bad": [
+      "10 en déclin",
+      "dix en déclin",
+      "10 espèces",
+      "dix espèces",
+      "10",
+      "dix"
+     ],
+     "why": "The article says that of 37 species, 12 are increasing, 20 declining and 5 stable.",
+     "p": false
+    },
+    {
+     "t": "En novembre 2026, Natagora a donc mis à jour ses conseils de nourrissage, en insistant sur l'hygiène.",
+     "p": true
+    },
+    {
+     "t": "Elle recommande de nettoyer souvent les mangeoires et de répartir la nourriture dans plusieurs endroits du jardin.",
+     "p": false
+    },
+    {
+     "t": "Il faut aussi éviter de donner des graines ou des cacahuètes entre le 1er mai et le 31 octobre, car la chaleur favorise les maladies.",
+     "err": "Il faut aussi éviter de donner des graines ou des cacahuètes entre le 1er juillet et le 31 octobre, car la chaleur favorise les maladies.",
+     "accept": [
+      "1er mai",
+      "premier mai",
+      "1 mai"
+     ],
+     "bad": [
+      "1er juillet",
+      "premier juillet",
+      "1 juillet"
+     ],
+     "why": "The article says seeds and peanuts should not be given between 1 May and 31 October.",
+     "p": false
+    },
+    {
+     "t": "Le reste de l'année, mieux vaut planter des plantes à baies ou à graines.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Depuis plus de deux décennies, le recensement hivernal des oiseaux organisé par l'association Natagora est devenu en Belgique un véritable rendez-vous de science participative.",
+     "p": false
+    },
+    {
+     "t": "Chaque année, durant le week-end le plus proche du 1er février, les habitants notent les oiseaux qu'ils aperçoivent dans leur jardin, puis encodent leurs observations en ligne.",
+     "err": "Chaque année, durant le week-end le plus proche du 1er mars, les habitants notent les oiseaux qu'ils aperçoivent dans leur jardin, puis encodent leurs observations en ligne.",
+     "accept": [
+      "1er février",
+      "premier février",
+      "1 février"
+     ],
+     "bad": [
+      "1er mars",
+      "premier mars",
+      "1 mars"
+     ],
+     "why": "The article says the count takes place on the weekend closest to 1 February.",
+     "p": false
+    },
+    {
+     "t": "En 2025, 11 683 participants ont ainsi recensé 368 504 oiseaux dans 8 357 jardins, ce qui permet de suivre l'évolution des espèces sur le long terme.",
+     "p": true
+    },
+    {
+     "t": "Le bilan, toutefois, est préoccupant : parmi les 37 espèces dont la tendance a pu être calculée, 20 semblent en déclin, alors que 12 progressent et 5 restent stables.",
+     "err": "Le bilan, toutefois, est préoccupant : parmi les 37 espèces dont la tendance a pu être calculée, 10 semblent en déclin, alors que 12 progressent et 5 restent stables.",
+     "accept": [
+      "20 en déclin",
+      "vingt en déclin",
+      "20 espèces",
+      "vingt espèces",
+      "20",
+      "vingt"
+     ],
+     "bad": [
+      "10 en déclin",
+      "dix en déclin",
+      "10 espèces",
+      "dix espèces",
+      "10",
+      "dix"
+     ],
+     "why": "The article says that of 37 species, 12 are increasing, 20 declining and 5 stable.",
+     "p": false
+    },
+    {
+     "t": "À la suite d'une analyse scientifique coordonnée au Royaume-Uni, Natagora a actualisé en novembre 2026 ses conseils de nourrissage, désormais centrés sur l'hygiène.",
+     "p": true
+    },
+    {
+     "t": "L'association recommande de multiplier les points de nourrissage, d'utiliser des silos où les oiseaux ne piétinent pas les graines et de nettoyer fréquemment mangeoires et abreuvoirs.",
+     "p": false
+    },
+    {
+     "t": "Elle conseille enfin de ne pas distribuer de graines ni de cacahuètes entre le 1er mai et le 31 octobre, parce que la chaleur peut favoriser la propagation des maladies.",
+     "err": "Elle conseille enfin de ne pas distribuer de graines ni de cacahuètes entre le 1er juillet et le 31 octobre, parce que la chaleur peut favoriser la propagation des maladies.",
+     "accept": [
+      "1er mai",
+      "premier mai",
+      "1 mai"
+     ],
+     "bad": [
+      "1er juillet",
+      "premier juillet",
+      "1 juillet"
+     ],
+     "why": "The article says seeds and peanuts should not be given between 1 May and 31 October.",
+     "p": false
+    },
+    {
+     "t": "Hors de la saison froide, une ornithologue de l'association invite plutôt les propriétaires de jardins à planter des végétaux à baies ou à graines.",
+     "p": false
+    }
+   ]
+  }
+ }
+}
