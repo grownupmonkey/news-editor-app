@@ -152,6 +152,32 @@
   </div>
 </section>
 
+<!-- TEACHER -->
+<section class="view" id="v-teacher" hidden>
+  <div class="band dark slim">
+    <div class="wrap">
+      <p class="kick">For teachers</p>
+      <h1 class="h1s">Update the stories</h1>
+      <p class="lede small" id="teacher-status"></p>
+    </div>
+  </div>
+  <div class="band grey">
+    <div class="wrap">
+      <div class="card teacher">
+        <h2 class="h2">Get a new batch</h2>
+        <p class="muted">Stories only change when you ask for them. Each update adds about 15 new ones and takes Claude an hour or more.</p>
+        <ol class="steps">
+          <li>Click the button. Claude opens in a new tab with the request already written.</li>
+          <li>Check that the news-editor-app repository is selected, then press send.</li>
+          <li>You can close the tab. The new stories show up here when Claude finishes.</li>
+        </ol>
+        <a class="btn red" id="update-stories" target="_blank" rel="noopener">Update stories in Claude ↗</a>
+        <p class="fine left">You need to be signed in to the Claude account connected to this site's GitHub repository. An update also removes stories more than 28 days old.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <div class="sheet" id="sheet" hidden>
@@ -163,6 +189,7 @@
 
 <footer class="foot band dark">
   <p>The Correction Desk · a reading-comprehension prototype for French and Spanish classes</p>
+  <p><a href="#teacher">For teachers: update the stories</a></p>
 </footer>
 
 <script src="js/topics.js"></script>

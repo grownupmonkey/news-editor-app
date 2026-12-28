@@ -21,7 +21,7 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catc
 
 const $ = (id) => document.getElementById(id);
 const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-/* ---------- real stories made by the daily pipeline (data/stories) ---------- */
+/* ---------- real stories made by the story pipeline (data/stories) ---------- */
 let LIB = [];            // index entries
 const CACHE = {};        // id -> full story record
 const PIC = { sports: "ball", environment: "bees", animals: "bees", science: "robot", tech: "robot", gaming: "robot", music: "music", film: "music", food: "market", travel: "market" };
@@ -51,7 +51,7 @@ function pic(kind) {
 }
 
 /* ---------- routing ---------- */
-const VIEWS = ["home","setup","stories","read","results"];
+const VIEWS = ["home","setup","stories","read","results","teacher"];
 function route() {
   if (st.story && isReal(st.story) && !CACHE[st.story]) {
     fetch(`data/stories/${encodeURIComponent(st.story)}.json`).then((r) => r.ok ? r.json() : Promise.reject(r.status))
@@ -61,13 +61,13 @@ function route() {
   }
   let v = (location.hash || "#home").slice(1);
   if (!VIEWS.includes(v)) v = "home";
-  if (v !== "home" && !st.lang) v = "home";
+  if (v !== "home" && v !== "teacher" && !st.lang) v = "home";
   if ((v === "stories" || v === "read" || v === "results") && (!st.interests.length || !st.level)) v = "setup";
   if ((v === "read" || v === "results") && !story()) v = "stories";
   if (v === "results" && !st.done) v = "read";
   if ("#" + v !== (location.hash || "#home")) history.replaceState(null, "", "#" + v);
   VIEWS.forEach((n) => { $("v-" + n).hidden = n !== v; });
-  ({ home: () => {}, setup: drawSetup, stories: drawStories, read: drawRead, results: drawResults })[v]();
+  ({ home: () => {}, setup: drawSetup, stories: drawStories, read: drawRead, results: drawResults, teacher: drawTeacher })[v]();
   drawTop(v);
   window.scrollTo(0, 0);
 }
@@ -78,7 +78,19 @@ function drawTop(v) {
   pill.hidden = !st.lang || v === "home";
   if (st.lang) pill.textContent = LANGS[st.lang].name + " · change";
   const at = STEPS.findIndex(([id]) => id === v);
-  $("crumbs").innerHTML = v === "home" ? "" : STEPS.map(([id, l], i) => `<span class="${i === at ? "on" : i < at ? "done" : ""}">${l}</span>`).join("");
+  $("crumbs").innerHTML = v === "home" || v === "teacher" ? "" : STEPS.map(([id, l], i) => `<span class="${i === at ? "on" : i < at ? "done" : ""}">${l}</span>`).join("");
+}
+
+/* ---------- teacher: manual story update ---------- */
+// The site is static and public, so it cannot start a run itself without exposing a key.
+// This opens Claude Code with the request filled in; only someone with write access to the repo can publish.
+const UPDATE_PROMPT = "Make a new batch of stories for The Correction Desk. Follow pipeline/WEEKLY_TASK.md from start to finish. I approve publishing without a pull request: commit the new files in data/stories directly to main and push. Change nothing outside data/stories.";
+const UPDATE_URL = "https://claude.ai/code?prompt=" + encodeURIComponent(UPDATE_PROMPT) + "&repositories=grownupmonkey/news-editor-app&environment=Default";
+function drawTeacher() {
+  const last = LIB.map((e) => e.date).sort().pop();
+  const day = last && new Date(last + "T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" });
+  $("teacher-status").textContent = last ? `Last updated ${day}. There are ${LIB.length} stories on the site.` : "There are no news stories on the site yet, so students see the samples.";
+  $("update-stories").href = UPDATE_URL;
 }
 
 /* ---------- setup ---------- */
