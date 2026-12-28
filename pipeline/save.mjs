@@ -1,10 +1,8 @@
-// Check a drafted story and add it to data/stories. Removes stories older than 28 days.
+// Check a drafted story and add it to data/stories. Older stories are kept.
 // Usage: node pipeline/save.mjs <draft.json>
-import fs from "node:fs";
 import path from "node:path";
 import { OUT, INDEX, readJSON, writeJSON } from "./lib.mjs";
 
-const KEEP_DAYS = 28;
 const file = process.argv[2];
 const d = readJSON(file, null);
 if (!d) { console.error(`Could not read JSON from ${file}`); process.exit(1); }
@@ -43,8 +41,5 @@ const id = `${today}-${d.lang}-${d.topic}-${slug}`;
 const rec = { id, date: today, ...d };
 writeJSON(path.join(OUT, id + ".json"), rec);
 index.unshift({ id, lang: d.lang, topic: d.topic, date: today, url: d.url, source: d.source, title: d.title, kicker: d.kicker, blurb: d.blurb });
-
-const cutoff = new Date(Date.now() - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
-for (const s of index.filter((s) => s.date < cutoff)) fs.rmSync(path.join(OUT, s.id + ".json"), { force: true });
-writeJSON(INDEX, index.filter((s) => s.date >= cutoff));
+writeJSON(INDEX, index);
 console.log(`Saved ${id}`);

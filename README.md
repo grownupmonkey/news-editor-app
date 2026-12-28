@@ -15,7 +15,7 @@ Students choose French or Spanish, pick their interests and a reading level (Lex
 
 Stories are updated by hand. Open the site's teacher page (**For teachers** in the footer, or `#teacher`) and click **Update stories in Claude**. That opens Claude Code with the request filled in; press send to start. Claude then follows [`pipeline/WEEKLY_TASK.md`](pipeline/WEEKLY_TASK.md) and publishes to `main`. The weekly schedule that used to do this is paused.
 
-Each run takes the next 15 topic and language pairs in turn. For each one it lists recent articles from that topic's RSS feeds (`pipeline/feeds.json`), picks one that suits a high-school classroom, reads it, and writes it in French or Spanish at three reading levels, each with three planted factual errors and an answer key. Stories are saved in `data/stories/` and committed, and the site shows them in place of the samples. Each update also deletes stories older than 28 days; between updates nothing is removed.
+Each run takes the next 15 topic and language pairs in turn. For each one it lists recent articles from that topic's RSS feeds (`pipeline/feeds.json`), picks one that suits a high-school classroom, reads it, and writes it in French or Spanish at three reading levels, each with three planted factual errors and an answer key. Stories are saved in `data/stories/` and committed, and the site shows them in place of the samples. Older stories are kept, so the collection grows with each update.
 
 Helper scripts (run from the repo root after `npm ci --prefix pipeline`):
 - `node pipeline/next.mjs 15`: the topic and language pairs for this run
