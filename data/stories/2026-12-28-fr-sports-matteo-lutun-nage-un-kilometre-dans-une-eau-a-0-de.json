@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-28-fr-sports-matteo-lutun-nage-un-kilometre-dans-une-eau-a-0-de",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "sports",
+ "url": "https://www.20minutes.fr/sport/natation/4272139-20261226-simple-maillot-bain-francais-matteo-lutun-devient-plus-jeune-sportif-nager-1-km-eau-glacee",
+ "source": "20 Minutes Sport",
+ "published": "2026-12-26",
+ "title": "Mattéo Lutun nage un kilomètre dans une eau à 0 degré",
+ "kicker": "Exploit",
+ "blurb": "En maillot de bain, un jeune Français a réussi une nage que personne n'avait terminée si tôt dans la vie.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Mattéo Lutun est un nageur français de 22 ans.",
+     "p": false
+    },
+    {
+     "t": "Le 16 décembre, il a nagé un kilomètre dans une eau à 0 degré.",
+     "p": false
+    },
+    {
+     "t": "Il portait seulement un maillot de bain et un bonnet.",
+     "p": false
+    },
+    {
+     "t": "Le bassin se trouve dans un glacier, en Autriche.",
+     "err": "Le bassin se trouve dans un glacier, en Suisse.",
+     "accept": [
+      "autriche",
+      "autrichien"
+     ],
+     "bad": [
+      "suisse"
+     ],
+     "why": "The article says the Hintertux glacier is in Austria.",
+     "p": true
+    },
+    {
+     "t": "Il a fini en 14 minutes et 57 secondes.",
+     "err": "Il a fini en 34 minutes et 57 secondes.",
+     "accept": [
+      "14 minutes",
+      "quatorze minutes",
+      "14 min"
+     ],
+     "bad": [
+      "34 minutes",
+      "trente-quatre minutes",
+      "34 min"
+     ],
+     "why": "The article says he took 14 minutes and 57 seconds.",
+     "p": false
+    },
+    {
+     "t": "Pendant la nage, il ne sentait plus ses doigts ni ses pieds.",
+     "p": false
+    },
+    {
+     "t": "Une semaine après, trois doigts étaient encore un peu engourdis.",
+     "p": true
+    },
+    {
+     "t": "Mattéo aime les défis difficiles.",
+     "p": false
+    },
+    {
+     "t": "Un jour, il a nagé pendant 50 heures sans dormir.",
+     "err": "Un jour, il a nagé pendant 15 heures sans dormir.",
+     "accept": [
+      "50 heures",
+      "cinquante heures"
+     ],
+     "bad": [
+      "15 heures",
+      "quinze heures"
+     ],
+     "why": "The article says he had already swum for 50 hours without sleeping.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Le nageur français Mattéo Lutun, 22 ans, est devenu le plus jeune sportif à parcourir un kilomètre dans une eau glacée.",
+     "p": false
+    },
+    {
+     "t": "Il a réussi cet exploit le 16 décembre dans un glacier autrichien, à 3 250 mètres d'altitude.",
+     "err": "Il a réussi cet exploit le 16 décembre dans un glacier suisse, à 3 250 mètres d'altitude.",
+     "accept": [
+      "autriche",
+      "autrichien"
+     ],
+     "bad": [
+      "suisse"
+     ],
+     "why": "The article says the Hintertux glacier is in Austria.",
+     "p": false
+    },
+    {
+     "t": "L'eau était à 0 degré et il n'avait pas de combinaison.",
+     "p": true
+    },
+    {
+     "t": "Il a nagé vingt longueurs en 14 minutes et 57 secondes.",
+     "err": "Il a nagé vingt longueurs en 34 minutes et 57 secondes.",
+     "accept": [
+      "14 minutes",
+      "quatorze minutes",
+      "14 min"
+     ],
+     "bad": [
+      "34 minutes",
+      "trente-quatre minutes",
+      "34 min"
+     ],
+     "why": "The article says he took 14 minutes and 57 seconds.",
+     "p": false
+    },
+    {
+     "t": "Pour rester au chaud avant le départ, il avait mis plusieurs pulls et de grosses chaussettes.",
+     "p": false
+    },
+    {
+     "t": "Dans l'eau, il a peu à peu perdu les sensations dans ses doigts, ses mains et même ses avant-bras.",
+     "p": true
+    },
+    {
+     "t": "Heureusement, il n'a pas eu d'engelure.",
+     "p": false
+    },
+    {
+     "t": "Ce n'était pas son premier défi, car il avait déjà nagé 50 heures d'affilée sans dormir.",
+     "err": "Ce n'était pas son premier défi, car il avait déjà nagé 15 heures d'affilée sans dormir.",
+     "accept": [
+      "50 heures",
+      "cinquante heures"
+     ],
+     "bad": [
+      "15 heures",
+      "quinze heures"
+     ],
+     "why": "The article says he had already swum for 50 hours without sleeping.",
+     "p": false
+    },
+    {
+     "t": "Il veut maintenant battre le record des deux kilomètres sous la glace.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Vêtu d'un simple maillot de bain et d'un bonnet, le Français Mattéo Lutun est devenu, à 22 ans, le plus jeune nageur à parcourir un kilomètre dans une eau à 0 degré.",
+     "p": false
+    },
+    {
+     "t": "Son exploit s'est déroulé le 16 décembre au cœur d'un glacier autrichien, dans un bassin étroit situé à 3 250 mètres d'altitude.",
+     "err": "Son exploit s'est déroulé le 16 décembre au cœur d'un glacier suisse, dans un bassin étroit situé à 3 250 mètres d'altitude.",
+     "accept": [
+      "autriche",
+      "autrichien"
+     ],
+     "bad": [
+      "suisse"
+     ],
+     "why": "The article says the Hintertux glacier is in Austria.",
+     "p": false
+    },
+    {
+     "t": "Il lui a fallu 14 minutes et 57 secondes pour enchaîner les vingt longueurs nécessaires.",
+     "err": "Il lui a fallu 34 minutes et 57 secondes pour enchaîner les vingt longueurs nécessaires.",
+     "accept": [
+      "14 minutes",
+      "quatorze minutes",
+      "14 min"
+     ],
+     "bad": [
+      "34 minutes",
+      "trente-quatre minutes",
+      "34 min"
+     ],
+     "why": "The article says he took 14 minutes and 57 seconds.",
+     "p": true
+    },
+    {
+     "t": "Avant de plonger, le sportif avait superposé plusieurs couches de vêtements afin d'augmenter sa température, puis il avait dû avancer à genoux dans un tunnel très étroit.",
+     "p": false
+    },
+    {
+     "t": "Une fois dans l'eau, il a progressivement cessé de sentir ses doigts, ses mains, ses orteils et, pour la première fois de sa vie, ses avant-bras.",
+     "p": false
+    },
+    {
+     "t": "Une semaine plus tard, il ressentait encore des fourmillements dans trois doigts, mais il n'a souffert d'aucune engelure.",
+     "p": true
+    },
+    {
+     "t": "Ce passionné d'efforts extrêmes, qui avait déjà nagé 50 heures sans dormir, pense déjà à la suite.",
+     "err": "Ce passionné d'efforts extrêmes, qui avait déjà nagé 15 heures sans dormir, pense déjà à la suite.",
+     "accept": [
+      "50 heures",
+      "cinquante heures"
+     ],
+     "bad": [
+      "15 heures",
+      "quinze heures"
+     ],
+     "why": "The article says he had already swum for 50 hours without sleeping.",
+     "p": false
+    },
+    {
+     "t": "Son prochain objectif est le record des deux kilomètres sous la glace, que détient actuellement un nageur polonais.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

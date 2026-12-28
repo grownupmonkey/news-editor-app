@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-28-es-sports-balcombe-debuta-en-la-premier-tras-veinte-anos-de-",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "sports",
+ "url": "https://www.marca.com/futbol/premier-league/2026/12/27/cuento-navidad-balbombe-debuta-premier-27-20-anos-brentford.html",
+ "source": "Marca",
+ "published": "2026-12-27",
+ "title": "Balcombe debuta en la Premier tras veinte años de espera",
+ "kicker": "Fútbol",
+ "blurb": "El portero llegó al Brentford cuando era niño y por fin ha jugado en la gran liga inglesa.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Ellery Balcombe es portero y tiene 27 años.",
+     "p": false
+    },
+    {
+     "t": "Entró en la academia del Brentford cuando tenía siete años.",
+     "p": false
+    },
+    {
+     "t": "El 26 de diciembre jugó su primer partido en la Premier League.",
+     "p": false
+    },
+    {
+     "t": "El rival fue el Ipswich Town.",
+     "err": "El rival fue el Liverpool.",
+     "accept": [
+      "ipswich"
+     ],
+     "bad": [
+      "liverpool"
+     ],
+     "why": "The article says his Premier League debut was against Ipswich Town.",
+     "p": true
+    },
+    {
+     "t": "Balcombe hizo dos buenas paradas y no recibió ningún gol.",
+     "p": false
+    },
+    {
+     "t": "El partido terminó 0-0.",
+     "p": false
+    },
+    {
+     "t": "Antes, solo había jugado dos partidos con el primer equipo.",
+     "err": "Antes, solo había jugado doce partidos con el primer equipo.",
+     "accept": [
+      "dos partidos",
+      "2 partidos",
+      "dos",
+      "2"
+     ],
+     "bad": [
+      "doce partidos",
+      "12 partidos",
+      "doce",
+      "12"
+     ],
+     "why": "The article says he had played only two matches with the first team before, both in the League Cup.",
+     "p": true
+    },
+    {
+     "t": "De joven, también jugó con la selección sub-20 de Inglaterra.",
+     "err": "De joven, también jugó con la selección sub-20 de Escocia.",
+     "accept": [
+      "inglaterra",
+      "inglés",
+      "inglesa"
+     ],
+     "bad": [
+      "escocia",
+      "escocés",
+      "escocesa"
+     ],
+     "why": "The article says he played for England's under-20 team.",
+     "p": false
+    },
+    {
+     "t": "Después del partido, el portero estaba muy emocionado.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "El portero Ellery Balcombe, de 27 años, ha debutado por fin en la Premier League con el Brentford, el club de su infancia.",
+     "p": false
+    },
+    {
+     "t": "Llegó a la academia cuando tenía siete años, así que esperó dos décadas para vivir este momento.",
+     "p": false
+    },
+    {
+     "t": "Hasta ahora solo había jugado dos partidos con el primer equipo, todos en la Copa de la Liga.",
+     "err": "Hasta ahora solo había jugado doce partidos con el primer equipo, todos en la Copa de la Liga.",
+     "accept": [
+      "dos partidos",
+      "2 partidos",
+      "dos",
+      "2"
+     ],
+     "bad": [
+      "doce partidos",
+      "12 partidos",
+      "doce",
+      "12"
+     ],
+     "why": "The article says he had played only two matches with the first team before, both in the League Cup.",
+     "p": true
+    },
+    {
+     "t": "Su oportunidad llegó porque el portero titular, Caoimhin Kelleher, fue expulsado en el partido anterior.",
+     "p": false
+    },
+    {
+     "t": "El entrenador, Keith Andrews, decidió ponerlo como titular contra el Ipswich Town.",
+     "err": "El entrenador, Keith Andrews, decidió ponerlo como titular contra el Liverpool.",
+     "accept": [
+      "ipswich"
+     ],
+     "bad": [
+      "liverpool"
+     ],
+     "why": "The article says his Premier League debut was against Ipswich Town.",
+     "p": false
+    },
+    {
+     "t": "Balcombe hizo dos paradas importantes y el partido terminó sin goles.",
+     "p": true
+    },
+    {
+     "t": "Durante su carrera ha estado cedido en muchos clubes y a veces se sentía en segundo plano.",
+     "p": false
+    },
+    {
+     "t": "También fue internacional sub-20 con Inglaterra.",
+     "err": "También fue internacional sub-20 con Escocia.",
+     "accept": [
+      "inglaterra",
+      "inglés",
+      "inglesa"
+     ],
+     "bad": [
+      "escocia",
+      "escocés",
+      "escocesa"
+     ],
+     "why": "The article says he played for England's under-20 team.",
+     "p": false
+    },
+    {
+     "t": "Ahora quiere demostrar que merece más minutos.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Después de dos décadas en el Brentford, el portero Ellery Balcombe ha cumplido a los 27 años el sueño de debutar en la Premier League.",
+     "p": false
+    },
+    {
+     "t": "Había ingresado en la academia del club con apenas siete años, pero su camino estuvo marcado por numerosas cesiones a otros equipos.",
+     "p": false
+    },
+    {
+     "t": "Antes de esta jornada solo había disputado dos encuentros con el primer equipo, siempre en la Copa de la Liga.",
+     "err": "Antes de esta jornada solo había disputado doce encuentros con el primer equipo, siempre en la Copa de la Liga.",
+     "accept": [
+      "dos partidos",
+      "2 partidos",
+      "dos",
+      "2"
+     ],
+     "bad": [
+      "doce partidos",
+      "12 partidos",
+      "doce",
+      "12"
+     ],
+     "why": "The article says he had played only two matches with the first team before, both in the League Cup.",
+     "p": true
+    },
+    {
+     "t": "La expulsión del titular, Caoimhin Kelleher, y las dudas sobre el segundo portero llevaron al técnico Keith Andrews a confiar en él durante el Boxing Day.",
+     "p": false
+    },
+    {
+     "t": "Balcombe respondió con dos paradas de mérito que permitieron mantener el empate sin goles en el campo del Ipswich Town.",
+     "err": "Balcombe respondió con dos paradas de mérito que permitieron mantener el empate sin goles en el campo del Liverpool.",
+     "accept": [
+      "ipswich"
+     ],
+     "bad": [
+      "liverpool"
+     ],
+     "why": "The article says his Premier League debut was against Ipswich Town.",
+     "p": true
+    },
+    {
+     "t": "El guardameta, que llegó a ser internacional sub-20 con Inglaterra, reconoció después que le faltaban las palabras para describir lo que sentía.",
+     "err": "El guardameta, que llegó a ser internacional sub-20 con Escocia, reconoció después que le faltaban las palabras para describir lo que sentía.",
+     "accept": [
+      "inglaterra",
+      "inglés",
+      "inglesa"
+     ],
+     "bad": [
+      "escocia",
+      "escocés",
+      "escocesa"
+     ],
+     "why": "The article says he played for England's under-20 team.",
+     "p": false
+    },
+    {
+     "t": "Aunque no lo tendrá fácil para conservar el puesto cuando vuelva Kelleher, ya ha demostrado de qué es capaz.",
+     "p": false
+    },
+    {
+     "t": "Su historia, que la prensa compara con un cuento de Navidad, recuerda que la paciencia también cuenta en el deporte.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

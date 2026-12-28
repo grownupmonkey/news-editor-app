@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-28-es-world-la-carta-de-virginia-existe-papa-noel",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "world",
+ "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo",
+ "source": "BBC Mundo",
+ "published": "2026-12-25",
+ "title": "La carta de Virginia: ¿existe Papá Noel?",
+ "kicker": "Historia",
+ "blurb": "Una niña de ocho años le hizo una pregunta difícil a un periódico, y la respuesta se hizo famosa.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Virginia O'Hanlon era una niña de ocho años y vivía en Nueva York.",
+     "p": false
+    },
+    {
+     "t": "Su padre era médico y trabajaba para la policía.",
+     "err": "Su padre era abogado y trabajaba para la policía.",
+     "accept": [
+      "médico",
+      "doctor"
+     ],
+     "bad": [
+      "abogado"
+     ],
+     "why": "The article says Virginia's father was a doctor who worked for the New York police.",
+     "p": false
+    },
+    {
+     "t": "Un día, Virginia le preguntó si Papá Noel existía.",
+     "p": false
+    },
+    {
+     "t": "Él le dijo que preguntara al periódico The Sun.",
+     "p": true
+    },
+    {
+     "t": "La niña escribió una carta corta al director.",
+     "p": false
+    },
+    {
+     "t": "El periódico publicó su respuesta en septiembre de 1897.",
+     "err": "El periódico publicó su respuesta en septiembre de 1937.",
+     "accept": [
+      "1897"
+     ],
+     "bad": [
+      "1937"
+     ],
+     "why": "The article says the editorial was published in 1897.",
+     "p": false
+    },
+    {
+     "t": "El texto decía que sí, que Papá Noel existe.",
+     "p": true
+    },
+    {
+     "t": "Años después, Virginia fue profesora en Nueva York.",
+     "err": "Años después, Virginia fue actriz en Nueva York.",
+     "accept": [
+      "profesora",
+      "maestra",
+      "directora de escuela"
+     ],
+     "bad": [
+      "actriz"
+     ],
+     "why": "The article says Virginia became a teacher and school principal in New York.",
+     "p": false
+    },
+    {
+     "t": "Hoy, muchas personas todavía leen este texto en Navidad.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Hace más de un siglo, una niña de ocho años llamada Virginia O'Hanlon quería saber si Papá Noel existía de verdad.",
+     "p": false
+    },
+    {
+     "t": "Su padre, un médico que trabajaba para la policía de Nueva York, le aconsejó escribir al periódico The Sun.",
+     "err": "Su padre, un abogado que trabajaba para la policía de Nueva York, le aconsejó escribir al periódico The Sun.",
+     "accept": [
+      "médico",
+      "doctor"
+     ],
+     "bad": [
+      "abogado"
+     ],
+     "why": "The article says Virginia's father was a doctor who worked for the New York police.",
+     "p": false
+    },
+    {
+     "t": "Virginia mandó una carta y pidió que le dijeran la verdad.",
+     "p": true
+    },
+    {
+     "t": "La respuesta apareció el 21 de septiembre de 1897, en un texto de unas 500 palabras.",
+     "err": "La respuesta apareció el 21 de septiembre de 1937, en un texto de unas 500 palabras.",
+     "accept": [
+      "1897"
+     ],
+     "bad": [
+      "1937"
+     ],
+     "why": "The article says the editorial was published in 1897.",
+     "p": false
+    },
+    {
+     "t": "El periodista Francis Church explicó que Papá Noel existe, igual que existen el amor y la generosidad.",
+     "p": false
+    },
+    {
+     "t": "Al principio, casi nadie se fijó en el artículo, porque faltaban tres meses para la Navidad.",
+     "p": true
+    },
+    {
+     "t": "Con el tiempo, los lectores pidieron muchas veces que se publicara de nuevo.",
+     "p": false
+    },
+    {
+     "t": "Virginia, que de adulta fue profesora, participó en lecturas públicas y programas de radio.",
+     "err": "Virginia, que de adulta fue actriz, participó en lecturas públicas y programas de radio.",
+     "accept": [
+      "profesora",
+      "maestra",
+      "directora de escuela"
+     ],
+     "bad": [
+      "actriz"
+     ],
+     "why": "The article says Virginia became a teacher and school principal in New York.",
+     "p": false
+    },
+    {
+     "t": "Curiosamente, ella y Church nunca se conocieron en persona.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Uno de los textos periodísticos más reproducidos de Estados Unidos nació de la duda de una niña de ocho años, Virginia O'Hanlon, que quería saber si Papá Noel existía.",
+     "p": false
+    },
+    {
+     "t": "Su padre, un médico vinculado a la policía de Nueva York, prefirió no contestarle y le sugirió que consultara al diario que él leía, The Sun.",
+     "err": "Su padre, un abogado vinculado a la policía de Nueva York, prefirió no contestarle y le sugirió que consultara al diario que él leía, The Sun.",
+     "accept": [
+      "médico",
+      "doctor"
+     ],
+     "bad": [
+      "abogado"
+     ],
+     "why": "The article says Virginia's father was a doctor who worked for the New York police.",
+     "p": false
+    },
+    {
+     "t": "El periódico respondió el 21 de septiembre de 1897 con un editorial en el que afirmaba que Papá Noel es tan real como el amor o la generosidad.",
+     "err": "El periódico respondió el 21 de septiembre de 1937 con un editorial en el que afirmaba que Papá Noel es tan real como el amor o la generosidad.",
+     "accept": [
+      "1897"
+     ],
+     "bad": [
+      "1937"
+     ],
+     "why": "The article says the editorial was published in 1897.",
+     "p": true
+    },
+    {
+     "t": "El autor, Francis Church, había cubierto la Guerra Civil estadounidense y aceptó el encargo sin mucho entusiasmo, según contó después su editor.",
+     "p": false
+    },
+    {
+     "t": "Su nombre no se dio a conocer hasta 1906, cuando el diario volvió a publicar el texto tras la muerte del periodista.",
+     "p": true
+    },
+    {
+     "t": "Aunque al principio pasó casi inadvertido, los lectores insistieron tanto que, a partir de la década de 1920, The Sun empezó a reproducirlo con regularidad.",
+     "p": false
+    },
+    {
+     "t": "Virginia, que terminó siendo profesora y directora de escuela, asumió aquella fama y participó en actos navideños hasta su muerte, en 1971.",
+     "err": "Virginia, que terminó siendo actriz de teatro, asumió aquella fama y participó en actos navideños hasta su muerte, en 1971.",
+     "accept": [
+      "profesora",
+      "maestra",
+      "directora de escuela"
+     ],
+     "bad": [
+      "actriz"
+     ],
+     "why": "The article says Virginia became a teacher and school principal in New York.",
+     "p": false
+    },
+    {
+     "t": "Hoy son sus nietos y bisnietos quienes mantienen viva la tradición, por ejemplo con lecturas en voz alta en Arizona.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

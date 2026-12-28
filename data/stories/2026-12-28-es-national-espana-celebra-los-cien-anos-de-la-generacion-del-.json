@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-28-es-national-espana-celebra-los-cien-anos-de-la-generacion-del-",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "national",
+ "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
+ "source": "El País América",
+ "published": "2026-12-27",
+ "title": "España celebra los cien años de la Generación del 27",
+ "kicker": "Cultura",
+ "blurb": "Poetas, pintoras, cineastas y pensadoras tendrán un año entero de homenajes en todo el país.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "En 2027, España celebra los cien años de un grupo de artistas muy famoso.",
+     "p": false
+    },
+    {
+     "t": "Se llama la Generación del 27 y Federico García Lorca es uno de sus miembros.",
+     "p": false
+    },
+    {
+     "t": "En diciembre de 1927, varios poetas se reunieron en Sevilla.",
+     "err": "En diciembre de 1927, varios poetas se reunieron en Barcelona.",
+     "accept": [
+      "sevilla"
+     ],
+     "bad": [
+      "barcelona"
+     ],
+     "why": "The article says the poets met in Seville in December 1927.",
+     "p": false
+    },
+    {
+     "t": "Querían recordar al poeta Luis de Góngora.",
+     "err": "Querían recordar al poeta Luis de Cervantes.",
+     "accept": [
+      "góngora"
+     ],
+     "bad": [
+      "cervantes"
+     ],
+     "why": "The article says the 1927 meeting paid tribute to Luis de Góngora.",
+     "p": false
+    },
+    {
+     "t": "Ese día se hicieron una foto que hoy es histórica.",
+     "p": true
+    },
+    {
+     "t": "El Ministerio de Cultura prepara más de 640 actividades para el centenario.",
+     "err": "El Ministerio de Cultura prepara más de 240 actividades para el centenario.",
+     "accept": [
+      "640",
+      "seiscientas cuarenta",
+      "seiscientos cuarenta"
+     ],
+     "bad": [
+      "240",
+      "doscientas cuarenta",
+      "doscientos cuarenta"
+     ],
+     "why": "The article says the Culture Ministry's programme has more than 640 initiatives.",
+     "p": false
+    },
+    {
+     "t": "Habrá teatro, exposiciones y lecturas.",
+     "p": false
+    },
+    {
+     "t": "El grupo también tenía mujeres importantes, como Rosa Chacel y Maruja Mallo.",
+     "p": true
+    },
+    {
+     "t": "Las celebraciones empiezan el 1 de enero.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "A partir del 1 de enero, España celebrará el centenario de la Generación del 27, uno de los grupos de artistas más importantes de su historia.",
+     "p": false
+    },
+    {
+     "t": "Todo empezó en diciembre de 1927, cuando varios poetas se reunieron en Sevilla y se hicieron una foto famosa.",
+     "err": "Todo empezó en diciembre de 1927, cuando varios poetas se reunieron en Barcelona y se hicieron una foto famosa.",
+     "accept": [
+      "sevilla"
+     ],
+     "bad": [
+      "barcelona"
+     ],
+     "why": "The article says the poets met in Seville in December 1927.",
+     "p": false
+    },
+    {
+     "t": "El motivo del encuentro era un homenaje a Luis de Góngora, tres siglos después de su muerte.",
+     "err": "El motivo del encuentro era un homenaje a Luis de Cervantes, tres siglos después de su muerte.",
+     "accept": [
+      "góngora"
+     ],
+     "bad": [
+      "cervantes"
+     ],
+     "why": "The article says the 1927 meeting paid tribute to Luis de Góngora.",
+     "p": true
+    },
+    {
+     "t": "Para este aniversario, el Ministerio de Cultura ha preparado una agenda con más de 640 iniciativas.",
+     "err": "Para este aniversario, el Ministerio de Cultura ha preparado una agenda con más de 240 iniciativas.",
+     "accept": [
+      "640",
+      "seiscientas cuarenta",
+      "seiscientos cuarenta"
+     ],
+     "bad": [
+      "240",
+      "doscientas cuarenta",
+      "doscientos cuarenta"
+     ],
+     "why": "The article says the Culture Ministry's programme has more than 640 initiatives.",
+     "p": false
+    },
+    {
+     "t": "En la comisión que las aprueba participan 62 representantes de distintas instituciones.",
+     "p": false
+    },
+    {
+     "t": "Además, Andalucía organiza unas 300 actividades propias.",
+     "p": true
+    },
+    {
+     "t": "Los responsables quieren mostrar que el grupo no era solo de poetas, porque también había cine, música y arte.",
+     "p": false
+    },
+    {
+     "t": "Por eso recuerdan a mujeres como María Zambrano, Concha Méndez y Maruja Mallo.",
+     "p": false
+    },
+    {
+     "t": "En Madrid, el proyecto principal es recuperar la casa del poeta Vicente Aleixandre.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "España se prepara para celebrar durante todo 2027 el centenario de la Generación del 27, un grupo de creadores que supo unir la tradición popular con las vanguardias.",
+     "p": false
+    },
+    {
+     "t": "Su fecha de nacimiento simbólica es un día de diciembre de 1927 en el que varios poetas se reunieron en Sevilla y posaron para una fotografía histórica.",
+     "err": "Su fecha de nacimiento simbólica es un día de diciembre de 1927 en el que varios poetas se reunieron en Barcelona y posaron para una fotografía histórica.",
+     "accept": [
+      "sevilla"
+     ],
+     "bad": [
+      "barcelona"
+     ],
+     "why": "The article says the poets met in Seville in December 1927.",
+     "p": false
+    },
+    {
+     "t": "El pretexto de aquel encuentro era rendir homenaje a Luis de Góngora, de cuya muerte se cumplían trescientos años.",
+     "err": "El pretexto de aquel encuentro era rendir homenaje a Luis de Cervantes, de cuya muerte se cumplían trescientos años.",
+     "accept": [
+      "góngora"
+     ],
+     "bad": [
+      "cervantes"
+     ],
+     "why": "The article says the 1927 meeting paid tribute to Luis de Góngora.",
+     "p": true
+    },
+    {
+     "t": "El Ministerio de Cultura ha coordinado un programa que supera las 640 iniciativas, aprobadas por consenso en una comisión de 62 miembros.",
+     "err": "El Ministerio de Cultura ha coordinado un programa que supera las 240 iniciativas, aprobadas por consenso en una comisión de 62 miembros.",
+     "accept": [
+      "640",
+      "seiscientas cuarenta",
+      "seiscientos cuarenta"
+     ],
+     "bad": [
+      "240",
+      "doscientas cuarenta",
+      "doscientos cuarenta"
+     ],
+     "why": "The article says the Culture Ministry's programme has more than 640 initiatives.",
+     "p": false
+    },
+    {
+     "t": "Las comunidades autónomas presentan también sus propios proyectos, entre ellos una gran exposición en Andalucía y la restauración en Madrid de la casa de Vicente Aleixandre, premio Nobel en 1977.",
+     "p": true
+    },
+    {
+     "t": "No faltan los desacuerdos, ya que algunas instituciones discuten cuánto espacio debe ocupar el exilio que vivieron muchos de estos artistas después de la Guerra Civil.",
+     "p": false
+    },
+    {
+     "t": "Los organizadores insisten, sin embargo, en que el grupo era mucho más amplio que la famosa foto, pues reunía a gente del cine, la música y el arte.",
+     "p": false
+    },
+    {
+     "t": "De ahí que el programa quiera dar visibilidad a creadoras como María Zambrano, Rosa Chacel o Maruja Mallo.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

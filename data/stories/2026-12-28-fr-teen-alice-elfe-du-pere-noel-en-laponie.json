@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-28-fr-teen-alice-elfe-du-pere-noel-en-laponie",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "teen",
+ "url": "https://www.letudiant.fr/metiers/metiers---portraits-de-pros/attends-ca-existe-ce-travail-alice-est-devenue-elfe-du-pere-noel-en-laponie.html",
+ "source": "L'Étudiant",
+ "published": "2026-12-24",
+ "title": "Alice, elfe du Père Noël en Laponie",
+ "kicker": "Métier insolite",
+ "blurb": "Après ses études, une jeune Française a trouvé un travail d'hiver pas comme les autres.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Alice a 25 ans et elle est française.",
+     "p": false
+    },
+    {
+     "t": "Cet hiver, elle travaille comme elfe du Père Noël en Laponie, en Finlande.",
+     "p": false
+    },
+    {
+     "t": "Elle a découvert ce travail sur TikTok.",
+     "p": false
+    },
+    {
+     "t": "Pour l'obtenir, elle a envoyé un CV et une vidéo en anglais.",
+     "p": true
+    },
+    {
+     "t": "Là-bas, il fait très froid et il y a seulement deux heures de soleil par jour.",
+     "err": "Là-bas, il fait très froid et il y a seulement huit heures de soleil par jour.",
+     "accept": [
+      "deux heures",
+      "2 heures",
+      "2 h"
+     ],
+     "bad": [
+      "huit heures",
+      "8 heures",
+      "8 h"
+     ],
+     "why": "The article says there are only two hours of sunshine a day.",
+     "p": false
+    },
+    {
+     "t": "Avant de commencer, Alice a suivi sept jours de formation.",
+     "err": "Avant de commencer, Alice a suivi trente jours de formation.",
+     "accept": [
+      "sept jours",
+      "7 jours",
+      "une semaine"
+     ],
+     "bad": [
+      "trente jours",
+      "30 jours",
+      "un mois"
+     ],
+     "why": "The article says Alice had seven days of training.",
+     "p": false
+    },
+    {
+     "t": "Une nouvelle famille arrive toutes les 15 minutes.",
+     "err": "Une nouvelle famille arrive toutes les 45 minutes.",
+     "accept": [
+      "15 minutes",
+      "quinze minutes",
+      "quart d'heure"
+     ],
+     "bad": [
+      "45 minutes",
+      "quarante-cinq minutes"
+     ],
+     "why": "The article says a new family arrives every 15 minutes.",
+     "p": false
+    },
+    {
+     "t": "Alice prépare des cookies et du chocolat chaud avec les visiteurs.",
+     "p": true
+    },
+    {
+     "t": "Elle préfère la maison du Père Noël, parce que les enfants y sont heureux.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Alice, une Française de 25 ans, passe cinq mois en Laponie finlandaise, où elle joue le rôle d'un elfe du Père Noël.",
+     "p": false
+    },
+    {
+     "t": "Elle venait de finir ses études de design graphique et ne trouvait pas d'emploi quand elle a vu des vidéos de jeunes elfes sur TikTok.",
+     "p": false
+    },
+    {
+     "t": "L'hôtel a d'abord refusé sa candidature, puis il l'a rappelée une semaine plus tard.",
+     "p": true
+    },
+    {
+     "t": "Sur place, elle a dû s'habituer au grand froid et à des journées avec seulement deux heures de soleil.",
+     "err": "Sur place, elle a dû s'habituer au grand froid et à des journées avec seulement huit heures de soleil.",
+     "accept": [
+      "deux heures",
+      "2 heures",
+      "2 h"
+     ],
+     "bad": [
+      "huit heures",
+      "8 heures",
+      "8 h"
+     ],
+     "why": "The article says there are only two hours of sunshine a day.",
+     "p": false
+    },
+    {
+     "t": "Elle partage une petite maison avec trois autres personnes et paie 250 euros de loyer par mois.",
+     "p": true
+    },
+    {
+     "t": "Avant de porter son costume, Alice a suivi une formation de sept jours pour apprendre toutes les activités.",
+     "err": "Avant de porter son costume, Alice a suivi une formation de trente jours pour apprendre toutes les activités.",
+     "accept": [
+      "sept jours",
+      "7 jours",
+      "une semaine"
+     ],
+     "bad": [
+      "trente jours",
+      "30 jours",
+      "un mois"
+     ],
+     "why": "The article says Alice had seven days of training.",
+     "p": false
+    },
+    {
+     "t": "Le rythme est intense, car une nouvelle famille se présente toutes les 15 minutes.",
+     "err": "Le rythme est intense, car une nouvelle famille se présente toutes les 45 minutes.",
+     "accept": [
+      "15 minutes",
+      "quinze minutes",
+      "quart d'heure"
+     ],
+     "bad": [
+      "45 minutes",
+      "quarante-cinq minutes"
+     ],
+     "why": "The article says a new family arrives every 15 minutes.",
+     "p": false
+    },
+    {
+     "t": "Malgré la fatigue, elle adore voir la joie des enfants devant le Père Noël.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Tout juste diplômée en direction artistique, Alice, 25 ans, a mis de côté sa recherche d'emploi pour devenir elfe du Père Noël pendant cinq mois en Laponie finlandaise.",
+     "p": false
+    },
+    {
+     "t": "C'est en regardant TikTok, au mois de juillet, qu'elle a découvert l'existence de ce métier, pour lequel il faut parler anglais et savoir jouer la comédie.",
+     "p": false
+    },
+    {
+     "t": "Après un premier refus qui l'avait beaucoup attristée, elle a finalement été rappelée par l'hôtel et engagée jusqu'au 11 avril.",
+     "p": true
+    },
+    {
+     "t": "Arrivée le 9 novembre, elle a découvert des sapins immenses, des températures descendant jusqu'à -16 °C et des journées qui n'offrent que deux heures d'ensoleillement.",
+     "err": "Arrivée le 9 novembre, elle a découvert des sapins immenses, des températures descendant jusqu'à -16 °C et des journées qui n'offrent que huit heures d'ensoleillement.",
+     "accept": [
+      "deux heures",
+      "2 heures",
+      "2 h"
+     ],
+     "bad": [
+      "huit heures",
+      "8 heures",
+      "8 h"
+     ],
+     "why": "The article says there are only two hours of sunshine a day.",
+     "p": false
+    },
+    {
+     "t": "Elle vit avec une équipe de jeunes venus d'une quinzaine de pays, parmi lesquels elle s'est vite fait des amis.",
+     "p": true
+    },
+    {
+     "t": "Au bout de sept jours de formation, elle savait tenir chaque poste, de la fabrication de décorations à la préparation du chocolat chaud.",
+     "err": "Au bout de trente jours de formation, elle savait tenir chaque poste, de la fabrication de décorations à la préparation du chocolat chaud.",
+     "accept": [
+      "sept jours",
+      "7 jours",
+      "une semaine"
+     ],
+     "bad": [
+      "trente jours",
+      "30 jours",
+      "un mois"
+     ],
+     "why": "The article says Alice had seven days of training.",
+     "p": false
+    },
+    {
+     "t": "Les excursions s'enchaînent toute la journée, avec une nouvelle famille toutes les 15 minutes, ce qui exige beaucoup d'énergie et d'improvisation.",
+     "err": "Les excursions s'enchaînent toute la journée, avec une nouvelle famille toutes les 45 minutes, ce qui exige beaucoup d'énergie et d'improvisation.",
+     "accept": [
+      "15 minutes",
+      "quinze minutes",
+      "quart d'heure"
+     ],
+     "bad": [
+      "45 minutes",
+      "quarante-cinq minutes"
+     ],
+     "why": "The article says a new family arrives every 15 minutes.",
+     "p": false
+    },
+    {
+     "t": "Même si elle passe Noël loin de ses proches, la jeune femme ne regrette rien, tant la magie qu'elle lit dans les yeux des enfants la touche.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

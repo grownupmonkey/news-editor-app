@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-28-fr-science-six-medecins-avalent-une-tete-de-lego-pour-la-scie",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "science",
+ "url": "https://www.futura-sciences.com/sante/actualites/sante-temps-met-tete-lego-avalee-ressortir-six-soignants-ont-fait-test-eux-memes-prf21-140168/",
+ "source": "Futura Sciences",
+ "published": "2026-12-27",
+ "title": "Six médecins avalent une tête de Lego pour la science",
+ "kicker": "Santé",
+ "blurb": "Des chercheurs ont testé sur eux-mêmes une question que se posent beaucoup de parents.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Six médecins ont fait une expérience très étrange.",
+     "p": false
+    },
+    {
+     "t": "Ils ont avalé une petite tête de Lego.",
+     "p": false
+    },
+    {
+     "t": "Ils voulaient savoir combien de temps elle reste dans le corps.",
+     "p": false
+    },
+    {
+     "t": "Les enfants avalent souvent des petits objets, surtout des pièces de monnaie.",
+     "err": "Les enfants avalent souvent des petits objets, surtout des crayons.",
+     "accept": [
+      "pièces de monnaie",
+      "pièces",
+      "pièce"
+     ],
+     "bad": [
+      "crayons",
+      "crayon"
+     ],
+     "why": "The article says coins are the foreign objects children swallow most often.",
+     "p": true
+    },
+    {
+     "t": "En moyenne, la tête de Lego est sortie après 41 heures.",
+     "err": "En moyenne, la tête de Lego est sortie après 8 heures.",
+     "accept": [
+      "41 heures",
+      "quarante et une heures",
+      "1,71 jour"
+     ],
+     "bad": [
+      "8 heures",
+      "huit heures"
+     ],
+     "why": "The article says it took 1.71 days on average, about 41 hours.",
+     "p": false
+    },
+    {
+     "t": "Un médecin n'a jamais retrouvé son jouet.",
+     "p": false
+    },
+    {
+     "t": "Il a cherché pendant deux semaines, puis il a arrêté.",
+     "err": "Il a cherché pendant deux mois, puis il a arrêté.",
+     "accept": [
+      "deux semaines",
+      "2 semaines",
+      "quatorze jours",
+      "14 jours"
+     ],
+     "bad": [
+      "deux mois",
+      "2 mois"
+     ],
+     "why": "The article says one participant searched for two weeks before giving up.",
+     "p": true
+    },
+    {
+     "t": "Attention, il ne faut pas imiter cette expérience.",
+     "p": false
+    },
+    {
+     "t": "Si un enfant avale un objet en France, il faut appeler le 15.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Pour rassurer les parents, six médecins ont avalé chacun une tête de Lego et ont observé combien de temps elle mettait à sortir.",
+     "p": false
+    },
+    {
+     "t": "Les objets que les enfants avalent le plus souvent sont les pièces de monnaie, et les petits jouets arrivent juste après.",
+     "err": "Les objets que les enfants avalent le plus souvent sont les crayons, et les petits jouets arrivent juste après.",
+     "accept": [
+      "pièces de monnaie",
+      "pièces",
+      "pièce"
+     ],
+     "bad": [
+      "crayons",
+      "crayon"
+     ],
+     "why": "The article says coins are the foreign objects children swallow most often.",
+     "p": false
+    },
+    {
+     "t": "Pourtant, il existait très peu d'études sur ces jouets.",
+     "p": true
+    },
+    {
+     "t": "Les trois hommes et les trois femmes ont avalé la tête entre 7 h et 9 h du matin.",
+     "p": false
+    },
+    {
+     "t": "En moyenne, elle est ressortie au bout de 41 heures environ.",
+     "err": "En moyenne, elle est ressortie au bout de 8 heures environ.",
+     "accept": [
+      "41 heures",
+      "quarante et une heures",
+      "1,71 jour"
+     ],
+     "bad": [
+      "8 heures",
+      "huit heures"
+     ],
+     "why": "The article says it took 1.71 days on average, about 41 hours.",
+     "p": false
+    },
+    {
+     "t": "Un des participants ne l'a jamais retrouvée, même après deux semaines de recherche.",
+     "err": "Un des participants ne l'a jamais retrouvée, même après deux mois de recherche.",
+     "accept": [
+      "deux semaines",
+      "2 semaines",
+      "quatorze jours",
+      "14 jours"
+     ],
+     "bad": [
+      "deux mois",
+      "2 mois"
+     ],
+     "why": "The article says one participant searched for two weeks before giving up.",
+     "p": true
+    },
+    {
+     "t": "Avec seulement six personnes, on ne peut pas tirer de grandes conclusions.",
+     "p": false
+    },
+    {
+     "t": "Les médecins rappellent aussi que certains objets, comme les piles ou les aimants, sont dangereux.",
+     "p": false
+    },
+    {
+     "t": "En France, il faut toujours appeler le 15 quand un enfant avale quelque chose.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Pour savoir combien de temps un petit jouet avalé met à traverser le corps humain, six médecins ont fait le test sur eux-mêmes avec une tête de Lego.",
+     "p": false
+    },
+    {
+     "t": "Si les pièces de monnaie sont les objets que les enfants avalent le plus fréquemment, les petits jouets occupent la deuxième place et restent peu étudiés.",
+     "err": "Si les crayons sont les objets que les enfants avalent le plus fréquemment, les petits jouets occupent la deuxième place et restent peu étudiés.",
+     "accept": [
+      "pièces de monnaie",
+      "pièces",
+      "pièce"
+     ],
+     "bad": [
+      "crayons",
+      "crayon"
+     ],
+     "why": "The article says coins are the foreign objects children swallow most often.",
+     "p": false
+    },
+    {
+     "t": "Les participants, trois hommes et trois femmes, ont donc suivi un protocole précis et tenu un journal dans les jours précédant l'expérience.",
+     "p": true
+    },
+    {
+     "t": "Le délai moyen a été d'environ 41 heures, sans complication apparente pour les volontaires.",
+     "err": "Le délai moyen a été d'environ 8 heures, sans complication apparente pour les volontaires.",
+     "accept": [
+      "41 heures",
+      "quarante et une heures",
+      "1,71 jour"
+     ],
+     "bad": [
+      "8 heures",
+      "huit heures"
+     ],
+     "why": "The article says it took 1.71 days on average, about 41 hours.",
+     "p": false
+    },
+    {
+     "t": "L'un d'eux n'a cependant jamais retrouvé la petite tête, qu'il a cherchée pendant deux semaines avant d'abandonner.",
+     "err": "L'un d'eux n'a cependant jamais retrouvé la petite tête, qu'il a cherchée pendant deux mois avant d'abandonner.",
+     "accept": [
+      "deux semaines",
+      "2 semaines",
+      "quatorze jours",
+      "14 jours"
+     ],
+     "bad": [
+      "deux mois",
+      "2 mois"
+     ],
+     "why": "The article says one participant searched for two weeks before giving up.",
+     "p": false
+    },
+    {
+     "t": "Les femmes semblaient plus rapides que les hommes, mais un groupe aussi réduit ne permet pas de l'affirmer.",
+     "p": true
+    },
+    {
+     "t": "Cette étude amusante, qui veut avant tout rassurer les familles, ne prouve pas que tous les objets avalés sont sans danger.",
+     "p": false
+    },
+    {
+     "t": "Une pile bouton, un aimant ou un objet pointu exigent une prise en charge médicale, et il faut dans tous les cas appeler le 15 en France.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

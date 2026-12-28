@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-28-es-teen-victor-de-24-anos-abre-una-tienda-con-su-padre",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "teen",
+ "url": "https://www.20minutos.es/nacional/victor-joven-24-anos-que-ha-invertido-sus-ahorros-montar-un-negocio-con-su-padre-60-vamos-hacer-que-os-jubileis-bien_7075457_0.html",
+ "source": "20minutos",
+ "published": "2026-12-27",
+ "title": "Víctor, de 24 años, abre una tienda con su padre",
+ "kicker": "Emprendedores",
+ "blurb": "Un joven usa sus ahorros para que su padre vuelva a trabajar con ilusión.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Víctor tiene 24 años y vive cerca de Barcelona.",
+     "p": false
+    },
+    {
+     "t": "Este mes abrió una tienda con su padre, Sergio, de 60 años.",
+     "p": false
+    },
+    {
+     "t": "En la tienda venden muebles.",
+     "err": "En la tienda venden zapatos.",
+     "accept": [
+      "muebles",
+      "mueble"
+     ],
+     "bad": [
+      "zapatos",
+      "zapato",
+      "calzado"
+     ],
+     "why": "The article says the family business sells furniture.",
+     "p": false
+    },
+    {
+     "t": "El local está en Lloret de Mar.",
+     "err": "El local está en Sitges.",
+     "accept": [
+      "lloret",
+      "girona"
+     ],
+     "bad": [
+      "sitges"
+     ],
+     "why": "The article says the shop is in Lloret de Mar, Girona.",
+     "p": true
+    },
+    {
+     "t": "Víctor empezó a vender cosas por internet a los 16 años.",
+     "err": "Víctor empezó a vender cosas por internet a los 11 años.",
+     "accept": [
+      "16",
+      "dieciséis"
+     ],
+     "bad": [
+      "11",
+      "once"
+     ],
+     "why": "The article says Víctor started selling online when he was 16.",
+     "p": false
+    },
+    {
+     "t": "En esa época, su padre le daba dinero para sus proyectos.",
+     "p": false
+    },
+    {
+     "t": "Ahora el hijo usa sus ahorros para ayudar al padre.",
+     "p": true
+    },
+    {
+     "t": "Sergio sabe vender y Víctor conoce bien las redes sociales.",
+     "p": false
+    },
+    {
+     "t": "La madre les pide que no hablen del trabajo durante la cena.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Víctor, un joven de 24 años de Palafolls, ha invertido sus ahorros en un negocio con su padre, Sergio, que tiene 60.",
+     "p": false
+    },
+    {
+     "t": "La nueva tienda de muebles se llama Kifoni Home y es un proyecto de toda la familia.",
+     "err": "La nueva tienda de zapatos se llama Kifoni Home y es un proyecto de toda la familia.",
+     "accept": [
+      "muebles",
+      "mueble"
+     ],
+     "bad": [
+      "zapatos",
+      "zapato",
+      "calzado"
+     ],
+     "why": "The article says the family business sells furniture.",
+     "p": false
+    },
+    {
+     "t": "Abrió sus puertas el 4 de diciembre en Lloret de Mar.",
+     "err": "Abrió sus puertas el 4 de diciembre en Sitges.",
+     "accept": [
+      "lloret",
+      "girona"
+     ],
+     "bad": [
+      "sitges"
+     ],
+     "why": "The article says the shop is in Lloret de Mar, Girona.",
+     "p": true
+    },
+    {
+     "t": "Víctor vende por internet desde los 16 años, cuando su padre pagaba sus primeros proyectos.",
+     "err": "Víctor vende por internet desde los 11 años, cuando su padre pagaba sus primeros proyectos.",
+     "accept": [
+      "16",
+      "dieciséis"
+     ],
+     "bad": [
+      "11",
+      "once"
+     ],
+     "why": "The article says Víctor started selling online when he was 16.",
+     "p": false
+    },
+    {
+     "t": "Después estudió marketing digital y hoy es director de marketing en una empresa.",
+     "p": false
+    },
+    {
+     "t": "Sergio, en cambio, ha sido vendedor toda la vida, pero en los últimos años había perdido la ilusión.",
+     "p": true
+    },
+    {
+     "t": "Cada uno tiene su papel: el hijo busca clientes en las redes y el padre termina las ventas.",
+     "p": false
+    },
+    {
+     "t": "Algunos antiguos clientes de Sergio ya han visitado la tienda gracias a los vídeos.",
+     "p": false
+    },
+    {
+     "t": "En casa, la madre tiene que pedirles que dejen de hablar del negocio durante la cena.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Con solo 24 años, Víctor ha decidido dedicar sus ahorros a montar un negocio con su padre, Sergio, para que este recupere la ilusión en sus últimos años de vida laboral.",
+     "p": false
+    },
+    {
+     "t": "Juntos han creado Kifoni Home, una tienda de muebles que combina el trato tradicional con las estrategias digitales.",
+     "err": "Juntos han creado Kifoni Home, una tienda de zapatos que combina el trato tradicional con las estrategias digitales.",
+     "accept": [
+      "muebles",
+      "mueble"
+     ],
+     "bad": [
+      "zapatos",
+      "zapato",
+      "calzado"
+     ],
+     "why": "The article says the family business sells furniture.",
+     "p": false
+    },
+    {
+     "t": "El local, inaugurado el 4 de diciembre en Lloret de Mar, se ha dado a conocer sobre todo gracias a los vídeos que el joven publica en redes sociales.",
+     "err": "El local, inaugurado el 4 de diciembre en Sitges, se ha dado a conocer sobre todo gracias a los vídeos que el joven publica en redes sociales.",
+     "accept": [
+      "lloret",
+      "girona"
+     ],
+     "bad": [
+      "sitges"
+     ],
+     "why": "The article says the shop is in Lloret de Mar, Girona.",
+     "p": true
+    },
+    {
+     "t": "Los papeles se han invertido, porque cuando Víctor empezó a vender por internet, con 16 años, era Sergio quien financiaba sus proyectos.",
+     "err": "Los papeles se han invertido, porque cuando Víctor empezó a vender por internet, con 11 años, era Sergio quien financiaba sus proyectos.",
+     "accept": [
+      "16",
+      "dieciséis"
+     ],
+     "bad": [
+      "11",
+      "once"
+     ],
+     "why": "The article says Víctor started selling online when he was 16.",
+     "p": false
+    },
+    {
+     "t": "El padre llegó a tener tres establecimientos propios, pero traspasó su negocio en 2023 y desde entonces se sentía poco valorado como empleado.",
+     "p": true
+    },
+    {
+     "t": "Ahora se reparten el trabajo según sus talentos, de modo que el hijo atrae a los clientes por la web y el padre se encarga de cerrar las ventas.",
+     "p": false
+    },
+    {
+     "t": "Sergio reconoce que está aprendiendo cosas nuevas, entre ellas el uso de la inteligencia artificial.",
+     "p": false
+    },
+    {
+     "t": "Su caso refleja una tendencia más amplia, ya que en España crece el interés por emprender tanto entre los jóvenes como entre quienes se acercan a la jubilación.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

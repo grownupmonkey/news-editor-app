@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-28-fr-tech-colliers-gps-et-litieres-intelligentes-nos-animaux",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "tech",
+ "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/colliers-gps-distributeurs-de-croquettes-intelligents-les-objets-connectes-a-la-conquete-de-nos-animaux-de-compagnie_8314311.html",
+ "source": "franceinfo Internet",
+ "published": "2026-12-26",
+ "title": "Colliers GPS et litières intelligentes : nos animaux sont connectés",
+ "kicker": "Objets connectés",
+ "blurb": "Peut-on surveiller son chat depuis son téléphone ? Oui, mais cela a un prix.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Aujourd'hui, les animaux de compagnie ont aussi des objets connectés.",
+     "p": false
+    },
+    {
+     "t": "En France, il y a près de 79 millions d'animaux de compagnie.",
+     "err": "En France, il y a près de 39 millions d'animaux de compagnie.",
+     "accept": [
+      "79 millions",
+      "soixante-dix-neuf millions"
+     ],
+     "bad": [
+      "39 millions",
+      "trente-neuf millions"
+     ],
+     "why": "The article says there are nearly 79 million pets in France.",
+     "p": false
+    },
+    {
+     "t": "Avec un collier GPS, on peut savoir où est son chat.",
+     "p": false
+    },
+    {
+     "t": "Avec certaines caméras, on peut parler à son animal et lui donner des friandises.",
+     "p": true
+    },
+    {
+     "t": "Il existe aussi des litières intelligentes.",
+     "p": false
+    },
+    {
+     "t": "Elles mesurent le poids du chat à chaque passage.",
+     "err": "Elles mesurent la température du chat à chaque passage.",
+     "accept": [
+      "poids"
+     ],
+     "bad": [
+      "température"
+     ],
+     "why": "The article says smart litter boxes can measure the cat's weight on each visit.",
+     "p": false
+    },
+    {
+     "t": "Mais ces objets sont chers : une litière peut coûter jusqu'à 900 euros.",
+     "err": "Mais ces objets sont chers : une litière peut coûter jusqu'à 200 euros.",
+     "accept": [
+      "900 euros",
+      "neuf cents euros",
+      "900"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the most sophisticated smart litter boxes cost up to 900 euros.",
+     "p": true
+    },
+    {
+     "t": "Parfois, il faut aussi payer un abonnement chaque mois.",
+     "p": false
+    },
+    {
+     "t": "Et ces objets ne remplacent pas le vétérinaire.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Les entreprises de la tech s'intéressent de plus en plus à nos chiens et à nos chats.",
+     "p": false
+    },
+    {
+     "t": "Le marché est énorme, car la France compte près de 79 millions d'animaux de compagnie.",
+     "err": "Le marché est énorme, car la France compte près de 39 millions d'animaux de compagnie.",
+     "accept": [
+      "79 millions",
+      "soixante-dix-neuf millions"
+     ],
+     "bad": [
+      "39 millions",
+      "trente-neuf millions"
+     ],
+     "why": "The article says there are nearly 79 million pets in France.",
+     "p": false
+    },
+    {
+     "t": "Grâce à un collier GPS, le propriétaire reçoit une alerte si son animal s'éloigne trop.",
+     "p": true
+    },
+    {
+     "t": "Des caméras permettent de lui parler à distance et même de lui donner une friandise.",
+     "p": false
+    },
+    {
+     "t": "Les litières connectées, elles, mesurent le poids du chat et peuvent aider à repérer un problème de santé.",
+     "err": "Les litières connectées, elles, mesurent la température du chat et peuvent aider à repérer un problème de santé.",
+     "accept": [
+      "poids"
+     ],
+     "bad": [
+      "température"
+     ],
+     "why": "The article says smart litter boxes can measure the cat's weight on each visit.",
+     "p": false
+    },
+    {
+     "t": "Elles ne remplacent pourtant pas une visite chez le vétérinaire.",
+     "p": true
+    },
+    {
+     "t": "Ces équipements ont aussi un prix : les litières les plus modernes coûtent jusqu'à 900 euros.",
+     "err": "Ces équipements ont aussi un prix : les litières les plus modernes coûtent jusqu'à 200 euros.",
+     "accept": [
+      "900 euros",
+      "neuf cents euros",
+      "900"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the most sophisticated smart litter boxes cost up to 900 euros.",
+     "p": false
+    },
+    {
+     "t": "Pour certains colliers, il faut ajouter un abonnement de 5 à 15 euros par mois.",
+     "p": false
+    },
+    {
+     "t": "Enfin, ces objets collectent des informations sur les animaux, mais aussi sur leurs maîtres.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Savoir depuis son bureau si son chat a mangé ou s'il a quitté le quartier est désormais possible grâce aux objets connectés destinés aux animaux de compagnie.",
+     "p": false
+    },
+    {
+     "t": "Avec près de 79 millions d'animaux de compagnie, la France représente un marché particulièrement attirant pour les entreprises de la tech.",
+     "err": "Avec près de 39 millions d'animaux de compagnie, la France représente un marché particulièrement attirant pour les entreprises de la tech.",
+     "accept": [
+      "79 millions",
+      "soixante-dix-neuf millions"
+     ],
+     "bad": [
+      "39 millions",
+      "trente-neuf millions"
+     ],
+     "why": "The article says there are nearly 79 million pets in France.",
+     "p": false
+    },
+    {
+     "t": "Celles-ci comptent sur l'affection des propriétaires, et parfois sur leur sentiment de culpabilité lorsqu'ils laissent leur compagnon seul toute la journée.",
+     "p": true
+    },
+    {
+     "t": "Certains produits sont réellement utiles, comme les colliers GPS, qui envoient une alerte dès que l'animal sort d'une zone définie.",
+     "p": false
+    },
+    {
+     "t": "Les litières connectées enregistrent le poids du chat à chaque passage, ce qui peut aider à détecter une maladie sans remplacer pour autant le vétérinaire.",
+     "err": "Les litières connectées enregistrent la température du chat à chaque passage, ce qui peut aider à détecter une maladie sans remplacer pour autant le vétérinaire.",
+     "accept": [
+      "poids"
+     ],
+     "bad": [
+      "température"
+     ],
+     "why": "The article says smart litter boxes can measure the cat's weight on each visit.",
+     "p": true
+    },
+    {
+     "t": "Ce confort a cependant un coût, puisque les modèles de litière les plus perfectionnés atteignent 900 euros.",
+     "err": "Ce confort a cependant un coût, puisque les modèles de litière les plus perfectionnés atteignent 200 euros.",
+     "accept": [
+      "900 euros",
+      "neuf cents euros",
+      "900"
+     ],
+     "bad": [
+      "200 euros",
+      "deux cents euros",
+      "200"
+     ],
+     "why": "The article says the most sophisticated smart litter boxes cost up to 900 euros.",
+     "p": false
+    },
+    {
+     "t": "Il faut parfois y ajouter un abonnement mensuel pour localiser son animal ou profiter de toutes les fonctions d'une caméra.",
+     "p": false
+    },
+    {
+     "t": "Reste une question : ces données, qui révèlent aussi nos propres habitudes, servent-elles vraiment aux animaux ou surtout à rassurer leurs maîtres ?",
+     "p": false
+    }
+   ]
+  }
+ }
+}

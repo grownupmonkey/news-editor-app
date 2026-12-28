@@ -1,0 +1,229 @@
+{
+ "id": "2026-12-28-es-tech-china-crea-un-dni-para-sus-robots",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "tech",
+ "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+ "source": "Xataka",
+ "published": "2026-12-26",
+ "title": "China crea un «DNI» para sus robots",
+ "kicker": "Robótica",
+ "blurb": "Cada máquina tendrá un código propio para saber quién la fabricó y de qué modelo es.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "China quiere dar una identidad a cada robot.",
+     "p": false
+    },
+    {
+     "t": "Es como un DNI, pero para máquinas.",
+     "p": false
+    },
+    {
+     "t": "El código tiene 20 caracteres.",
+     "p": false
+    },
+    {
+     "t": "Está dividido en cuatro partes.",
+     "err": "Está dividido en nueve partes.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "nueve",
+      "9"
+     ],
+     "why": "The article says the code is divided into four blocks.",
+     "p": false
+    },
+    {
+     "t": "Una parte dice qué empresa fabricó el robot.",
+     "p": true
+    },
+    {
+     "t": "La norma empieza el 1 de febrero de 2027.",
+     "err": "La norma empieza el 1 de agosto de 2027.",
+     "accept": [
+      "febrero"
+     ],
+     "bad": [
+      "agosto"
+     ],
+     "why": "The article says the standard takes effect on 1 February 2027.",
+     "p": false
+    },
+    {
+     "t": "Por ahora, las empresas pueden elegir si usan el código o no.",
+     "p": true
+    },
+    {
+     "t": "El número de robots crece muy rápido.",
+     "p": false
+    },
+    {
+     "t": "En 2025 se distribuyeron unos 18.000 robots humanoides en el mundo.",
+     "err": "En 2025 se distribuyeron unos 95.000 robots humanoides en el mundo.",
+     "accept": [
+      "18.000",
+      "18000",
+      "18 000",
+      "dieciocho mil"
+     ],
+     "bad": [
+      "95.000",
+      "95000",
+      "95 000",
+      "noventa y cinco mil"
+     ],
+     "why": "The article says about 18,000 humanoid robots were distributed worldwide in 2025.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "China ha aprobado un código de identificación para los robots que salen de sus fábricas, una especie de DNI para máquinas.",
+     "p": false
+    },
+    {
+     "t": "El código tiene 20 caracteres y se divide en cuatro bloques.",
+     "err": "El código tiene 20 caracteres y se divide en nueve bloques.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "nueve",
+      "9"
+     ],
+     "why": "The article says the code is divided into four blocks.",
+     "p": false
+    },
+    {
+     "t": "Indica, por ejemplo, el fabricante, el tipo de producto y el número de serie.",
+     "p": false
+    },
+    {
+     "t": "Así será más fácil encontrar al responsable cuando un robot falle.",
+     "p": true
+    },
+    {
+     "t": "La norma entrará en vigor el 1 de febrero de 2027, pero de momento será voluntaria.",
+     "err": "La norma entrará en vigor el 1 de agosto de 2027, pero de momento será voluntaria.",
+     "accept": [
+      "febrero"
+     ],
+     "bad": [
+      "agosto"
+     ],
+     "why": "The article says the standard takes effect on 1 February 2027.",
+     "p": false
+    },
+    {
+     "t": "El código deberá aparecer en el robot, en su caja y en sus documentos.",
+     "p": true
+    },
+    {
+     "t": "China ya había creado en mayo un sistema parecido para los robots humanoides, con un código más largo.",
+     "p": false
+    },
+    {
+     "t": "Este sector crece muy deprisa.",
+     "p": false
+    },
+    {
+     "t": "Según una consultora, en 2025 se distribuyeron unos 18.000 humanoides en todo el mundo.",
+     "err": "Según una consultora, en 2025 se distribuyeron unos 95.000 humanoides en todo el mundo.",
+     "accept": [
+      "18.000",
+      "18000",
+      "18 000",
+      "dieciocho mil"
+     ],
+     "bad": [
+      "95.000",
+      "95000",
+      "95 000",
+      "noventa y cinco mil"
+     ],
+     "why": "The article says about 18,000 humanoid robots were distributed worldwide in 2025.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Las autoridades chinas han dado luz verde a un código de 20 caracteres que permitirá identificar cada robot fabricado en el país, como si se tratara de un documento de identidad.",
+     "p": false
+    },
+    {
+     "t": "El sistema, que abarca máquinas industriales, de servicio y especializadas, entrará en vigor el 1 de febrero de 2027.",
+     "err": "El sistema, que abarca máquinas industriales, de servicio y especializadas, entrará en vigor el 1 de agosto de 2027.",
+     "accept": [
+      "febrero"
+     ],
+     "bad": [
+      "agosto"
+     ],
+     "why": "The article says the standard takes effect on 1 February 2027.",
+     "p": false
+    },
+    {
+     "t": "Cada código constará de cuatro bloques en los que figurarán, entre otros datos, el fabricante, la descripción del producto y el número de serie.",
+     "err": "Cada código constará de nueve bloques en los que figurarán, entre otros datos, el fabricante, la descripción del producto y el número de serie.",
+     "accept": [
+      "cuatro",
+      "4"
+     ],
+     "bad": [
+      "nueve",
+      "9"
+     ],
+     "why": "The article says the code is divided into four blocks.",
+     "p": true
+    },
+    {
+     "t": "El objetivo es rastrear los problemas de calidad y determinar con rapidez quién debe responder cuando una máquina falla.",
+     "p": false
+    },
+    {
+     "t": "Aunque la norma es por ahora voluntaria, el Ministerio de Industria estudia un texto que obligaría a las empresas a asignar el identificador antes de que el robot salga de la fábrica.",
+     "p": true
+    },
+    {
+     "t": "No es la primera iniciativa de este tipo, puesto que en mayo el país puso en marcha una plataforma que sigue a los humanoides desde su producción hasta su reciclaje.",
+     "p": false
+    },
+    {
+     "t": "La medida llega en plena expansión del sector, ya que en 2025 se distribuyeron unos 18.000 humanoides en todo el mundo, según la consultora IDC.",
+     "err": "La medida llega en plena expansión del sector, ya que en 2025 se distribuyeron unos 95.000 humanoides en todo el mundo, según la consultora IDC.",
+     "accept": [
+      "18.000",
+      "18000",
+      "18 000",
+      "dieciocho mil"
+     ],
+     "bad": [
+      "95.000",
+      "95000",
+      "95 000",
+      "noventa y cinco mil"
+     ],
+     "why": "The article says about 18,000 humanoid robots were distributed worldwide in 2025.",
+     "p": false
+    },
+    {
+     "t": "Las marcas chinas lideran ese mercado, que creció más de un 500 % en un solo año.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

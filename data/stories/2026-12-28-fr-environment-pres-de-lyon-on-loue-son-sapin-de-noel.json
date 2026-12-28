@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-28-fr-environment-pres-de-lyon-on-loue-son-sapin-de-noel",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "environment",
+ "url": "https://www.20minutes.fr/planete/environnement/4271610-20261223-sapin-celui-vivant-lyon-peut-louer-arbre-noel-rapporter-apres-fetes",
+ "source": "20 Minutes Planète",
+ "published": "2026-12-23",
+ "title": "Près de Lyon, on loue son sapin de Noël",
+ "kicker": "Écologie",
+ "blurb": "Après les fêtes, ces sapins en pot retournent chez le pépiniériste et attendent l'hiver suivant.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Près de Lyon, on peut louer un sapin de Noël vivant.",
+     "p": false
+    },
+    {
+     "t": "Nicolas Talliu propose ce service depuis 2021.",
+     "err": "Nicolas Talliu propose ce service depuis 2011.",
+     "accept": [
+      "2021"
+     ],
+     "bad": [
+      "2011"
+     ],
+     "why": "The article says the business has rented out trees since 2021.",
+     "p": false
+    },
+    {
+     "t": "Les sapins sont dans des pots et ils ne sont pas coupés.",
+     "p": false
+    },
+    {
+     "t": "Il y a 150 arbres sur son terrain.",
+     "err": "Il y a 900 arbres sur son terrain.",
+     "accept": [
+      "150",
+      "cent cinquante"
+     ],
+     "bad": [
+      "900",
+      "neuf cents"
+     ],
+     "why": "The article says his plot can hold only 150 trees.",
+     "p": true
+    },
+    {
+     "t": "Le client garde le sapin dans la maison pendant quinze jours maximum.",
+     "err": "Le client garde le sapin dans la maison pendant quarante jours maximum.",
+     "accept": [
+      "quinze jours",
+      "15 jours",
+      "deux semaines"
+     ],
+     "bad": [
+      "quarante jours",
+      "40 jours"
+     ],
+     "why": "The article says the trees can stay indoors for a maximum of fifteen days.",
+     "p": false
+    },
+    {
+     "t": "Il doit donner un peu d'eau à l'arbre deux fois par semaine.",
+     "p": false
+    },
+    {
+     "t": "Après Noël, il rapporte le sapin.",
+     "p": true
+    },
+    {
+     "t": "Beaucoup de clients donnent un nom à leur arbre, comme Croquette ou Michel.",
+     "p": false
+    },
+    {
+     "t": "L'année suivante, ils peuvent reprendre le même.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "À Oullins-Pierre-Bénite, près de Lyon, Nicolas Talliu loue des sapins de Noël en pot au lieu de les vendre coupés.",
+     "p": false
+    },
+    {
+     "t": "Il a lancé cette activité en 2021 pour réduire les déchets et changer notre regard sur les plantes.",
+     "err": "Il a lancé cette activité en 2011 pour réduire les déchets et changer notre regard sur les plantes.",
+     "accept": [
+      "2021"
+     ],
+     "bad": [
+      "2011"
+     ],
+     "why": "The article says the business has rented out trees since 2021.",
+     "p": false
+    },
+    {
+     "t": "La location coûte entre 30 et 80 euros, selon la taille et l'espèce de l'arbre.",
+     "p": true
+    },
+    {
+     "t": "Les clients peuvent garder leur sapin à l'intérieur pendant quinze jours au maximum.",
+     "err": "Les clients peuvent garder leur sapin à l'intérieur pendant quarante jours au maximum.",
+     "accept": [
+      "quinze jours",
+      "15 jours",
+      "deux semaines"
+     ],
+     "bad": [
+      "quarante jours",
+      "40 jours"
+     ],
+     "why": "The article says the trees can stay indoors for a maximum of fifteen days.",
+     "p": false
+    },
+    {
+     "t": "Ils doivent aussi l'arroser deux fois par semaine et le placer loin du radiateur.",
+     "p": false
+    },
+    {
+     "t": "Après les fêtes, l'arbre retourne à la pépinière, où il reste à l'ombre toute l'année.",
+     "p": true
+    },
+    {
+     "t": "Beaucoup de familles donnent un nom à leur sapin et le reprennent pendant quatre ans en moyenne.",
+     "p": false
+    },
+    {
+     "t": "Le pépiniériste ne veut pas agrandir son activité, car son terrain peut accueillir seulement 150 arbres.",
+     "err": "Le pépiniériste ne veut pas agrandir son activité, car son terrain peut accueillir seulement 900 arbres.",
+     "accept": [
+      "150",
+      "cent cinquante"
+     ],
+     "bad": [
+      "900",
+      "neuf cents"
+     ],
+     "why": "The article says his plot can hold only 150 trees.",
+     "p": false
+    },
+    {
+     "t": "Il préfère encourager d'autres pépinières à proposer le même service.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Plutôt que d'acheter un sapin coupé qui finira à la poubelle, les habitants de la région lyonnaise peuvent désormais louer un arbre vivant et le rapporter après les fêtes.",
+     "p": false
+    },
+    {
+     "t": "Cette idée est celle de Nicolas Talliu, fondateur de la Société protectrice des végétaux, qui propose ce service depuis 2021 à Oullins-Pierre-Bénite.",
+     "err": "Cette idée est celle de Nicolas Talliu, fondateur de la Société protectrice des végétaux, qui propose ce service depuis 2011 à Oullins-Pierre-Bénite.",
+     "accept": [
+      "2021"
+     ],
+     "bad": [
+      "2011"
+     ],
+     "why": "The article says the business has rented out trees since 2021.",
+     "p": false
+    },
+    {
+     "t": "Les tarifs, compris entre 30 et 80 euros, servent surtout à payer l'eau, les nutriments et le rempotage tout au long de l'année.",
+     "p": true
+    },
+    {
+     "t": "Pour que l'arbre survive, il faut respecter quelques règles, notamment ne pas le laisser plus de quinze jours à l'intérieur et l'éloigner des radiateurs.",
+     "err": "Pour que l'arbre survive, il faut respecter quelques règles, notamment ne pas le laisser plus de quarante jours à l'intérieur et l'éloigner des radiateurs.",
+     "accept": [
+      "quinze jours",
+      "15 jours",
+      "deux semaines"
+     ],
+     "bad": [
+      "quarante jours",
+      "40 jours"
+     ],
+     "why": "The article says the trees can stay indoors for a maximum of fifteen days.",
+     "p": false
+    },
+    {
+     "t": "Même les sapins dégarnis trouvent preneur, car un côté plat est idéal contre un mur et des branches manquantes laissent plus de place aux cadeaux.",
+     "p": true
+    },
+    {
+     "t": "Les clients, qui baptisent souvent leur arbre, gardent en moyenne le même pendant quatre ans et viennent parfois lui rendre visite.",
+     "p": false
+    },
+    {
+     "t": "Les canicules de cette année ont toutefois été terribles, puisqu'elles ont détruit la moitié des arbres.",
+     "p": false
+    },
+    {
+     "t": "Malgré le succès, le pépiniériste refuse de s'agrandir, d'autant que sa parcelle ne peut contenir que 150 arbres.",
+     "err": "Malgré le succès, le pépiniériste refuse de s'agrandir, d'autant que sa parcelle ne peut contenir que 900 arbres.",
+     "accept": [
+      "150",
+      "cent cinquante"
+     ],
+     "bad": [
+      "900",
+      "neuf cents"
+     ],
+     "why": "The article says his plot can hold only 150 trees.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

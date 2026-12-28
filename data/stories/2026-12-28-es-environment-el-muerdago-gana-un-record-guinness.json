@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-28-es-environment-el-muerdago-gana-un-record-guinness",
+ "date": "2026-12-28",
+ "lang": "es",
+ "topic": "environment",
+ "url": "https://efeverde.com/muerdago-logra-record-guinness-genoma/",
+ "source": "EFEverde",
+ "published": "2026-12-23",
+ "title": "El muérdago gana un récord Guinness",
+ "kicker": "Naturaleza",
+ "blurb": "Esta planta tan navideña guarda en sus células una cantidad enorme de ADN.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "El muérdago es una planta muy conocida en Navidad.",
+     "p": false
+    },
+    {
+     "t": "Ahora también tiene un récord Guinness.",
+     "p": false
+    },
+    {
+     "t": "Su genoma es el más grande que los científicos han leído y ordenado.",
+     "p": false
+    },
+    {
+     "t": "Es más de 30 veces más grande que el genoma humano.",
+     "err": "Es más de tres veces más grande que el genoma humano.",
+     "accept": [
+      "30 veces",
+      "treinta veces",
+      "30",
+      "treinta"
+     ],
+     "bad": [
+      "3 veces",
+      "tres veces",
+      "tres"
+     ],
+     "why": "The article says the mistletoe genome is more than 30 times the size of the human genome.",
+     "p": true
+    },
+    {
+     "t": "Antes, el récord era de un pez de Sudamérica.",
+     "err": "Antes, el récord era de una ballena de Sudamérica.",
+     "accept": [
+      "pez",
+      "pulmonado"
+     ],
+     "bad": [
+      "ballena"
+     ],
+     "why": "The article says the previous record belonged to the South American lungfish.",
+     "p": false
+    },
+    {
+     "t": "Una sola célula de muérdago tiene unos 60 metros de ADN.",
+     "p": false
+    },
+    {
+     "t": "¡Es más que la altura de la torre de Pisa!",
+     "err": "¡Es más que la altura de la torre Eiffel!",
+     "accept": [
+      "pisa"
+     ],
+     "bad": [
+      "eiffel"
+     ],
+     "why": "The article says the 60 metres of DNA in one cell would be taller than the Leaning Tower of Pisa.",
+     "p": true
+    },
+    {
+     "t": "En el proyecto trabajaron científicos del Reino Unido.",
+     "p": false
+    },
+    {
+     "t": "También participó una investigadora que ahora trabaja en Barcelona.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "El muérdago europeo, una planta típica de la Navidad, ha conseguido un récord Guinness gracias a su ADN.",
+     "p": false
+    },
+    {
+     "t": "Su genoma es el más grande que se ha secuenciado y ordenado por cromosomas, con 94.000 millones de letras.",
+     "p": false
+    },
+    {
+     "t": "Es más de 30 veces mayor que el genoma de una persona.",
+     "err": "Es más de tres veces mayor que el genoma de una persona.",
+     "accept": [
+      "30 veces",
+      "treinta veces",
+      "30",
+      "treinta"
+     ],
+     "bad": [
+      "3 veces",
+      "tres veces",
+      "tres"
+     ],
+     "why": "The article says the mistletoe genome is more than 30 times the size of the human genome.",
+     "p": false
+    },
+    {
+     "t": "El récord anterior pertenecía a un pez pulmonado de Sudamérica.",
+     "err": "El récord anterior pertenecía a una ballena de Sudamérica.",
+     "accept": [
+      "pez",
+      "pulmonado"
+     ],
+     "bad": [
+      "ballena"
+     ],
+     "why": "The article says the previous record belonged to the South American lungfish.",
+     "p": true
+    },
+    {
+     "t": "Cada célula de la planta guarda unos 60 metros de ADN.",
+     "p": false
+    },
+    {
+     "t": "Si se pudiera estirar, sería más largo que la altura de la torre de Pisa.",
+     "err": "Si se pudiera estirar, sería más largo que la altura de la torre Eiffel.",
+     "accept": [
+      "pisa"
+     ],
+     "bad": [
+      "eiffel"
+     ],
+     "why": "The article says the 60 metres of DNA in one cell would be taller than the Leaning Tower of Pisa.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, tener más ADN no significa tener muchos más genes.",
+     "p": true
+    },
+    {
+     "t": "Los científicos quieren saber para qué sirve el resto de ese material.",
+     "p": false
+    },
+    {
+     "t": "Sus resultados también pueden ayudar a entender qué plantas son más vulnerables al cambio climático.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "El muérdago europeo, tan presente en las fiestas navideñas, ha entrado en el libro Guinness por poseer el mayor genoma secuenciado y ensamblado hasta el nivel de los cromosomas.",
+     "p": false
+    },
+    {
+     "t": "Contiene 94.000 millones de letras de ADN, lo que equivale a más de 30 veces el tamaño del genoma humano.",
+     "err": "Contiene 94.000 millones de letras de ADN, lo que equivale a más de tres veces el tamaño del genoma humano.",
+     "accept": [
+      "30 veces",
+      "treinta veces",
+      "30",
+      "treinta"
+     ],
+     "bad": [
+      "3 veces",
+      "tres veces",
+      "tres"
+     ],
+     "why": "The article says the mistletoe genome is more than 30 times the size of the human genome.",
+     "p": false
+    },
+    {
+     "t": "Con esa cifra supera el récord anterior, que estaba en manos de un pez pulmonado sudamericano.",
+     "err": "Con esa cifra supera el récord anterior, que estaba en manos de una ballena sudamericana.",
+     "accept": [
+      "pez",
+      "pulmonado"
+     ],
+     "bad": [
+      "ballena"
+     ],
+     "why": "The article says the previous record belonged to the South American lungfish.",
+     "p": true
+    },
+    {
+     "t": "En una sola célula caben unos 60 metros de ADN que, si se extendieran, superarían la altura de la torre inclinada de Pisa.",
+     "err": "En una sola célula caben unos 60 metros de ADN que, si se extendieran, superarían la altura de la torre Eiffel de París.",
+     "accept": [
+      "pisa"
+     ],
+     "bad": [
+      "eiffel"
+     ],
+     "why": "The article says the 60 metres of DNA in one cell would be taller than the Leaning Tower of Pisa.",
+     "p": false
+    },
+    {
+     "t": "Sin embargo, el tamaño no va unido al número de genes, pues la planta solo tiene 1,5 veces más genes codificadores de proteínas que un ser humano.",
+     "p": false
+    },
+    {
+     "t": "Los investigadores intentan averiguar ahora qué función cumple el resto y cómo se compacta tanto material dentro del núcleo celular.",
+     "p": true
+    },
+    {
+     "t": "En el trabajo han participado instituciones británicas como el Instituto Wellcome Sanger, además de una científica que actualmente investiga en el Institut Botànic de Barcelona.",
+     "p": false
+    },
+    {
+     "t": "Sus autores esperan que este conocimiento permita detectar qué especies vegetales podrían sufrir más con el cambio climático.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

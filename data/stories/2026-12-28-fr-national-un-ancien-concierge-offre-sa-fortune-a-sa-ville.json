@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-28-fr-national-un-ancien-concierge-offre-sa-fortune-a-sa-ville",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "national",
+ "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-concierge-legue-deux-millions-d-euros-a-sa-ville_8346074.html",
+ "source": "franceinfo",
+ "published": "2026-12-27",
+ "title": "Un ancien concierge offre sa fortune à sa ville",
+ "kicker": "Solidarité",
+ "blurb": "À Martigues, un homme discret a laissé un cadeau immense à tous les habitants.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "La ville de Martigues, dans le sud de la France, a reçu un très beau cadeau.",
+     "p": false
+    },
+    {
+     "t": "Un ancien concierge a donné deux millions d'euros à la commune.",
+     "p": false
+    },
+    {
+     "t": "Il s'appelait Dominique Manna et il travaillait dans une école.",
+     "p": false
+    },
+    {
+     "t": "Ses parents étaient des immigrés italiens.",
+     "err": "Ses parents étaient des immigrés portugais.",
+     "accept": [
+      "italien",
+      "italie"
+     ],
+     "bad": [
+      "portugais",
+      "portugal"
+     ],
+     "why": "The article says he was the son of Italian immigrants.",
+     "p": true
+    },
+    {
+     "t": "Il est mort à l'âge de 98 ans et il n'avait pas d'héritier.",
+     "err": "Il est mort à l'âge de 78 ans et il n'avait pas d'héritier.",
+     "accept": [
+      "98 ans",
+      "98",
+      "quatre-vingt-dix-huit"
+     ],
+     "bad": [
+      "78 ans",
+      "78",
+      "soixante-dix-huit"
+     ],
+     "why": "The article says Dominique Manna died at the age of 98.",
+     "p": false
+    },
+    {
+     "t": "Il a laissé de l'argent et cinq appartements.",
+     "err": "Il a laissé de l'argent et douze appartements.",
+     "accept": [
+      "cinq appartements",
+      "5 appartements",
+      "cinq",
+      "5"
+     ],
+     "bad": [
+      "douze appartements",
+      "12 appartements",
+      "douze",
+      "12"
+     ],
+     "why": "The article says he left 500,000 euros and five apartments.",
+     "p": false
+    },
+    {
+     "t": "Il n'avait parlé de ce projet à personne.",
+     "p": true
+    },
+    {
+     "t": "Les habitants sont surpris et très contents.",
+     "p": false
+    },
+    {
+     "t": "En 2027, une plaque avec son nom sera installée sur l'école.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "À Martigues, dans les Bouches-du-Rhône, un ancien concierge d'école a légué environ deux millions d'euros à sa ville.",
+     "p": false
+    },
+    {
+     "t": "Dominique Manna est mort il y a deux ans, à l'âge de 98 ans.",
+     "err": "Dominique Manna est mort il y a deux ans, à l'âge de 78 ans.",
+     "accept": [
+      "98 ans",
+      "98",
+      "quatre-vingt-dix-huit"
+     ],
+     "bad": [
+      "78 ans",
+      "78",
+      "soixante-dix-huit"
+     ],
+     "why": "The article says Dominique Manna died at the age of 98.",
+     "p": false
+    },
+    {
+     "t": "Comme il n'avait pas d'héritier, il a décidé de tout donner à la commune.",
+     "p": false
+    },
+    {
+     "t": "La ville a reçu 500 000 euros, mais aussi cinq appartements.",
+     "err": "La ville a reçu 500 000 euros, mais aussi douze appartements.",
+     "accept": [
+      "cinq appartements",
+      "5 appartements",
+      "cinq",
+      "5"
+     ],
+     "bad": [
+      "douze appartements",
+      "12 appartements",
+      "douze",
+      "12"
+     ],
+     "why": "The article says he left 500,000 euros and five apartments.",
+     "p": true
+    },
+    {
+     "t": "Fils d'immigrés italiens, il a travaillé toute sa vie dans la même ville, avec son épouse.",
+     "err": "Fils d'immigrés portugais, il a travaillé toute sa vie dans la même ville, avec son épouse.",
+     "accept": [
+      "italien",
+      "italie"
+     ],
+     "bad": [
+      "portugais",
+      "portugal"
+     ],
+     "why": "The article says he was the son of Italian immigrants.",
+     "p": false
+    },
+    {
+     "t": "Il n'avait jamais parlé de ce don autour de lui, et la nouvelle a donc surpris tout le monde.",
+     "p": true
+    },
+    {
+     "t": "Sur le marché, les habitants sont heureux et certains proposent d'aider les personnes sans logement.",
+     "p": false
+    },
+    {
+     "t": "La mairie n'a pas encore décidé ce qu'elle va faire des appartements.",
+     "p": false
+    },
+    {
+     "t": "En 2027, un espace public portera le nom de ce généreux donateur.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "Les habitants de Martigues ont découvert avec émotion qu'un ancien concierge d'école avait légué à leur commune une fortune estimée à deux millions d'euros.",
+     "p": false
+    },
+    {
+     "t": "Dominique Manna, disparu il y a deux ans à l'âge de 98 ans, n'avait aucun héritier et a choisi de tout transmettre à sa ville.",
+     "err": "Dominique Manna, disparu il y a deux ans à l'âge de 78 ans, n'avait aucun héritier et a choisi de tout transmettre à sa ville.",
+     "accept": [
+      "98 ans",
+      "98",
+      "quatre-vingt-dix-huit"
+     ],
+     "bad": [
+      "78 ans",
+      "78",
+      "soixante-dix-huit"
+     ],
+     "why": "The article says Dominique Manna died at the age of 98.",
+     "p": false
+    },
+    {
+     "t": "Son héritage se compose de 500 000 euros ainsi que de cinq appartements, dont l'avenir n'a pas encore été décidé par la mairie.",
+     "err": "Son héritage se compose de 500 000 euros ainsi que de douze appartements, dont l'avenir n'a pas encore été décidé par la mairie.",
+     "accept": [
+      "cinq appartements",
+      "5 appartements",
+      "cinq",
+      "5"
+     ],
+     "bad": [
+      "douze appartements",
+      "12 appartements",
+      "douze",
+      "12"
+     ],
+     "why": "The article says he left 500,000 euros and five apartments.",
+     "p": true
+    },
+    {
+     "t": "Fils d'immigrés italiens, il avait passé toute sa carrière dans un établissement scolaire de la commune, où il travaillait aux côtés de son épouse.",
+     "err": "Fils d'immigrés portugais, il avait passé toute sa carrière dans un établissement scolaire de la commune, où il travaillait aux côtés de son épouse.",
+     "accept": [
+      "italien",
+      "italie"
+     ],
+     "bad": [
+      "portugais",
+      "portugal"
+     ],
+     "why": "The article says he was the son of Italian immigrants.",
+     "p": false
+    },
+    {
+     "t": "Il n'avait confié son projet à personne, ce qui explique la surprise générale au moment de l'annonce.",
+     "p": true
+    },
+    {
+     "t": "Sur le marché, où l'on salue un geste devenu rare, certains imaginent déjà que cette somme pourrait aider les personnes qui vivent dans la rue.",
+     "p": false
+    },
+    {
+     "t": "Pour lui rendre hommage, la ville prévoit de poser en 2027 une plaque commémorative sur l'école et de donner son nom à un espace public.",
+     "p": false
+    }
+   ]
+  }
+ }
+}

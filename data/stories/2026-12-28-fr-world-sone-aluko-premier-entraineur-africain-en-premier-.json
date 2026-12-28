@@ -1,0 +1,229 @@
+{
+ "id": "2026-12-28-fr-world-sone-aluko-premier-entraineur-africain-en-premier-",
+ "date": "2026-12-28",
+ "lang": "fr",
+ "topic": "world",
+ "url": "https://www.rfi.fr/fr/afrique-foot/20261227-sone-aluko-devient-le-premier-africain-%C3%A0-diriger-une-%C3%A9quipe-de-premier-league",
+ "source": "RFI",
+ "published": "2026-12-27",
+ "title": "Sone Aluko, premier entraîneur africain en Premier League",
+ "kicker": "Football",
+ "blurb": "Le jour du Boxing Day, un entraîneur nigérian a écrit une page de l'histoire du football anglais.",
+ "levels": {
+  "low": {
+   "lexile": 680,
+   "s": [
+    {
+     "t": "Sone Aluko est un entraîneur de football nigérian.",
+     "p": false
+    },
+    {
+     "t": "Le 26 décembre, il a dirigé l'équipe d'Ipswich Town.",
+     "p": false
+    },
+    {
+     "t": "C'est la première fois qu'un entraîneur africain dirige une équipe de Premier League.",
+     "p": false
+    },
+    {
+     "t": "Ipswich a joué contre Brentford et le score final est 0-0.",
+     "p": true
+    },
+    {
+     "t": "Avant ce match, Ipswich avait perdu quatre fois de suite.",
+     "err": "Avant ce match, Ipswich avait perdu sept fois de suite.",
+     "accept": [
+      "quatre défaites",
+      "4 défaites",
+      "quatre",
+      "4"
+     ],
+     "bad": [
+      "sept défaites",
+      "7 défaites",
+      "sept",
+      "7"
+     ],
+     "why": "The article says the draw ended a run of four defeats.",
+     "p": false
+    },
+    {
+     "t": "Aluko a 37 ans et il connaît bien le club.",
+     "p": false
+    },
+    {
+     "t": "Il est né à Londres, mais il a choisi l'équipe du Nigeria.",
+     "err": "Il est né à Lagos, mais il a choisi l'équipe du Nigeria.",
+     "accept": [
+      "londres"
+     ],
+     "bad": [
+      "lagos"
+     ],
+     "why": "The article says Aluko was born in London.",
+     "p": false
+    },
+    {
+     "t": "Il a joué neuf fois pour ce pays.",
+     "err": "Il a joué vingt fois pour ce pays.",
+     "accept": [
+      "neuf",
+      "9"
+     ],
+     "bad": [
+      "vingt",
+      "20"
+     ],
+     "why": "The article says he played for Nigeria nine times.",
+     "p": false
+    },
+    {
+     "t": "Maintenant, il remplace l'ancien entraîneur, Gary O'Neil.",
+     "p": false
+    }
+   ]
+  },
+  "mid": {
+   "lexile": 860,
+   "s": [
+    {
+     "t": "Le Nigérian Sone Aluko est devenu le premier entraîneur africain à diriger une équipe de Premier League.",
+     "p": false
+    },
+    {
+     "t": "Le jour du Boxing Day, il était sur le banc d'Ipswich Town pour un match contre Brentford.",
+     "p": false
+    },
+    {
+     "t": "Les deux équipes n'ont pas marqué, mais ce 0-0 est important pour Ipswich.",
+     "p": false
+    },
+    {
+     "t": "Le club venait en effet de perdre quatre matchs de suite.",
+     "err": "Le club venait en effet de perdre sept matchs de suite.",
+     "accept": [
+      "quatre défaites",
+      "4 défaites",
+      "quatre",
+      "4"
+     ],
+     "bad": [
+      "sept défaites",
+      "7 défaites",
+      "sept",
+      "7"
+     ],
+     "why": "The article says the draw ended a run of four defeats.",
+     "p": true
+    },
+    {
+     "t": "À 37 ans, Aluko remplace Gary O'Neil, qui a été licencié quelques jours plus tôt.",
+     "p": false
+    },
+    {
+     "t": "Il travaillait déjà avec l'équipe depuis la fin de sa carrière de joueur, en 2024.",
+     "p": false
+    },
+    {
+     "t": "Né à Londres, cet ancien attaquant a joué pour plusieurs clubs, comme Hull City et Fulham.",
+     "err": "Né à Lagos, cet ancien attaquant a joué pour plusieurs clubs, comme Hull City et Fulham.",
+     "accept": [
+      "londres"
+     ],
+     "bad": [
+      "lagos"
+     ],
+     "why": "The article says Aluko was born in London.",
+     "p": false
+    },
+    {
+     "t": "Il a aussi porté le maillot du Nigeria neuf fois.",
+     "err": "Il a aussi porté le maillot du Nigeria vingt fois.",
+     "accept": [
+      "neuf",
+      "9"
+     ],
+     "bad": [
+      "vingt",
+      "20"
+     ],
+     "why": "The article says he played for Nigeria nine times.",
+     "p": true
+    },
+    {
+     "t": "Pour l'instant, il est seulement entraîneur intérimaire et son avenir reste incertain.",
+     "p": false
+    }
+   ]
+  },
+  "high": {
+   "lexile": 1060,
+   "s": [
+    {
+     "t": "En dirigeant Ipswich Town lors du Boxing Day, Sone Aluko est entré dans l'histoire comme le premier entraîneur africain à prendre les commandes d'une équipe de Premier League.",
+     "p": false
+    },
+    {
+     "t": "La rencontre contre Brentford, disputée à domicile dans le stade de Portman Road, s'est terminée sur un match nul sans but.",
+     "p": false
+    },
+    {
+     "t": "Ce résultat, modeste en apparence, a pourtant mis fin à une série de quatre défaites pour un club qui lutte pour son maintien.",
+     "err": "Ce résultat, modeste en apparence, a pourtant mis fin à une série de sept défaites pour un club qui lutte pour son maintien.",
+     "accept": [
+      "quatre défaites",
+      "4 défaites",
+      "quatre",
+      "4"
+     ],
+     "bad": [
+      "sept défaites",
+      "7 défaites",
+      "sept",
+      "7"
+     ],
+     "why": "The article says the draw ended a run of four defeats.",
+     "p": true
+    },
+    {
+     "t": "Âgé de 37 ans, le technicien nigérian assure l'intérim depuis le licenciement de Gary O'Neil, survenu un peu plus tôt dans la semaine.",
+     "p": false
+    },
+    {
+     "t": "Il n'arrive pas en terrain inconnu, puisqu'il fait partie de l'encadrement depuis qu'il a mis fin à sa carrière de joueur en 2024.",
+     "p": true
+    },
+    {
+     "t": "Né à Londres, l'ancien attaquant a notamment évolué à Hull City, avec qui il a joué une finale de FA Cup en 2014.",
+     "err": "Né à Lagos, l'ancien attaquant a notamment évolué à Hull City, avec qui il a joué une finale de FA Cup en 2014.",
+     "accept": [
+      "londres"
+     ],
+     "bad": [
+      "lagos"
+     ],
+     "why": "The article says Aluko was born in London.",
+     "p": false
+    },
+    {
+     "t": "Il a par ailleurs été sélectionné à neuf reprises en équipe nationale du Nigeria.",
+     "err": "Il a par ailleurs été sélectionné à vingt reprises en équipe nationale du Nigeria.",
+     "accept": [
+      "neuf",
+      "9"
+     ],
+     "bad": [
+      "vingt",
+      "20"
+     ],
+     "why": "The article says he played for Nigeria nine times.",
+     "p": false
+    },
+    {
+     "t": "Avant lui, Kolo Touré avait ouvert la voie en dirigeant Wigan, un club de deuxième division anglaise, en 2022.",
+     "p": false
+    }
+   ]
+  }
+ }
+}
