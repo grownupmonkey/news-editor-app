@@ -1,6 +1,6 @@
-# Weekly story task
+# Story update task
 
-These are the instructions the scheduled Claude task follows. Each run makes about 15 stories and commits them to `main`; the site picks them up from `data/stories/`.
+These are the instructions Claude follows to make a new batch of stories. Runs are started by hand from the site's teacher page (`#teacher`); the weekly schedule is paused. Each run makes about 15 stories and commits them to `main`; the site picks them up from `data/stories/`.
 
 ## Setup (each run)
 

@@ -213,6 +213,12 @@ h1 .dim{color:#a9abad}
 
 .foot{text-align:center;font-size:13px;color:#8d8d8d;padding-block:28px}
 .foot p{margin:0}
+.foot a{color:#cfcfcf;display:inline-block;padding:10px}
+
+/* teacher page */
+.teacher{max-width:760px}
+.steps{margin:0 0 24px;padding-left:22px;display:grid;gap:8px}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
 
 @media (max-width:900px){
   .read{grid-template-columns:minmax(0,1fr)}
